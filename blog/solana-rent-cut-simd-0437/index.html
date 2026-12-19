@@ -21,7 +21,7 @@ twq('config','rfyik');
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Solana Rent Cut: SIMD-0437 and Cheaper Token Accounts</title>
-<meta name="description" content="Solana&#x27;s rent cut explained. SIMD-0437 lowers rent by 90% in five steps. Step 1 is live, token accounts get cheaper, and existing deposits stay the same.">
+<meta name="description" content="Solana&#x27;s rent cut explained. SIMD-0437 lowers rent by 90% in five steps. Steps 1 to 3 are live, token accounts get cheaper, and existing deposits stay the…">
 <link rel="canonical" href="https://degenkit.app/blog/solana-rent-cut-simd-0437/">
 <link rel="alternate" type="application/rss+xml" title="DegenKit Blog" href="/blog/rss.xml">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
@@ -38,13 +38,13 @@ twq('config','rfyik');
 <meta property="og:site_name" content="DegenKit">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Solana Rent Cut: SIMD-0437 and Cheaper Token Accounts">
-<meta property="og:description" content="Solana&#x27;s rent cut explained. SIMD-0437 lowers rent by 90% in five steps. Step 1 is live, token accounts get cheaper, and existing deposits stay the same.">
+<meta property="og:description" content="Solana&#x27;s rent cut explained. SIMD-0437 lowers rent by 90% in five steps. Steps 1 to 3 are live, token accounts get cheaper, and existing deposits stay the same.">
 <meta property="og:url" content="https://degenkit.app/blog/solana-rent-cut-simd-0437/">
 <meta property="og:image" content="https://degenkit.app/blog/img/solana-rent-cut-simd-0437-cover.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@DegenKitApp">
 <meta name="twitter:title" content="Solana Rent Cut: SIMD-0437 and Cheaper Token Accounts">
-<meta name="twitter:description" content="Solana&#x27;s rent cut explained. SIMD-0437 lowers rent by 90% in five steps. Step 1 is live, token accounts get cheaper, and existing deposits stay the same.">
+<meta name="twitter:description" content="Solana&#x27;s rent cut explained. SIMD-0437 lowers rent by 90% in five steps. Steps 1 to 3 are live, token accounts get cheaper, and existing deposits stay the same.">
 <meta name="twitter:image" content="https://degenkit.app/blog/img/solana-rent-cut-simd-0437-cover.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
@@ -52,7 +52,7 @@ twq('config','rfyik');
 <link rel="stylesheet" href="/assets/theme-icons.css">
 <link rel="stylesheet" href="/assets/blog.css">
 <script>try{var t=localStorage.getItem('degenkit-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Solana Rent Cut: SIMD-0437 and Cheaper Token Accounts", "description": "Solana's rent cut explained. SIMD-0437 lowers rent by 90% in five steps. Step 1 is live, token accounts get cheaper, and existing deposits stay the same.", "datePublished": "2026-11-20", "dateModified": "2026-11-20", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://degenkit.app/blog/solana-rent-cut-simd-0437/"}, "url": "https://degenkit.app/blog/solana-rent-cut-simd-0437/", "inLanguage": "en", "image": "https://degenkit.app/blog/img/solana-rent-cut-simd-0437-cover.webp", "keywords": "News, Explainer", "author": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/"}, "publisher": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/", "logo": {"@type": "ImageObject", "url": "https://degenkit.app/assets/icon.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DegenKit", "item": "https://degenkit.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://degenkit.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "Solana Rent Cut: SIMD-0437 and Cheaper Token Accounts", "item": "https://degenkit.app/blog/solana-rent-cut-simd-0437/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is SIMD-0437?", "acceptedAnswer": {"@type": "Answer", "text": "A Solana proposal that cuts rent per byte by 90% in five steps. Step 1 went live on September 3, 2026."}}, {"@type": "Question", "name": "Do I get money back from my old token accounts?", "acceptedAnswer": {"@type": "Answer", "text": "You always get the deposit back when you close an account. The rent cut does not change deposits on existing accounts."}}, {"@type": "Question", "name": "When will Solana rent be cut by 90%?", "acceptedAnswer": {"@type": "Answer", "text": "After step 5. Steps 2 to 5 have no announced dates yet."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Solana Rent Cut: SIMD-0437 and Cheaper Token Accounts", "description": "Solana's rent cut explained. SIMD-0437 lowers rent by 90% in five steps. Steps 1 to 3 are live, token accounts get cheaper, and existing deposits stay the same.", "datePublished": "2026-11-20", "dateModified": "2026-11-20", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://degenkit.app/blog/solana-rent-cut-simd-0437/"}, "url": "https://degenkit.app/blog/solana-rent-cut-simd-0437/", "inLanguage": "en", "image": "https://degenkit.app/blog/img/solana-rent-cut-simd-0437-cover.webp", "keywords": "News, Explainer", "author": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/"}, "publisher": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/", "logo": {"@type": "ImageObject", "url": "https://degenkit.app/assets/icon.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DegenKit", "item": "https://degenkit.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://degenkit.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "Solana Rent Cut: SIMD-0437 and Cheaper Token Accounts", "item": "https://degenkit.app/blog/solana-rent-cut-simd-0437/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is SIMD-0437?", "acceptedAnswer": {"@type": "Answer", "text": "A Solana proposal that cuts rent per byte by 90% in five steps. Step 1 went live on September 3, 2026, step 2 on September 11 and step 3 on December 9."}}, {"@type": "Question", "name": "Do I get money back from my old token accounts?", "acceptedAnswer": {"@type": "Answer", "text": "You always get the deposit back when you close an account. The rent cut does not change deposits on existing accounts."}}, {"@type": "Question", "name": "When will Solana rent be cut by 90%?", "acceptedAnswer": {"@type": "Answer", "text": "After step 5. Steps 4 and 5 have no announced dates yet."}}]}</script>
 </head>
 <body>
 <header>
@@ -79,20 +79,20 @@ twq('config','rfyik');
       <nav aria-label="Breadcrumb"><a class="back" href="/blog/">← All posts</a></nav>
       <div class="chips"><span class="chip">News</span><span class="chip">Explainer</span></div>
       <h1>Solana Rent Cut: SIMD-0437 and Cheaper Token Accounts</h1>
-      <p class="lede">Solana&#x27;s rent cut explained. SIMD-0437 lowers rent by 90% in five steps. Step 1 is live, token accounts get cheaper, and existing deposits stay the same.</p>
+      <p class="lede">Solana&#x27;s rent cut explained. SIMD-0437 lowers rent by 90% in five steps. Steps 1 to 3 are live, token accounts get cheaper, and existing deposits stay the same.</p>
       <div class="byline"><img src="/assets/icon.png" alt=""><span><b>DegenKit</b><i>November 20, 2026 · 5 min read</i></span></div>
     </div>
     <div class="cover hero"><img src="/blog/img/solana-rent-cut-simd-0437-cover.webp" alt="A dark technical cover with a glowing wireframe storage token and falling cost readouts beside the headline Solana rent cut." loading="lazy" decoding="async"></div>
     <div class="prose">
-<p>SIMD-0437 cuts Solana&#x27;s rent, the refundable deposit every account must hold, by 90% in five steps. Step 1 went live on mainnet on September 3, 2026, lowering rent about 9%. When all five steps are done, a standard SPL token account deposit falls from about $0.16 to about $0.016. Existing accounts keep their deposits, and rent stays refundable when an account closes.</p>
-<aside class="callout note"><strong>Key facts</strong><ul><li><strong>Proposal:</strong> SIMD-0437, authored by Anza engineer Igor Durovic.</li><li><strong>Step 1:</strong> live on mainnet <strong>September 3, 2026</strong>. lamports per byte <strong>6,960 → 6,333</strong> (about 9%).</li><li><strong>End state:</strong> <strong>696</strong> lamports per byte, a <strong>90%</strong> cut. Steps 2–5 have no announced dates.</li><li><strong>Token account deposit:</strong> about <strong>$0.16 → $0.016</strong> at full completion (Solana Compass).</li></ul></aside>
+<p>SIMD-0437 cuts Solana&#x27;s rent, the refundable deposit every account must hold, by 90% in five steps. Step 1 went live on mainnet on September 3, 2026, and step 3 on December 9 (about 63% so far). When all five steps are done, a standard SPL token account deposit falls from about $0.16 to about $0.016. Existing accounts keep their deposits, and rent stays refundable when an account closes.</p>
+<aside class="callout note"><strong>Key facts</strong><ul><li><strong>Proposal:</strong> SIMD-0437, authored by Anza engineer Igor Durovic.</li><li><strong>Step 1:</strong> live on mainnet <strong>September 3, 2026</strong>. lamports per byte <strong>6,960 → 6,333</strong> (about 9%).</li><li><strong>Steps 2 and 3:</strong> live <strong>September 11</strong> (5,080) and <strong>December 9, 2026</strong> (2,575, epoch 1110). A new token account now needs about <strong>0.00075 SOL</strong>.</li><li><strong>End state:</strong> <strong>696</strong> lamports per byte, a <strong>90%</strong> cut. Steps 4 and 5 have no announced dates.</li><li><strong>Token account deposit:</strong> about <strong>$0.16 → $0.016</strong> at full completion (Solana Compass).</li></ul></aside>
 <h2 id="what-is-rent-on-solana">What is rent on Solana?</h2>
 <p>Every Solana account holds a small SOL deposit so it is &quot;rent-exempt&quot;. The deposit scales with the account&#x27;s size in bytes. It is not a fee you lose: you get it back when the account closes. For token creators it shows up in three places:</p>
 <ul><li>the <strong>mint account</strong> created with your token,</li><li>each holder&#x27;s <strong>token account</strong> (paid by whoever creates it, often the buyer or the airdrop sender),</li><li>the <strong>metadata account</strong>.</li></ul>
 <p>See <a href="/blog/solana-fees-and-rent-explained/">Solana fees and rent explained</a>.</p>
 <figure><img src="/blog/img/solana-rent-cut-simd-0437-1.webp" alt="Where rent appears for a Solana token: mint account, holder token accounts and metadata account, each a refundable deposit." loading="lazy" decoding="async"><figcaption>Rent is a deposit, not a fee.</figcaption></figure>
 <h2 id="what-are-the-five-steps">What are the five steps?</h2>
-<div class="tbl"><table><thead><tr><th>Step</th><th>Lamports per byte</th><th>Total cut</th><th>Status</th></tr></thead><tbody><tr><td>Before step 1</td><td>6,960</td><td>—</td><td>—</td></tr><tr><td>1</td><td>6,333</td><td>~9%</td><td>Live, Sept 3</td></tr><tr><td>2</td><td>5,080</td><td>~27%</td><td>Not dated</td></tr><tr><td>3</td><td>2,575</td><td>~63%</td><td>Not dated</td></tr><tr><td>4</td><td>1,322</td><td>~81%</td><td>Not dated</td></tr><tr><td>5</td><td>696</td><td>90%</td><td>Not dated</td></tr></tbody></table></div>
+<div class="tbl"><table><thead><tr><th>Step</th><th>Lamports per byte</th><th>Total cut</th><th>Status</th></tr></thead><tbody><tr><td>Before step 1</td><td>6,960</td><td>—</td><td>—</td></tr><tr><td>1</td><td>6,333</td><td>~9%</td><td>Live, Sept 3</td></tr><tr><td>2</td><td>5,080</td><td>~27%</td><td>Live, Sept 11</td></tr><tr><td>3</td><td>2,575</td><td>~63%</td><td>Live, Dec 9</td></tr><tr><td>4</td><td>1,322</td><td>~81%</td><td>Not dated</td></tr><tr><td>5</td><td>696</td><td>90%</td><td>Not dated</td></tr></tbody></table></div>
 <p>Each step is its own feature gate, with a fallback gate. A separate proposal, SIMD-0392, allows rent to be raised back if state growth calls for it.</p>
 <figure><video src="/blog/img/solana-rent-cut-simd-0437-demo.mp4" autoplay loop muted playsinline preload="metadata" aria-label="The Solana rent cut in 20 seconds: five steps, step one live, token accounts falling toward a tenth of the old deposit."></video></figure>
 <h2 id="how-much-cheaper-do-token-accounts-get">How much cheaper do token accounts get?</h2>
@@ -105,17 +105,17 @@ twq('config','rfyik');
 <h2 id="why-is-solana-cutting-rent-now">Why is Solana cutting rent now?</h2>
 <p>Solana has cut slot times, raised block compute and widened transactions during 2026. Rent was one of the last fixed costs that grew with SOL&#x27;s price. The cut is phased so validators can watch state growth after each step, and SIMD-0392 is the brake if storage grows too fast.</p>
 <h2 id="what-are-the-risks">What are the risks?</h2>
-<ul><li><strong>Spam:</strong> cheaper accounts make account spam cheaper too, which is why the cut is phased.</li><li><strong>Reversal:</strong> rent can be raised again under SIMD-0392.</li><li><strong>No dates:</strong> steps 2 to 5 have no announced schedule.</li></ul>
+<ul><li><strong>Spam:</strong> cheaper accounts make account spam cheaper too, which is why the cut is phased.</li><li><strong>Reversal:</strong> rent can be raised again under SIMD-0392.</li><li><strong>No dates:</strong> steps 4 and 5 have no announced schedule.</li></ul>
 <p>You can lose money in crypto. This is not financial advice.</p>
 <h2 id="faq">FAQ</h2>
 <h3 id="what-is-simd-0437">What is SIMD-0437?</h3>
-<p>A Solana proposal that cuts rent per byte by 90% in five steps. Step 1 went live on September 3, 2026.</p>
+<p>A Solana proposal that cuts rent per byte by 90% in five steps. Step 1 went live on September 3, 2026, step 2 on September 11 and step 3 on December 9.</p>
 <h3 id="do-i-get-money-back-from-my-old-token-accounts">Do I get money back from my old token accounts?</h3>
 <p>You always get the deposit back when you close an account. The rent cut does not change deposits on existing accounts.</p>
 <h3 id="when-will-solana-rent-be-cut-by-90">When will Solana rent be cut by 90%?</h3>
-<p>After step 5. Steps 2 to 5 have no announced dates yet.</p>
+<p>After step 5. Steps 4 and 5 have no announced dates yet.</p>
 <h2 id="sources">Sources</h2>
-<ul><li><a href="https://solanacompass.com/news/simd-0437-step-1-goes-live-on-solana-mainnet-beginning-a-five-phase-rent-reduction" target="_blank" rel="noopener noreferrer">Solana Compass: SIMD-0437 step 1 live on mainnet</a></li><li><a href="https://solana.com/upgrades" target="_blank" rel="noopener noreferrer">Solana: Network upgrades</a></li><li><a href="https://solana.com/docs/core/accounts" target="_blank" rel="noopener noreferrer">Solana docs: Accounts and rent</a></li></ul>
+<ul><li><a href="https://solanacompass.com/news/simd-0437-step-1-goes-live-on-solana-mainnet-beginning-a-five-phase-rent-reduction" target="_blank" rel="noopener noreferrer">Solana Compass: SIMD-0437 step 1 live on mainnet</a></li><li><a href="https://solanacompass.com/news/solana-rent-reduction-step-3-is-live-on-mainnet-nearly-halving-new-account-deposits" target="_blank" rel="noopener noreferrer">Solana Compass: Rent reduction step 3 live on mainnet</a></li><li><a href="https://solana.com/upgrades" target="_blank" rel="noopener noreferrer">Solana: Network upgrades</a></li><li><a href="https://solana.com/docs/core/accounts" target="_blank" rel="noopener noreferrer">Solana docs: Accounts and rent</a></li></ul>
 <p>Create a Solana token at today&#x27;s lower rent with the <a href="/launch/">DegenKit token generator</a>.</p>
     </div>
     <div class="share">
@@ -130,26 +130,26 @@ twq('config','rfyik');
       <a class="btn-launch" href="/launch/">Launch App</a>
     </aside>
   </article>
-  <section class="related"><h3>Keep reading</h3><div class="grid"><a class="card" href="/blog/dtcc-solana-tokenization/">
-  <div class="cover"><img src="/blog/img/dtcc-solana-tokenization-cover.webp" alt="A dark technical cover with a glowing wireframe building-block token and settlement readouts beside the headline DTCC connects to Solana." loading="lazy" decoding="async"></div>
+  <section class="related"><h3>Keep reading</h3><div class="grid"><a class="card" href="/blog/biggest-crypto-liquidation-days/">
+  <div class="cover"><img src="/blog/img/biggest-crypto-liquidation-days-cover.webp" alt="A glossy 3D crimson coin with a down arrow glyph floating over a soft gradient beside the headline Biggest crypto liquidation days." loading="lazy" decoding="async"></div>
   <div class="c-body">
-    <div class="c-meta"><span class="chip">News</span><span class="chip">Explainer</span><span>November 23, 2026</span></div>
-    <h2>DTCC Connects to Solana: Tokenized Securities in 2027</h2>
-    <p>DTCC plans to connect its Tokenization Service to Solana in the second half of 2027. What DTCC does, what it means for tokenized securities, and why it matters.</p>
+    <div class="c-meta"><span class="chip">Explainer</span><span class="chip">News</span><span>December 10, 2026</span></div>
+    <h2>Biggest Crypto Liquidation Days in History, Ranked</h2>
+    <p>The biggest crypto liquidation days in history, ranked by CoinGlass data. October 2025 tops the list, and December 4, 2026 is now fifth. What caused each one.</p>
   </div>
-</a><a class="card" href="/blog/hyperliquid-hip-3-explained/">
-  <div class="cover"><img src="/blog/img/hyperliquid-hip-3-explained-cover.webp" alt="A dark technical cover with a glowing wireframe order-book token and market readouts beside the headline Hyperliquid HIP-3 explained." loading="lazy" decoding="async"></div>
+</a><a class="card" href="/blog/bitcoin-crash-december-2026/">
+  <div class="cover"><img src="/blog/img/bitcoin-crash-december-2026-cover.webp" alt="A glossy 3D red coin with a falling arrow glyph floating over a soft gradient beside the headline Bitcoin crash December 2026." loading="lazy" decoding="async"></div>
   <div class="c-body">
-    <div class="c-meta"><span class="chip">News</span><span class="chip">Explainer</span><span>November 23, 2026</span></div>
-    <h2>Hyperliquid HIP-3 Explained: Builder Perps, Stakes and Slashing</h2>
-    <p>Hyperliquid HIP-3 explained. Anyone staking 500,000 HYPE can run a perp exchange. How it works, why stocks lead volume, slashing rules and the ICE deal.</p>
+    <div class="c-meta"><span class="chip">News</span><span class="chip">Explainer</span><span>December 10, 2026</span></div>
+    <h2>Bitcoin Crash December 2026: What Happened, Day by Day</h2>
+    <p>The December 2026 bitcoin crash explained. A cryptography warning, heavy leverage and ETF outflows took BTC near $40,900, about 67% below its peak.</p>
   </div>
-</a><a class="card" href="/blog/prediction-markets-on-solana/">
-  <div class="cover"><img src="/blog/img/prediction-markets-on-solana-cover.webp" alt="A dark technical cover with a glowing wireframe probability token and market readouts beside the headline Prediction markets on Solana." loading="lazy" decoding="async"></div>
+</a><a class="card" href="/blog/bitcoin-treasury-companies-selling/">
+  <div class="cover"><img src="/blog/img/bitcoin-treasury-companies-selling-cover.webp" alt="A glossy 3D gold coin with a building glyph floating over a soft gradient beside the headline Bitcoin treasury companies." loading="lazy" decoding="async"></div>
   <div class="c-body">
-    <div class="c-meta"><span class="chip">News</span><span class="chip">Explainer</span><span>November 23, 2026</span></div>
-    <h2>Prediction Markets on Solana: Jupiter, Pump.fun and Polymarket</h2>
-    <p>Prediction markets on Solana explained. Jupiter added Polymarket in February 2026, pump.fun added a Predict tab in November. How they work, limits and risks.</p>
+    <div class="c-meta"><span class="chip">News</span><span class="chip">Explainer</span><span>December 10, 2026</span></div>
+    <h2>Bitcoin Treasury Companies Start Selling: Metaplanet, GameStop</h2>
+    <p>Bitcoin treasury companies under pressure in December 2026. Metaplanet may sell up to 15%, GameStop sold all 3,858 BTC, and what mNAV below 1 means.</p>
   </div>
 </a></div></section>
 </main>

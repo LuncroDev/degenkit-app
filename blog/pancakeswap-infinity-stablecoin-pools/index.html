@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18369032243"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18369032243');
+</script>
+<!-- X Pixel base code -->
+<script>
+!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+twq('config','rfyik');
+</script>
+<!-- End X Pixel base code -->
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Add Liquidity to PancakeSwap v4 Stable Pools | DegenKit</title>
+<meta name="description" content="How to add liquidity to PancakeSwap v4, now called Infinity, stablecoin pools. LBAMM vs CLAMM vs StableSwap, step-by-step setup, fees, CAKE rewards and the…">
+<link rel="canonical" href="https://degenkit.app/blog/pancakeswap-infinity-stablecoin-pools/">
+<link rel="alternate" type="application/rss+xml" title="DegenKit Blog" href="/blog/rss.xml">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0B0B0E">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-18">
+<meta property="og:image:alt" content="Two giant planets over glowing golden pools under a warm sky with a small walking figure, beside the headline PancakeSwap v4 stablecoin pools.">
+<meta property="article:tag" content="Guide">
+<meta property="article:tag" content="BNB Chain">
+<meta property="og:site_name" content="DegenKit">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Add Liquidity to PancakeSwap v4 Stable Pools | DegenKit">
+<meta property="og:description" content="How to add liquidity to PancakeSwap v4, now called Infinity, stablecoin pools. LBAMM vs CLAMM vs StableSwap, step-by-step setup, fees, CAKE rewards and the risks to know.">
+<meta property="og:url" content="https://degenkit.app/blog/pancakeswap-infinity-stablecoin-pools/">
+<meta property="og:image" content="https://degenkit.app/blog/img/pancakeswap-infinity-stablecoin-pools-cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@DegenKitApp">
+<meta name="twitter:title" content="Add Liquidity to PancakeSwap v4 Stable Pools | DegenKit">
+<meta name="twitter:description" content="How to add liquidity to PancakeSwap v4, now called Infinity, stablecoin pools. LBAMM vs CLAMM vs StableSwap, step-by-step setup, fees, CAKE rewards and the risks to know.">
+<meta name="twitter:image" content="https://degenkit.app/blog/img/pancakeswap-infinity-stablecoin-pools-cover.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/theme-icons.css">
+<link rel="stylesheet" href="/assets/blog.css">
+<script>try{var t=localStorage.getItem('degenkit-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to Add Liquidity to PancakeSwap v4 (Infinity) Stablecoin Pools", "description": "How to add liquidity to PancakeSwap v4, now called Infinity, stablecoin pools. LBAMM vs CLAMM vs StableSwap, step-by-step setup, fees, CAKE rewards and the risks to know.", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://degenkit.app/blog/pancakeswap-infinity-stablecoin-pools/"}, "url": "https://degenkit.app/blog/pancakeswap-infinity-stablecoin-pools/", "inLanguage": "en", "image": "https://degenkit.app/blog/img/pancakeswap-infinity-stablecoin-pools-cover.webp", "keywords": "Guide, BNB Chain", "author": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/"}, "publisher": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/", "logo": {"@type": "ImageObject", "url": "https://degenkit.app/assets/icon.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DegenKit", "item": "https://degenkit.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://degenkit.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "How to Add Liquidity to PancakeSwap v4 (Infinity) Stablecoin Pools", "item": "https://degenkit.app/blog/pancakeswap-infinity-stablecoin-pools/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is PancakeSwap v4 the same as Infinity?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. PancakeSwap renamed v4 to Infinity when it launched in April 2025."}}, {"@type": "Question", "name": "Which pool is best for USDT/USDC?", "acceptedAnswer": {"@type": "Answer", "text": "LBAMM or StableSwap pools suit tightly pegged pairs; CLAMM works for active range management."}}, {"@type": "Question", "name": "Do Infinity pools earn CAKE?", "acceptedAnswer": {"@type": "Answer", "text": "Selected Infinity pools earn CAKE emissions automatically under PancakeSwap's program."}}]}</script>
+</head>
+<body>
+<header>
+  <div class="header-row">
+    <a class="logo" href="/"><img src="/assets/icon.png" alt="" class="logo-icon"><span class="logo-text">DegenKit</span></a>
+    <nav class="site-nav">
+      <a class="navlink" href="/#features">Features</a>
+      <a class="navlink" href="/#roadmap">Roadmap</a>
+      <a class="navlink" href="/tools/">Tools</a>
+      <a class="navlink" href="/club/">Club</a>
+      <a class="navlink" href="/docs/">Docs</a>
+      <a class="navlink" href="/blog/">Blog</a>
+      <a class="navlink" href="/#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light/dark theme" title="Toggle theme">◐</button>
+      <a class="btn-launch" href="/launch/">Launch App</a>
+    </div>
+  </div>
+</header>
+<main class="bwrap">
+  <article class="post">
+    <div class="p-head">
+      <nav aria-label="Breadcrumb"><a class="back" href="/blog/">← All posts</a></nav>
+      <div class="chips"><span class="chip">Guide</span><span class="chip">BNB Chain</span></div>
+      <h1>How to Add Liquidity to PancakeSwap v4 (Infinity) Stablecoin Pools</h1>
+      <p class="lede">How to add liquidity to PancakeSwap v4, now called Infinity, stablecoin pools. LBAMM vs CLAMM vs StableSwap, step-by-step setup, fees, CAKE rewards and the risks to know.</p>
+      <div class="byline"><img src="/assets/icon.png" alt=""><span><b>DegenKit</b><i>December 18, 2026 · 4 min read</i></span></div>
+    </div>
+    <div class="cover hero"><img src="/blog/img/pancakeswap-infinity-stablecoin-pools-cover.webp" alt="Two giant planets over glowing golden pools under a warm sky with a small walking figure, beside the headline PancakeSwap v4 stablecoin pools." loading="lazy" decoding="async"></div>
+    <div class="prose">
+<p>PancakeSwap v4 is now called PancakeSwap Infinity. To add liquidity to an Infinity stablecoin pool, open the Liquidity page, switch to the Infinity view, pick a pool such as USDT/USDC, choose the pool type and price range, enter amounts, approve both tokens and confirm. Liquidity Book (LBAMM) and StableSwap pools suit stable pairs best.</p>
+<aside class="callout note"><strong>Not affiliated</strong><p>DegenKit is independent and not affiliated with PancakeSwap or BNB Chain. Steps follow PancakeSwap&#x27;s published guides; the interface may change.</p></aside>
+<aside class="callout note"><strong>Key facts</strong><ul><li><strong>Renamed:</strong> PancakeSwap v4 became <strong>Infinity</strong>, live since <strong>April 2025</strong>.</li><li><strong>Pool types:</strong> CLAMM, LBAMM and <strong>Infinity StableSwap</strong> (permissionless).</li><li><strong>Chains:</strong> BNB Chain, Base, Robinhood Chain (July 2026) and Arc (September 2026) (Crypto Briefing).</li><li><strong>Volume:</strong> Infinity daily volume ran about <strong>$270–290M</strong> in 2026, much of it stablecoin pairs.</li></ul></aside>
+<h2 id="which-pool-type-fits-stablecoins">Which pool type fits stablecoins?</h2>
+<div class="tbl"><table><thead><tr><th>Type</th><th>How it works</th><th>Best for</th></tr></thead><tbody><tr><td>LBAMM (Liquidity Book)</td><td>Liquidity in price bins</td><td>Passive LPs on stable pairs</td></tr><tr><td>CLAMM (concentrated)</td><td>Liquidity in a chosen range</td><td>Active LPs who adjust ranges</td></tr><tr><td>Infinity StableSwap</td><td>Curve-style math via a hook</td><td>Tightly pegged pairs like USDT/USDC</td></tr></tbody></table></div>
+<p>PancakeSwap describes LBAMM as ideal for passive liquidity providers on low-volatility pairs.</p>
+<figure><img src="/blog/img/pancakeswap-infinity-stablecoin-pools-1.webp" alt="PancakeSwap Infinity pool types: LBAMM bins, CLAMM ranges and StableSwap for pegged pairs." loading="lazy" decoding="async"><figcaption>Pick the pool type.</figcaption></figure>
+<h2 id="how-do-you-add-liquidity-step-by-step">How do you add liquidity step by step?</h2>
+<ol><li><strong>Open PancakeSwap</strong> and go to <strong>Liquidity</strong>.</li><li><strong>Toggle Infinity</strong> to see hook-enabled pools.</li><li><strong>Choose the pair</strong>, for example USDT/USDC, and the pool type.</li><li><strong>Set the range</strong>: narrow for stable pairs, around 1.00.</li><li><strong>Enter amounts</strong> for both tokens.</li><li><strong>Approve</strong> each token, then <strong>confirm</strong> the deposit.</li><li><strong>Check your position</strong> under My Positions.</li></ol>
+<h2 id="what-fees-and-rewards-do-lps-earn">What fees and rewards do LPs earn?</h2>
+<p>LPs earn a share of trading fees when their liquidity is used. Infinity lets pools use static or dynamic fees set by hooks. Under the CAKE Emission Program, liquidity added to selected Infinity pools can earn CAKE automatically. Check each pool&#x27;s fee and reward status before depositing.</p>
+<figure><video src="/blog/img/pancakeswap-infinity-stablecoin-pools-demo.mp4" autoplay loop muted playsinline preload="metadata" aria-label="How to add liquidity to PancakeSwap Infinity stablecoin pools in 20 seconds: pool type, range, deposit and rewards."></video></figure>
+<h2 id="can-you-create-your-own-stablecoin-pool">Can you create your own stablecoin pool?</h2>
+<p>Yes. Infinity StableSwap pools are permissionless: anyone can create one from the Farm/Liquidity page with Create Pool. For a new token, though, pairing with BNB or a stablecoin in a standard pool is more common. See <a href="/blog/add-liquidity-pancakeswap/">add liquidity on PancakeSwap</a> and <a href="/blog/sol-or-usdc-liquidity-pair/">SOL or USDC liquidity pair</a>.</p>
+<figure><img src="/blog/img/pancakeswap-infinity-stablecoin-pools-2.webp" alt="Adding a new token on PancakeSwap: create the token, choose a pair, add liquidity, lock the position." loading="lazy" decoding="async"><figcaption>From token to pool.</figcaption></figure>
+<h2 id="what-are-the-specific-risks-for-stablecoin-lps">What are the specific risks for stablecoin LPs?</h2>
+<ul><li><strong>Depeg risk:</strong> if one stablecoin loses its peg, the pool fills with the weaker coin.</li><li><strong>Out-of-range:</strong> concentrated positions stop earning when price leaves the range.</li><li><strong>Hook risk:</strong> custom hooks add contract complexity.</li><li><strong>Smart-contract risk</strong> in any DeFi pool.</li></ul>
+<h2 id="how-does-this-help-token-creators-on-bnb-chain">How does this help token creators on BNB Chain?</h2>
+<p>Stablecoin pools give a token a steady quote price, which buyers may find easier to read than a BNB pair. Infinity also cut pool creation gas sharply, per PancakeSwap&#x27;s launch materials. See <a href="/blog/bep20-token-generator/">create a BEP-20 token</a> and <a href="/blog/what-is-a-liquidity-pool/">what is a liquidity pool</a>.</p>
+<h2 id="how-do-you-manage-the-position-after-depositing">How do you manage the position after depositing?</h2>
+<p>Check your position weekly. In a concentrated or bin-based pool, earnings stop when the price leaves your range, so rebalance if one stablecoin drifts. Claim CAKE rewards if the pool earns them and decide whether to compound. Watch news on the stablecoins themselves: a depeg warning is the main reason to exit a stable pool early. Removing liquidity returns both tokens in their current ratio, plus earned fees.</p>
+<h2 id="what-are-the-risks">What are the risks?</h2>
+<ul><li><strong>Depegs</strong> in stablecoin pairs.</li><li><strong>Impermanent loss</strong> in volatile pairs.</li><li><strong>Interface changes</strong>; follow the latest PancakeSwap guide.</li></ul>
+<p>You can lose money in crypto. This is not financial advice.</p>
+<h2 id="faq">FAQ</h2>
+<h3 id="is-pancakeswap-v4-the-same-as-infinity">Is PancakeSwap v4 the same as Infinity?</h3>
+<p>Yes. PancakeSwap renamed v4 to Infinity when it launched in April 2025.</p>
+<h3 id="which-pool-is-best-for-usdt-usdc">Which pool is best for USDT/USDC?</h3>
+<p>LBAMM or StableSwap pools suit tightly pegged pairs; CLAMM works for active range management.</p>
+<h3 id="do-infinity-pools-earn-cake">Do Infinity pools earn CAKE?</h3>
+<p>Selected Infinity pools earn CAKE emissions automatically under PancakeSwap&#x27;s program.</p>
+<h2 id="sources">Sources</h2>
+<ul><li><a href="https://blog.pancakeswap.finance/articles/otkrytie-dostupnogo-servisa-dlya-1-5-millionov-" target="_blank" rel="noopener noreferrer">PancakeSwap blog: How to add liquidity on Infinity</a></li><li><a href="https://docs.pancakeswap.finance/trade/stableswap/infinity-stableswap" target="_blank" rel="noopener noreferrer">PancakeSwap docs: Infinity StableSwap</a></li><li><a href="https://cryptobriefing.com/pancakeswap-infinity-150-billion-trading-volume/" target="_blank" rel="noopener noreferrer">Crypto Briefing: PancakeSwap Infinity passes $150B</a></li></ul>
+<p>Create a BEP-20 token for your pool on the <a href="/launch/">DegenKit token generator</a>.</p>
+    </div>
+    <div class="share">
+      <b>Share this post</b>
+      <div class="share-btns">
+        <a class="s-x" href="https://x.com/intent/post?text=How%20to%20Add%20Liquidity%20to%20PancakeSwap%20v4%20%28Infinity%29%20Stablecoin%20Pools%20%E2%80%94%20via%20%40DegenKitApp&amp;url=https%3A%2F%2Fdegenkit.app%2Fblog%2Fpancakeswap-infinity-stablecoin-pools%2F" target="_blank" rel="noopener noreferrer">Share on 𝕏</a>
+        <button class="s-copy" type="button" data-copy="https://degenkit.app/blog/pancakeswap-infinity-stablecoin-pools/">Copy link</button>
+      </div>
+    </div>
+    <aside class="cta">
+      <div><h3>Ready to launch your token?</h3><p>Pick a network, set the details, sign once. No code.</p></div>
+      <a class="btn-launch" href="/launch/">Launch App</a>
+    </aside>
+  </article>
+  <section class="related"><h3>Keep reading</h3><div class="grid"><a class="card" href="/blog/add-liquidity-pancakeswap/">
+  <div class="cover"><img src="/blog/img/add-liquidity-pancakeswap-cover.webp" alt="A cream poster with a headline about adding liquidity on PancakeSwap beside teal halftone shapes and a drops symbol." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">BNB Chain</span><span class="chip">Guide</span><span>November 16, 2026</span></div>
+    <h2>How to Add Liquidity on PancakeSwap for a New Token</h2>
+    <p>How to add liquidity on PancakeSwap for a new BNB Chain token. Choose V2 or V3, pair it with BNB, set the starting price and decide what to do with the LP.</p>
+  </div>
+</a><a class="card" href="/blog/add-token-logo-etherscan/">
+  <div class="cover"><img src="/blog/img/add-token-logo-etherscan-cover.webp" alt="A cream poster with a headline about adding a token logo on Etherscan beside pink halftone shapes and a tag symbol." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">Ethereum</span><span class="chip">Base</span><span class="chip">BNB Chain</span><span>November 16, 2026</span></div>
+    <h2>How to Add a Token Logo on Etherscan, BaseScan or BscScan</h2>
+    <p>How to add a token logo on Etherscan. The token info form, the requirements (verified source, website, domain email, 256x256 PNG) and how long review takes.</p>
+  </div>
+</a><a class="card" href="/blog/add-token-to-metamask/">
+  <div class="cover"><img src="/blog/img/add-token-to-metamask-cover.webp" alt="A cream poster with a headline about adding a token to MetaMask beside orange halftone shapes and a plus symbol." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">Ethereum</span><span class="chip">Base</span><span class="chip">BNB Chain</span><span>November 16, 2026</span></div>
+    <h2>How to Add a Token to MetaMask on Ethereum, Base or BNB</h2>
+    <p>How to add a token to MetaMask. Pick the right network, use Manage tokens and Add custom token with the contract address, and avoid fake tokens.</p>
+  </div>
+</a></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo"><img src="/assets/icon.png" alt="" class="logo-icon"><span class="logo-text">DegenKit</span></div>
+        <p>Token creation, without the guesswork. Launch on Solana, Ethereum, BNB Chain, Base, Robinhood Chain and Elysium.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h4>Site</h4><a href="/">Home</a><a href="/launch/">Launch App</a><a href="/docs/">Docs</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a></div>
+        <div class="footer-col"><h4>Legal</h4><a href="/terms/">Terms &amp; Conditions</a><a href="/security/">Security</a><a href="/privacy/">Privacy Policy</a></div>
+        <div class="footer-col"><h4>Help</h4><a href="/support/">Support</a></div>
+      </div>
+    </div>
+    <a class="tp-badge" href="https://www.trustpilot.com/evaluate/degenkit.app" target="_blank" rel="noopener" aria-label="Review DegenKit on Trustpilot" style="display:inline-flex;align-items:center;gap:8px;margin:18px 0 6px;padding:9px 14px;border:1px solid #00b67a;border-radius:8px;color:inherit;text-decoration:none;font-size:13.5px;font-weight:600;line-height:1;"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#00b67a"/><path d="M12 4.2l2.3 5.1 5.5.5-4.2 3.7 1.3 5.4L12 16l-4.9 2.9 1.3-5.4L4.2 9.8l5.5-.5z" fill="#fff"/></svg><span>Review us on Trustpilot</span></a>
+    <div class="footer-bottom">
+      <p>© 2026 DegenKit. All rights reserved.</p>
+      <div class="footer-socials"><a class="social-icn" href="https://x.com/DegenKitApp" target="_blank" rel="noopener" aria-label="X / Twitter">𝕏</a></div>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById('themeToggle');
+if(b)b.addEventListener('click',function(){var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('degenkit-theme',n)}catch(e){}});
+document.querySelectorAll('[data-copy]').forEach(function(el){el.addEventListener('click',function(){var u=el.getAttribute('data-copy'),t=el.textContent;
+(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){el.textContent='Copied ✓';setTimeout(function(){el.textContent=t},1600)}).catch(function(){window.prompt('Copy link',u)})})});})();
+</script>
+</body>
+</html>

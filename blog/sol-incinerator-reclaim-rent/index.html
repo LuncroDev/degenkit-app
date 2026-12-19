@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18369032243"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18369032243');
+</script>
+<!-- X Pixel base code -->
+<script>
+!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+twq('config','rfyik');
+</script>
+<!-- End X Pixel base code -->
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Sol Incinerator: Close Accounts and Reclaim SOL | DegenKit</title>
+<meta name="description" content="Sol Incinerator and similar tools close empty Solana token accounts and return the rent deposit. How much SOL you can reclaim, how it works and what to watch…">
+<link rel="canonical" href="https://degenkit.app/blog/sol-incinerator-reclaim-rent/">
+<link rel="alternate" type="application/rss+xml" title="DegenKit Blog" href="/blog/rss.xml">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0B0B0E">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-18">
+<meta property="og:image:alt" content="A small figure on a dark shore under a black eclipse with a fiery orange corona, beside the headline Sol Incinerator explained.">
+<meta property="article:tag" content="Guide">
+<meta property="article:tag" content="Solana">
+<meta property="og:site_name" content="DegenKit">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Sol Incinerator: Close Accounts and Reclaim SOL | DegenKit">
+<meta property="og:description" content="Sol Incinerator and similar tools close empty Solana token accounts and return the rent deposit. How much SOL you can reclaim, how it works and what to watch for.">
+<meta property="og:url" content="https://degenkit.app/blog/sol-incinerator-reclaim-rent/">
+<meta property="og:image" content="https://degenkit.app/blog/img/sol-incinerator-reclaim-rent-cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@DegenKitApp">
+<meta name="twitter:title" content="Sol Incinerator: Close Accounts and Reclaim SOL | DegenKit">
+<meta name="twitter:description" content="Sol Incinerator and similar tools close empty Solana token accounts and return the rent deposit. How much SOL you can reclaim, how it works and what to watch for.">
+<meta name="twitter:image" content="https://degenkit.app/blog/img/sol-incinerator-reclaim-rent-cover.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/theme-icons.css">
+<link rel="stylesheet" href="/assets/blog.css">
+<script>try{var t=localStorage.getItem('degenkit-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Sol Incinerator Explained: Close Token Accounts, Reclaim SOL", "description": "Sol Incinerator and similar tools close empty Solana token accounts and return the rent deposit. How much SOL you can reclaim, how it works and what to watch for.", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://degenkit.app/blog/sol-incinerator-reclaim-rent/"}, "url": "https://degenkit.app/blog/sol-incinerator-reclaim-rent/", "inLanguage": "en", "image": "https://degenkit.app/blog/img/sol-incinerator-reclaim-rent-cover.webp", "keywords": "Guide, Solana", "author": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/"}, "publisher": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/", "logo": {"@type": "ImageObject", "url": "https://degenkit.app/assets/icon.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DegenKit", "item": "https://degenkit.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://degenkit.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "Sol Incinerator Explained: Close Token Accounts, Reclaim SOL", "item": "https://degenkit.app/blog/sol-incinerator-reclaim-rent/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Sol Incinerator?", "acceptedAnswer": {"@type": "Answer", "text": "A Solana wallet tool that closes empty token accounts and burns unwanted tokens or NFTs to return rent SOL."}}, {"@type": "Question", "name": "How much SOL is in an empty token account?", "acceptedAnswer": {"@type": "Answer", "text": "About 0.00204 SOL for accounts opened before September 2026. Accounts opened between September 11 and December 9, 2026 hold about 0.00149 SOL, and newer ones about 0.00075 SOL."}}, {"@type": "Question", "name": "Is closing token accounts safe?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if the account is empty and you use a trusted tool. The network refunds the deposit."}}]}</script>
+</head>
+<body>
+<header>
+  <div class="header-row">
+    <a class="logo" href="/"><img src="/assets/icon.png" alt="" class="logo-icon"><span class="logo-text">DegenKit</span></a>
+    <nav class="site-nav">
+      <a class="navlink" href="/#features">Features</a>
+      <a class="navlink" href="/#roadmap">Roadmap</a>
+      <a class="navlink" href="/tools/">Tools</a>
+      <a class="navlink" href="/club/">Club</a>
+      <a class="navlink" href="/docs/">Docs</a>
+      <a class="navlink" href="/blog/">Blog</a>
+      <a class="navlink" href="/#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light/dark theme" title="Toggle theme">◐</button>
+      <a class="btn-launch" href="/launch/">Launch App</a>
+    </div>
+  </div>
+</header>
+<main class="bwrap">
+  <article class="post">
+    <div class="p-head">
+      <nav aria-label="Breadcrumb"><a class="back" href="/blog/">← All posts</a></nav>
+      <div class="chips"><span class="chip">Guide</span><span class="chip">Solana</span></div>
+      <h1>Sol Incinerator Explained: Close Token Accounts, Reclaim SOL</h1>
+      <p class="lede">Sol Incinerator and similar tools close empty Solana token accounts and return the rent deposit. How much SOL you can reclaim, how it works and what to watch for.</p>
+      <div class="byline"><img src="/assets/icon.png" alt=""><span><b>DegenKit</b><i>December 18, 2026 · 5 min read</i></span></div>
+    </div>
+    <div class="cover hero"><img src="/blog/img/sol-incinerator-reclaim-rent-cover.webp" alt="A small figure on a dark shore under a black eclipse with a fiery orange corona, beside the headline Sol Incinerator explained." loading="lazy" decoding="async"></div>
+    <div class="prose">
+<p>Every token you hold on Solana lives in its own token account, and each account holds a small refundable SOL deposit called rent. When you sell a token, the empty account stays open with the deposit still inside. Sol Incinerator and similar tools close those empty accounts and send the SOL back to your wallet. Accounts opened before September 2026 hold about 0.00204 SOL each.</p>
+<aside class="callout note"><strong>Not affiliated</strong><p>DegenKit is independent and not affiliated with Sol Incinerator, Raydium, Phantom or any tool named here. Verify any tool before connecting your wallet.</p></aside>
+<aside class="callout note"><strong>Key facts</strong><ul><li><strong>Old deposit:</strong> <strong>0.00203928 SOL</strong> per token account (accounts opened before September 2026).</li><li><strong>New deposit:</strong> about <strong>0.00075 SOL</strong> since the third rent cut on December 9, 2026. Accounts opened between September 11 and December 9 hold about 0.00149 SOL (Solana Compass).</li><li><strong>Rule:</strong> a token account must have a <strong>zero balance</strong> to close; wrapped SOL is the exception (Solana docs).</li><li><strong>Sol Incinerator:</strong> launched in December 2021 by the Sol Slugs team (Solana Compass).</li></ul></aside>
+<h2 id="why-do-empty-token-accounts-hold-sol">Why do empty token accounts hold SOL?</h2>
+<p>Solana charges rent for storage: every account keeps a minimum SOL balance so the network is paid for the space it uses. Selling a token empties its balance but does not close the account. Solana does not close accounts automatically, so active traders build up dozens or hundreds of empty ones. See <a href="/blog/solana-fees-and-rent-explained/">Solana fees and rent explained</a>.</p>
+<figure><img src="/blog/img/sol-incinerator-reclaim-rent-1.webp" alt="Why empty Solana token accounts hold SOL: each token account keeps a rent deposit until it is closed." loading="lazy" decoding="async"><figcaption>Empty, but not free.</figcaption></figure>
+<h2 id="how-much-sol-can-you-reclaim">How much SOL can you reclaim?</h2>
+<div class="tbl"><table><thead><tr><th>Empty accounts</th><th>SOL at 0.00204 each</th></tr></thead><tbody><tr><td>15</td><td>about 0.03 SOL</td></tr><tr><td>100</td><td>about 0.20 SOL</td></tr><tr><td>500</td><td>about 1.02 SOL</td></tr><tr><td>900</td><td>about 1.84 SOL</td></tr></tbody></table></div>
+<p>Accounts opened after Solana&#x27;s rent cuts hold less: about 0.00149 SOL if opened between September 11 and December 9, 2026, and about 0.00075 SOL since then. See <a href="/blog/solana-rent-cut-simd-0437/">Solana rent cut SIMD-0437</a>.</p>
+<h2 id="how-does-a-close-account-tool-work">How does a close-account tool work?</h2>
+<ol><li><strong>Connect your wallet</strong> to the tool.</li><li><strong>The tool scans</strong> your token accounts and lists empty ones.</li><li><strong>You review</strong> the list and the SOL you will get back.</li><li><strong>You sign</strong> batched close instructions.</li><li><strong>The SOL</strong> returns to the destination you approved, usually your wallet.</li></ol>
+<p>Raydium&#x27;s reclaim page, for example, scans SPL Token and Token-2022 accounts read-only and only asks for a signature when you press reclaim.</p>
+<figure><video src="/blog/img/sol-incinerator-reclaim-rent-demo.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Sol Incinerator explained in 20 seconds: why accounts hold rent, how closing works and what to check."></video></figure>
+<h2 id="what-about-burning-tokens">What about burning tokens?</h2>
+<p>Some tools also burn worthless tokens or NFTs so their accounts can be closed. Burning is permanent. Only burn tokens you are sure are worthless, and never burn a token you might want later. Wallets such as Phantom let you burn individual tokens manually.</p>
+<h2 id="how-do-you-stay-safe">How do you stay safe?</h2>
+<ul><li><strong>Use known tools</strong> and type the URL yourself; fake &quot;rent reclaim&quot; sites are a common drainer trick.</li><li><strong>Read every signature</strong>: a close should not transfer your tokens or SOL elsewhere.</li><li><strong>Check the destination</strong> of reclaimed SOL is your own wallet.</li><li><strong>Start small</strong>: close a few accounts first.</li></ul>
+<p>See <a href="/blog/wallet-security-for-token-creators/">wallet security for token creators</a>.</p>
+<figure><img src="/blog/img/sol-incinerator-reclaim-rent-2.webp" alt="How to reclaim SOL safely: known tools, read signatures, check destination, start with a few accounts." loading="lazy" decoding="async"><figcaption>Read before you sign.</figcaption></figure>
+<h2 id="does-closing-accounts-affect-token-creators">Does closing accounts affect token creators?</h2>
+<p>Closing an empty account does not change a token&#x27;s supply or holders. For creators, rent matters at launch: creating a mint and metadata needs rent deposits too. Burning tokens does reduce supply. See <a href="/blog/burn-solana-tokens/">burn Solana tokens</a>.</p>
+<h2 id="can-you-close-accounts-without-a-tool">Can you close accounts without a tool?</h2>
+<p>Yes. Developers can use the Solana CLI or SDK close-account instruction, and some wallets let you burn a token and close its account from the token screen.</p>
+<h2 id="what-are-the-risks">What are the risks?</h2>
+<ul><li><strong>Drainer sites</strong> posing as rent tools.</li><li><strong>Accidental burns</strong> of tokens you wanted.</li><li><strong>Small gains</strong> for light users; check fees first.</li></ul>
+<p>You can lose money in crypto. This is not financial advice.</p>
+<h2 id="faq">FAQ</h2>
+<h3 id="what-is-sol-incinerator">What is Sol Incinerator?</h3>
+<p>A Solana wallet tool that closes empty token accounts and burns unwanted tokens or NFTs to return rent SOL.</p>
+<h3 id="how-much-sol-is-in-an-empty-token-account">How much SOL is in an empty token account?</h3>
+<p>About 0.00204 SOL for accounts opened before September 2026. Accounts opened between September 11 and December 9, 2026 hold about 0.00149 SOL, and newer ones about 0.00075 SOL.</p>
+<h3 id="is-closing-token-accounts-safe">Is closing token accounts safe?</h3>
+<p>Yes, if the account is empty and you use a trusted tool. The network refunds the deposit.</p>
+<h2 id="sources">Sources</h2>
+<ul><li><a href="https://solana.com/developers/docs/tokens/basics/close-account" target="_blank" rel="noopener noreferrer">Solana docs: Close a token account</a></li><li><a href="https://solanacompass.com/projects/Sol_Incinerator" target="_blank" rel="noopener noreferrer">Solana Compass: Sol Incinerator</a></li><li><a href="https://solanacompass.com/tools/solana-token-account-rent-reclaim" target="_blank" rel="noopener noreferrer">Solana Compass: Reclaim token account rent</a></li><li><a href="https://solanacompass.com/news/solana-rent-reduction-step-3-is-live-on-mainnet-nearly-halving-new-account-deposits" target="_blank" rel="noopener noreferrer">Solana Compass: Rent reduction step 3 live on mainnet</a></li><li><a href="https://docs.raydium.io/solana-fundamentals/rent-and-reclaimable-rent" target="_blank" rel="noopener noreferrer">Raydium docs: Reclaimable rent</a></li></ul>
+<p>Create a Solana token with clear rent costs on the <a href="/launch/">DegenKit token generator</a>.</p>
+    </div>
+    <div class="share">
+      <b>Share this post</b>
+      <div class="share-btns">
+        <a class="s-x" href="https://x.com/intent/post?text=Sol%20Incinerator%20Explained%3A%20Close%20Token%20Accounts%2C%20Reclaim%20SOL%20%E2%80%94%20via%20%40DegenKitApp&amp;url=https%3A%2F%2Fdegenkit.app%2Fblog%2Fsol-incinerator-reclaim-rent%2F" target="_blank" rel="noopener noreferrer">Share on 𝕏</a>
+        <button class="s-copy" type="button" data-copy="https://degenkit.app/blog/sol-incinerator-reclaim-rent/">Copy link</button>
+      </div>
+    </div>
+    <aside class="cta">
+      <div><h3>Ready to launch your token?</h3><p>Pick a network, set the details, sign once. No code.</p></div>
+      <a class="btn-launch" href="/launch/">Launch App</a>
+    </aside>
+  </article>
+  <section class="related"><h3>Keep reading</h3><div class="grid"><a class="card" href="/blog/create-token-with-phantom-wallet/">
+  <div class="cover"><img src="/blog/img/create-token-with-phantom-wallet-cover.webp" alt="A giant glowing violet crystal hovering over rings of light with a small figure walking toward it, beside the headline Create a token with Phantom." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">Guide</span><span class="chip">Solana</span><span>December 16, 2026</span></div>
+    <h2>How to Create a Token with Phantom Wallet on Solana, Step by Step</h2>
+    <p>Phantom cannot create tokens by itself, but it can sign for a token generator. How to create a Solana token with Phantom, what it costs in SOL, and what to do after.</p>
+  </div>
+</a><a class="card" href="/blog/meme-coin-generator/">
+  <div class="cover"><img src="/blog/img/meme-coin-generator-cover.webp" alt="A dark technical cover with a glowing smiling-face token wireframe and data readouts beside the headline Meme coin generator." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">Solana</span><span class="chip">Guide</span><span class="chip">Tools</span><span>November 17, 2026</span></div>
+    <h2>Meme Coin Generator: Name, Create and Launch a Meme Coin</h2>
+    <p>Use a meme coin generator to name, create and launch a meme coin without code. Pick a chain, generate a name, create the token and open a pool at your price.</p>
+  </div>
+</a><a class="card" href="/blog/how-to-swap-tokens-on-solana/">
+  <div class="cover"><img src="/blog/img/how-to-swap-tokens-on-solana-cover.webp" alt="A cream poster with a headline about swapping tokens on Solana beside blue halftone shapes and a swap arrows symbol." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">Solana</span><span class="chip">Guide</span><span class="chip">Tools</span><span>November 14, 2026</span></div>
+    <h2>How to Swap Tokens on Solana: Routes, Slippage and Fees</h2>
+    <p>How to swap tokens on Solana with a Jupiter-routed swap. Pick the pair, set slippage, read price impact and avoid the mistakes that make a swap fail or overpay.</p>
+  </div>
+</a></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo"><img src="/assets/icon.png" alt="" class="logo-icon"><span class="logo-text">DegenKit</span></div>
+        <p>Token creation, without the guesswork. Launch on Solana, Ethereum, BNB Chain, Base, Robinhood Chain and Elysium.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h4>Site</h4><a href="/">Home</a><a href="/launch/">Launch App</a><a href="/docs/">Docs</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a></div>
+        <div class="footer-col"><h4>Legal</h4><a href="/terms/">Terms &amp; Conditions</a><a href="/security/">Security</a><a href="/privacy/">Privacy Policy</a></div>
+        <div class="footer-col"><h4>Help</h4><a href="/support/">Support</a></div>
+      </div>
+    </div>
+    <a class="tp-badge" href="https://www.trustpilot.com/evaluate/degenkit.app" target="_blank" rel="noopener" aria-label="Review DegenKit on Trustpilot" style="display:inline-flex;align-items:center;gap:8px;margin:18px 0 6px;padding:9px 14px;border:1px solid #00b67a;border-radius:8px;color:inherit;text-decoration:none;font-size:13.5px;font-weight:600;line-height:1;"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#00b67a"/><path d="M12 4.2l2.3 5.1 5.5.5-4.2 3.7 1.3 5.4L12 16l-4.9 2.9 1.3-5.4L4.2 9.8l5.5-.5z" fill="#fff"/></svg><span>Review us on Trustpilot</span></a>
+    <div class="footer-bottom">
+      <p>© 2026 DegenKit. All rights reserved.</p>
+      <div class="footer-socials"><a class="social-icn" href="https://x.com/DegenKitApp" target="_blank" rel="noopener" aria-label="X / Twitter">𝕏</a></div>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById('themeToggle');
+if(b)b.addEventListener('click',function(){var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('degenkit-theme',n)}catch(e){}});
+document.querySelectorAll('[data-copy]').forEach(function(el){el.addEventListener('click',function(){var u=el.getAttribute('data-copy'),t=el.textContent;
+(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){el.textContent='Copied ✓';setTimeout(function(){el.textContent=t},1600)}).catch(function(){window.prompt('Copy link',u)})})});})();
+</script>
+</body>
+</html>

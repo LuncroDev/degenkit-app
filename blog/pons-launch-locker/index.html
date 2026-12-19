@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18369032243"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18369032243');
+</script>
+<!-- X Pixel base code -->
+<script>
+!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+twq('config','rfyik');
+</script>
+<!-- End X Pixel base code -->
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Pons Launch Locker Explained | DegenKit</title>
+<meta name="description" content="The Pons launch locker explained. How Pons locks liquidity on Robinhood Chain, the active and legacy locker contracts, V1 vs V2 locks, and what a lock does…">
+<link rel="canonical" href="https://degenkit.app/blog/pons-launch-locker/">
+<link rel="alternate" type="application/rss+xml" title="DegenKit Blog" href="/blog/rss.xml">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0B0B0E">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-18">
+<meta property="og:image:alt" content="A tiny figure on violet dunes facing a giant glowing arch gate with a lock glyph, beside the headline Pons launch locker explained.">
+<meta property="article:tag" content="Explainer">
+<meta property="article:tag" content="Robinhood Chain">
+<meta property="og:site_name" content="DegenKit">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Pons Launch Locker Explained | DegenKit">
+<meta property="og:description" content="The Pons launch locker explained. How Pons locks liquidity on Robinhood Chain, the active and legacy locker contracts, V1 vs V2 locks, and what a lock does not protect.">
+<meta property="og:url" content="https://degenkit.app/blog/pons-launch-locker/">
+<meta property="og:image" content="https://degenkit.app/blog/img/pons-launch-locker-cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@DegenKitApp">
+<meta name="twitter:title" content="Pons Launch Locker Explained | DegenKit">
+<meta name="twitter:description" content="The Pons launch locker explained. How Pons locks liquidity on Robinhood Chain, the active and legacy locker contracts, V1 vs V2 locks, and what a lock does not protect.">
+<meta name="twitter:image" content="https://degenkit.app/blog/img/pons-launch-locker-cover.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/theme-icons.css">
+<link rel="stylesheet" href="/assets/blog.css">
+<script>try{var t=localStorage.getItem('degenkit-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Pons Launch Locker Explained: How Pons Locks Liquidity", "description": "The Pons launch locker explained. How Pons locks liquidity on Robinhood Chain, the active and legacy locker contracts, V1 vs V2 locks, and what a lock does not protect.", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://degenkit.app/blog/pons-launch-locker/"}, "url": "https://degenkit.app/blog/pons-launch-locker/", "inLanguage": "en", "image": "https://degenkit.app/blog/img/pons-launch-locker-cover.webp", "keywords": "Explainer, Robinhood Chain", "author": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/"}, "publisher": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/", "logo": {"@type": "ImageObject", "url": "https://degenkit.app/assets/icon.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DegenKit", "item": "https://degenkit.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://degenkit.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "Pons Launch Locker Explained: How Pons Locks Liquidity", "item": "https://degenkit.app/blog/pons-launch-locker/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the Pons launch locker?", "acceptedAnswer": {"@type": "Answer", "text": "The contract that holds liquidity positions for Pons launches so creators cannot withdraw them."}}, {"@type": "Question", "name": "Can Pons liquidity be unlocked?", "acceptedAnswer": {"@type": "Answer", "text": "V2 graduated liquidity is locked permanently with no unlock function, per Decrypt. V1 locks the pool so the creator cannot withdraw it."}}, {"@type": "Question", "name": "Does a locked pool mean a token is safe?", "acceptedAnswer": {"@type": "Answer", "text": "No. It blocks liquidity pulls but not selling by large holders."}}]}</script>
+</head>
+<body>
+<header>
+  <div class="header-row">
+    <a class="logo" href="/"><img src="/assets/icon.png" alt="" class="logo-icon"><span class="logo-text">DegenKit</span></a>
+    <nav class="site-nav">
+      <a class="navlink" href="/#features">Features</a>
+      <a class="navlink" href="/#roadmap">Roadmap</a>
+      <a class="navlink" href="/tools/">Tools</a>
+      <a class="navlink" href="/club/">Club</a>
+      <a class="navlink" href="/docs/">Docs</a>
+      <a class="navlink" href="/blog/">Blog</a>
+      <a class="navlink" href="/#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light/dark theme" title="Toggle theme">◐</button>
+      <a class="btn-launch" href="/launch/">Launch App</a>
+    </div>
+  </div>
+</header>
+<main class="bwrap">
+  <article class="post">
+    <div class="p-head">
+      <nav aria-label="Breadcrumb"><a class="back" href="/blog/">← All posts</a></nav>
+      <div class="chips"><span class="chip">Explainer</span><span class="chip">Robinhood Chain</span></div>
+      <h1>Pons Launch Locker Explained: How Pons Locks Liquidity</h1>
+      <p class="lede">The Pons launch locker explained. How Pons locks liquidity on Robinhood Chain, the active and legacy locker contracts, V1 vs V2 locks, and what a lock does not protect.</p>
+      <div class="byline"><img src="/assets/icon.png" alt=""><span><b>DegenKit</b><i>December 18, 2026 · 5 min read</i></span></div>
+    </div>
+    <div class="cover hero"><img src="/blog/img/pons-launch-locker-cover.webp" alt="A tiny figure on violet dunes facing a giant glowing arch gate with a lock glyph, beside the headline Pons launch locker explained." loading="lazy" decoding="async"></div>
+    <div class="prose">
+<p>The Pons launch locker is the contract that holds liquidity positions for tokens launched on Pons, the launchpad on Robinhood Chain. When a Pons token launches, its pool&#x27;s liquidity is locked so the creator cannot withdraw it. V2 launches lock graduated liquidity permanently, with no unlock function. A lock blocks the classic liquidity pull, but not dumping by large holders.</p>
+<aside class="callout note"><strong>Not affiliated</strong><p>DegenKit is independent and not affiliated with Pons, Pons Labs, Robinhood or Uniswap. Addresses below are as published by Mobula; always verify on the explorer.</p></aside>
+<aside class="callout note"><strong>Key facts</strong><ul><li><strong>V1 locker:</strong> <code>0x736D76699C26D0d966744cAe304C000d471f7F35</code> (listed as the active locker in Mobula&#x27;s V1 guide).</li><li><strong>Legacy V1 locker:</strong> <code>0x31ca5E101941A93A7DD6d0497928700625CF54B5</code>.</li><li><strong>V2 locker (PonsV2LaunchLocker):</strong> <code>0x267444d099b10fb5ed7c3cc7b7c767adca574952</code> (Bitquery docs).</li><li><strong>V1:</strong> liquidity locked so the creator can&#x27;t withdraw it; <strong>V2:</strong> locked permanently.</li><li><strong>Pools:</strong> Uniswap V3 (V1) and Uniswap V4 after graduation (V2).</li></ul></aside>
+<h2 id="what-does-a-liquidity-locker-do">What does a liquidity locker do?</h2>
+<p>A liquidity position is the receipt for tokens in a pool. On Uniswap V3 and V4, it is an NFT position. Whoever holds it can withdraw the liquidity. A locker contract holds that position instead of the creator, so nobody can pull the pool. It may still let fees be collected. See <a href="/blog/robinhood-chain-liquidity-lock/">Robinhood Chain liquidity lock</a>.</p>
+<figure><img src="/blog/img/pons-launch-locker-1.webp" alt="How a liquidity locker works: the pool position goes to a locker contract, so the creator cannot withdraw it." loading="lazy" decoding="async"><figcaption>The position goes in, not out.</figcaption></figure>
+<h2 id="which-pons-lockers-exist">Which Pons lockers exist?</h2>
+<div class="tbl"><table><thead><tr><th>Contract</th><th>Address</th><th>Role</th></tr></thead><tbody><tr><td>Active factory</td><td>0xA5aA…51feB</td><td>Launches new tokens</td></tr><tr><td>V1 locker (Mobula: active)</td><td>0x736D…1f7F35</td><td>Holds V1 launch positions (Uniswap V3)</td></tr><tr><td>Legacy factory</td><td>0x0c37…F77a4</td><td>Older launches</td></tr><tr><td>Legacy locker</td><td>0x31ca…CF54B5</td><td>Holds older launch positions</td></tr><tr><td>V2 locker</td><td>0x2674…574952</td><td>Holds graduated V2 pools (Uniswap V4)</td></tr></tbody></table></div>
+<p>Full V1 addresses are in Mobula&#x27;s Pons integration guide, and the V2 addresses are in Bitquery&#x27;s Robinhood Chain docs. A V2 token&#x27;s position sits in the V2 locker, so match the locker to the version. Copy addresses from documentation, never from social media replies.</p>
+<h2 id="how-do-v1-and-v2-locks-differ">How do V1 and V2 locks differ?</h2>
+<ul><li><strong>V1:</strong> each launch deploys the token and a Uniswap V3 pool paired with WETH, then locks the pool so the creator cannot withdraw it (Decrypt).</li><li><strong>V2:</strong> the token starts on a bonding curve. When it sells out, it graduates into a Uniswap V4 pool, and that liquidity is locked permanently, with no unlock function.</li></ul>
+<figure><video src="/blog/img/pons-launch-locker-demo.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Pons launch locker in 20 seconds: what a locker does, the active and legacy contracts, and what a lock cannot stop."></video></figure>
+<h2 id="how-do-you-verify-a-pons-lock">How do you verify a Pons lock?</h2>
+<ol><li><strong>Open the token</strong> on the Robinhood Chain explorer.</li><li><strong>Find the pool</strong> and its liquidity position.</li><li><strong>Check the position owner:</strong> it should be the Pons locker for that version (V1 or V2), not a personal wallet.</li><li><strong>Compare the locker address</strong> with the published one.</li></ol>
+<p>The factory&#x27;s <code>getLaunchedToken</code> record includes the position ID, which links the token to its locked position.</p>
+<h2 id="what-does-a-lock-not-protect-against">What does a lock not protect against?</h2>
+<ul><li><strong>Holder dumping:</strong> creators and early wallets can still sell tokens.</li><li><strong>Exempt wallets:</strong> in V2, snipe-tax exemptions let some wallets accumulate large shares. See <a href="/blog/ponslaunchertoken-review/">PonsLauncherToken review</a>.</li><li><strong>Fake tokens:</strong> copycats with the same name. Check the contract address.</li></ul>
+<figure><img src="/blog/img/pons-launch-locker-2.webp" alt="What a Pons liquidity lock does not stop: holder dumping, exempt wallets and fake copycat tokens." loading="lazy" decoding="async"><figcaption>Locked is not safe.</figcaption></figure>
+<h2 id="how-does-this-compare-with-locking-your-own-token">How does this compare with locking your own token?</h2>
+<p>When you create a token yourself, you add liquidity and then lock or burn the LP position with a locker of your choice. That gives you the same protection with full control over timing and pairs. See <a href="/blog/lock-liquidity-ethereum-base-bnb/">lock liquidity on Ethereum, Base and BNB Chain</a> and <a href="/blog/pons-vs-create-your-own-token-robinhood-chain/">Pons vs create your own token</a>.</p>
+<h2 id="why-do-people-search-for-the-locker-address">Why do people search for the locker address?</h2>
+<p>When a new token launches, traders paste the deployer, pool and locker addresses into search to see what they are. Seeing an unfamiliar contract hold the liquidity can look suspicious. Matching it to the published Pons locker confirms the position sits in the launchpad&#x27;s lock rather than in a personal wallet. That is a useful check, but only one of several. See <a href="/blog/check-pons-launchpad-token-rug-risk/">check Pons launchpad token rug risk</a>.</p>
+<h2 id="what-are-the-risks">What are the risks?</h2>
+<ul><li><strong>Contract risk</strong> in locker code.</li><li><strong>Supply concentration</strong> despite locked liquidity.</li><li><strong>Address spoofing</strong> in social posts.</li></ul>
+<p>You can lose money in crypto. This is not financial advice.</p>
+<h2 id="faq">FAQ</h2>
+<h3 id="what-is-the-pons-launch-locker">What is the Pons launch locker?</h3>
+<p>The contract that holds liquidity positions for Pons launches so creators cannot withdraw them.</p>
+<h3 id="can-pons-liquidity-be-unlocked">Can Pons liquidity be unlocked?</h3>
+<p>V2 graduated liquidity is locked permanently with no unlock function, per Decrypt. V1 locks the pool so the creator cannot withdraw it.</p>
+<h3 id="does-a-locked-pool-mean-a-token-is-safe">Does a locked pool mean a token is safe?</h3>
+<p>No. It blocks liquidity pulls but not selling by large holders.</p>
+<h2 id="sources">Sources</h2>
+<ul><li><a href="https://docs.mobula.io/almanac/robinhood-launchpads/pons" target="_blank" rel="noopener noreferrer">Mobula: Pons launchpad integration</a></li><li><a href="https://docs.bitquery.io/docs/blockchain/robinhood/" target="_blank" rel="noopener noreferrer">Bitquery: Robinhood Chain and Pons contract addresses</a></li><li><a href="https://decrypt.co/resources/what-is-pons-the-robinhood-chain-meme-coin-launchpad-explained" target="_blank" rel="noopener noreferrer">Decrypt: What is Pons?</a></li><li><a href="https://docs.uniswap.org/concepts/protocol/concentrated-liquidity" target="_blank" rel="noopener noreferrer">Uniswap docs: Concentrated liquidity</a></li></ul>
+<p>Create your own Robinhood Chain token with the <a href="/launch/">DegenKit token generator</a>.</p>
+    </div>
+    <div class="share">
+      <b>Share this post</b>
+      <div class="share-btns">
+        <a class="s-x" href="https://x.com/intent/post?text=Pons%20Launch%20Locker%20Explained%3A%20How%20Pons%20Locks%20Liquidity%20%E2%80%94%20via%20%40DegenKitApp&amp;url=https%3A%2F%2Fdegenkit.app%2Fblog%2Fpons-launch-locker%2F" target="_blank" rel="noopener noreferrer">Share on 𝕏</a>
+        <button class="s-copy" type="button" data-copy="https://degenkit.app/blog/pons-launch-locker/">Copy link</button>
+      </div>
+    </div>
+    <aside class="cta">
+      <div><h3>Ready to launch your token?</h3><p>Pick a network, set the details, sign once. No code.</p></div>
+      <a class="btn-launch" href="/launch/">Launch App</a>
+    </aside>
+  </article>
+  <section class="related"><h3>Keep reading</h3><div class="grid"><a class="card" href="/blog/elysium-vs-robinhood-chain/">
+  <div class="cover"><img src="/blog/img/elysium-vs-robinhood-chain-cover.webp" alt="A glowing mint coin with two arrows on a dark lit grid beside a headline comparing Elysium and Robinhood Chain." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">News</span><span class="chip">Robinhood Chain</span><span class="chip">Explainer</span><span>November 10, 2026</span></div>
+    <h2>Elysium vs Robinhood Chain: Two New Arbitrum Chains</h2>
+    <p>Elysium vs Robinhood Chain compared. Both run on Arbitrum technology, but one settles to HyperEVM with HYPE gas and the other to Ethereum with ETH. Which fits a launch.</p>
+  </div>
+</a><a class="card" href="/blog/pons-launchpad-vs-token-generator/">
+  <div class="cover"><img src="/blog/img/pons-launchpad-vs-token-generator-cover.webp" alt="A glowing violet coin with two arrows on a dark lit grid beside a headline comparing Pons and a token generator." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">Robinhood Chain</span><span class="chip">Launchpads</span><span class="chip">Explainer</span><span>November 8, 2026</span></div>
+    <h2>Pons Launchpad on Robinhood Chain vs a Token Generator</h2>
+    <p>Pons launchpad on Robinhood Chain sells new coins on a bonding curve. A token generator gives you the full supply. How the two models differ and which fits you.</p>
+  </div>
+</a><a class="card" href="/blog/robinhood-chain-uniswap-v2-v3-v4/">
+  <div class="cover"><img src="/blog/img/robinhood-chain-uniswap-v2-v3-v4-cover.webp" alt="A glowing pink coin with swap arrows on a dark lit grid beside a headline about Uniswap versions." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">Robinhood Chain</span><span class="chip">Explainer</span><span class="chip">Guide</span><span>November 8, 2026</span></div>
+    <h2>Robinhood Chain Uniswap: v2, v3 or v4 for a New Token?</h2>
+    <p>Robinhood Chain Uniswap runs v2, v3 and v4. Which version suits a new token, how each handles liquidity and taxes, and which one to pick for your launch.</p>
+  </div>
+</a></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo"><img src="/assets/icon.png" alt="" class="logo-icon"><span class="logo-text">DegenKit</span></div>
+        <p>Token creation, without the guesswork. Launch on Solana, Ethereum, BNB Chain, Base, Robinhood Chain and Elysium.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h4>Site</h4><a href="/">Home</a><a href="/launch/">Launch App</a><a href="/docs/">Docs</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a></div>
+        <div class="footer-col"><h4>Legal</h4><a href="/terms/">Terms &amp; Conditions</a><a href="/security/">Security</a><a href="/privacy/">Privacy Policy</a></div>
+        <div class="footer-col"><h4>Help</h4><a href="/support/">Support</a></div>
+      </div>
+    </div>
+    <a class="tp-badge" href="https://www.trustpilot.com/evaluate/degenkit.app" target="_blank" rel="noopener" aria-label="Review DegenKit on Trustpilot" style="display:inline-flex;align-items:center;gap:8px;margin:18px 0 6px;padding:9px 14px;border:1px solid #00b67a;border-radius:8px;color:inherit;text-decoration:none;font-size:13.5px;font-weight:600;line-height:1;"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#00b67a"/><path d="M12 4.2l2.3 5.1 5.5.5-4.2 3.7 1.3 5.4L12 16l-4.9 2.9 1.3-5.4L4.2 9.8l5.5-.5z" fill="#fff"/></svg><span>Review us on Trustpilot</span></a>
+    <div class="footer-bottom">
+      <p>© 2026 DegenKit. All rights reserved.</p>
+      <div class="footer-socials"><a class="social-icn" href="https://x.com/DegenKitApp" target="_blank" rel="noopener" aria-label="X / Twitter">𝕏</a></div>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById('themeToggle');
+if(b)b.addEventListener('click',function(){var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('degenkit-theme',n)}catch(e){}});
+document.querySelectorAll('[data-copy]').forEach(function(el){el.addEventListener('click',function(){var u=el.getAttribute('data-copy'),t=el.textContent;
+(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){el.textContent='Copied ✓';setTimeout(function(){el.textContent=t},1600)}).catch(function(){window.prompt('Copy link',u)})})});})();
+</script>
+</body>
+</html>

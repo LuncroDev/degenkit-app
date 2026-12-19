@@ -2,7 +2,7 @@
 title: 'Solana Rent Cut: SIMD-0437 and Cheaper Token Accounts'
 slug: solana-rent-cut-simd-0437
 date: '2026-11-20'
-excerpt: Solana's rent cut explained. SIMD-0437 lowers rent by 90% in five steps. Step 1 is live, token accounts get cheaper, and existing deposits stay the same.
+excerpt: Solana's rent cut explained. SIMD-0437 lowers rent by 90% in five steps. Steps 1 to 3 are live, token accounts get cheaper, and existing deposits stay the same.
 cover: /blog/img/solana-rent-cut-simd-0437-cover.webp
 cover_alt: A dark technical cover with a glowing wireframe storage token and falling cost readouts beside the headline Solana rent cut.
 tags:
@@ -10,12 +10,13 @@ tags:
 - Explainer
 ---
 
-SIMD-0437 cuts Solana's rent, the refundable deposit every account must hold, by 90% in five steps. Step 1 went live on mainnet on September 3, 2026, lowering rent about 9%. When all five steps are done, a standard SPL token account deposit falls from about $0.16 to about $0.016. Existing accounts keep their deposits, and rent stays refundable when an account closes.
+SIMD-0437 cuts Solana's rent, the refundable deposit every account must hold, by 90% in five steps. Step 1 went live on mainnet on September 3, 2026, and step 3 on December 9 (about 63% so far). When all five steps are done, a standard SPL token account deposit falls from about $0.16 to about $0.016. Existing accounts keep their deposits, and rent stays refundable when an account closes.
 
 :::note Key facts
 - **Proposal:** SIMD-0437, authored by Anza engineer Igor Durovic.
 - **Step 1:** live on mainnet **September 3, 2026**. lamports per byte **6,960 → 6,333** (about 9%).
-- **End state:** **696** lamports per byte, a **90%** cut. Steps 2–5 have no announced dates.
+- **Steps 2 and 3:** live **September 11** (5,080) and **December 9, 2026** (2,575, epoch 1110). A new token account now needs about **0.00075 SOL**.
+- **End state:** **696** lamports per byte, a **90%** cut. Steps 4 and 5 have no announced dates.
 - **Token account deposit:** about **$0.16 → $0.016** at full completion (Solana Compass).
 :::
 
@@ -37,8 +38,8 @@ See [Solana fees and rent explained](/blog/solana-fees-and-rent-explained/).
 |---|---|---|---|
 | Before step 1 | 6,960 | — | — |
 | 1 | 6,333 | ~9% | Live, Sept 3 |
-| 2 | 5,080 | ~27% | Not dated |
-| 3 | 2,575 | ~63% | Not dated |
+| 2 | 5,080 | ~27% | Live, Sept 11 |
+| 3 | 2,575 | ~63% | Live, Dec 9 |
 | 4 | 1,322 | ~81% | Not dated |
 | 5 | 696 | 90% | Not dated |
 
@@ -71,7 +72,7 @@ Solana has cut slot times, raised block compute and widened transactions during 
 
 - **Spam:** cheaper accounts make account spam cheaper too, which is why the cut is phased.
 - **Reversal:** rent can be raised again under SIMD-0392.
-- **No dates:** steps 2 to 5 have no announced schedule.
+- **No dates:** steps 4 and 5 have no announced schedule.
 
 You can lose money in crypto. This is not financial advice.
 
@@ -79,7 +80,7 @@ You can lose money in crypto. This is not financial advice.
 
 ### What is SIMD-0437?
 
-A Solana proposal that cuts rent per byte by 90% in five steps. Step 1 went live on September 3, 2026.
+A Solana proposal that cuts rent per byte by 90% in five steps. Step 1 went live on September 3, 2026, step 2 on September 11 and step 3 on December 9.
 
 ### Do I get money back from my old token accounts?
 
@@ -87,11 +88,12 @@ You always get the deposit back when you close an account. The rent cut does not
 
 ### When will Solana rent be cut by 90%?
 
-After step 5. Steps 2 to 5 have no announced dates yet.
+After step 5. Steps 4 and 5 have no announced dates yet.
 
 ## Sources
 
 - [Solana Compass: SIMD-0437 step 1 live on mainnet](https://solanacompass.com/news/simd-0437-step-1-goes-live-on-solana-mainnet-beginning-a-five-phase-rent-reduction)
+- [Solana Compass: Rent reduction step 3 live on mainnet](https://solanacompass.com/news/solana-rent-reduction-step-3-is-live-on-mainnet-nearly-halving-new-account-deposits)
 - [Solana: Network upgrades](https://solana.com/upgrades)
 - [Solana docs: Accounts and rent](https://solana.com/docs/core/accounts)
 

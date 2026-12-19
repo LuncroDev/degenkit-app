@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18369032243"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18369032243');
+</script>
+<!-- X Pixel base code -->
+<script>
+!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+twq('config','rfyik');
+</script>
+<!-- End X Pixel base code -->
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>ERC-20 vs SPL Token: Key Differences | DegenKit</title>
+<meta name="description" content="ERC-20 vs SPL token compared. Contracts vs shared program, decimals, authorities, approvals, fees and wallets, and which one fits your launch.">
+<link rel="canonical" href="https://degenkit.app/blog/erc20-vs-spl-token/">
+<link rel="alternate" type="application/rss+xml" title="DegenKit Blog" href="/blog/rss.xml">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0B0B0E">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-11-29">
+<meta property="article:modified_time" content="2026-11-29">
+<meta property="og:image:alt" content="A glossy 3D violet coin with a versus glyph floating over a soft gradient beside the headline ERC-20 vs SPL token.">
+<meta property="article:tag" content="Explainer">
+<meta property="og:site_name" content="DegenKit">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ERC-20 vs SPL Token: Key Differences | DegenKit">
+<meta property="og:description" content="ERC-20 vs SPL token compared. Contracts vs shared program, decimals, authorities, approvals, fees and wallets, and which one fits your launch.">
+<meta property="og:url" content="https://degenkit.app/blog/erc20-vs-spl-token/">
+<meta property="og:image" content="https://degenkit.app/blog/img/erc20-vs-spl-token-cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@DegenKitApp">
+<meta name="twitter:title" content="ERC-20 vs SPL Token: Key Differences | DegenKit">
+<meta name="twitter:description" content="ERC-20 vs SPL token compared. Contracts vs shared program, decimals, authorities, approvals, fees and wallets, and which one fits your launch.">
+<meta name="twitter:image" content="https://degenkit.app/blog/img/erc20-vs-spl-token-cover.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/theme-icons.css">
+<link rel="stylesheet" href="/assets/blog.css">
+<script>try{var t=localStorage.getItem('degenkit-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ERC-20 vs SPL Token: Ethereum and Solana Tokens Compared", "description": "ERC-20 vs SPL token compared. Contracts vs shared program, decimals, authorities, approvals, fees and wallets, and which one fits your launch.", "datePublished": "2026-11-29", "dateModified": "2026-11-29", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://degenkit.app/blog/erc20-vs-spl-token/"}, "url": "https://degenkit.app/blog/erc20-vs-spl-token/", "inLanguage": "en", "image": "https://degenkit.app/blog/img/erc20-vs-spl-token-cover.webp", "keywords": "Explainer", "author": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/"}, "publisher": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/", "logo": {"@type": "ImageObject", "url": "https://degenkit.app/assets/icon.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DegenKit", "item": "https://degenkit.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://degenkit.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "ERC-20 vs SPL Token: Ethereum and Solana Tokens Compared", "item": "https://degenkit.app/blog/erc20-vs-spl-token/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main difference between ERC-20 and SPL?", "acceptedAnswer": {"@type": "Answer", "text": "ERC-20 tokens are separate contracts. SPL tokens share Solana's Token Program and are defined by accounts."}}, {"@type": "Question", "name": "Which is cheaper to create?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the chain and gas at the time. DegenKit's Solana creator is 0.28 SOL; EVM fees are shown before you sign."}}, {"@type": "Question", "name": "Can the same token exist as ERC-20 and SPL?", "acceptedAnswer": {"@type": "Answer", "text": "Only as separate tokens, for example through a bridge. They have different addresses."}}]}</script>
+</head>
+<body>
+<header>
+  <div class="header-row">
+    <a class="logo" href="/"><img src="/assets/icon.png" alt="" class="logo-icon"><span class="logo-text">DegenKit</span></a>
+    <nav class="site-nav">
+      <a class="navlink" href="/#features">Features</a>
+      <a class="navlink" href="/#roadmap">Roadmap</a>
+      <a class="navlink" href="/tools/">Tools</a>
+      <a class="navlink" href="/club/">Club</a>
+      <a class="navlink" href="/docs/">Docs</a>
+      <a class="navlink" href="/blog/">Blog</a>
+      <a class="navlink" href="/#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light/dark theme" title="Toggle theme">◐</button>
+      <a class="btn-launch" href="/launch/">Launch App</a>
+    </div>
+  </div>
+</header>
+<main class="bwrap">
+  <article class="post">
+    <div class="p-head">
+      <nav aria-label="Breadcrumb"><a class="back" href="/blog/">← All posts</a></nav>
+      <div class="chips"><span class="chip">Explainer</span></div>
+      <h1>ERC-20 vs SPL Token: Ethereum and Solana Tokens Compared</h1>
+      <p class="lede">ERC-20 vs SPL token compared. Contracts vs shared program, decimals, authorities, approvals, fees and wallets, and which one fits your launch.</p>
+      <div class="byline"><img src="/assets/icon.png" alt=""><span><b>DegenKit</b><i>November 29, 2026 · 5 min read</i></span></div>
+    </div>
+    <div class="cover hero"><img src="/blog/img/erc20-vs-spl-token-cover.webp" alt="A glossy 3D violet coin with a versus glyph floating over a soft gradient beside the headline ERC-20 vs SPL token." loading="lazy" decoding="async"></div>
+    <div class="prose">
+<p>ERC-20 and SPL are the token standards of Ethereum-style chains and Solana. The biggest difference is structure: every ERC-20 token is its own smart contract, while all SPL tokens share Solana&#x27;s Token Program and differ only by their accounts. That changes how trust is checked: on EVM you read the contract code, on Solana you check the mint and freeze authorities. Both can be created in one transaction.</p>
+<aside class="callout note"><strong>Key facts</strong><ul><li><strong>ERC-20:</strong> one contract per token. Used on Ethereum, Base, Robinhood Chain, Elysium; BEP-20 on BNB Chain.</li><li><strong>SPL:</strong> one shared Token Program, a <strong>mint account</strong> per token, a <strong>token account</strong> per holder.</li><li><strong>Decimals:</strong> ERC-20 usually <strong>18</strong>, SPL usually <strong>6 or 9</strong>.</li><li><strong>DegenKit:</strong> EVM tokens fixed supply, no mint function. Solana tokens mint and freeze revoked, metadata locked.</li></ul></aside>
+<h2 id="how-do-they-compare-side-by-side">How do they compare side by side?</h2>
+<div class="tbl"><table><thead><tr><th></th><th>ERC-20</th><th>SPL</th></tr></thead><tbody><tr><td>Structure</td><td>Own contract</td><td>Shared Token Program</td></tr><tr><td>Identity</td><td>Contract address</td><td>Mint address</td></tr><tr><td>Holder balances</td><td>Inside the contract</td><td>Separate token accounts</td></tr><tr><td>Typical decimals</td><td>18</td><td>6 or 9</td></tr><tr><td>Extra powers</td><td>Any code in the contract</td><td>Mint and freeze authority</td></tr><tr><td>Trust check</td><td>Verified code, owner</td><td>Authorities revoked</td></tr><tr><td>Gas</td><td>Chain&#x27;s coin (ETH, BNB)</td><td>SOL</td></tr><tr><td>Spending by apps</td><td>Approvals</td><td>Signed per transaction</td></tr></tbody></table></div>
+<figure><img src="/blog/img/erc20-vs-spl-token-1.webp" alt="ERC-20 vs SPL structure: one contract per ERC-20 token versus one shared program with accounts for SPL tokens." loading="lazy" decoding="async"><figcaption>Contracts vs accounts.</figcaption></figure>
+<h2 id="how-do-you-check-if-each-kind-is-safe">How do you check if each kind is safe?</h2>
+<p><strong>ERC-20:</strong></p>
+<ul><li>Is the source code verified on the explorer?</li><li>Is there a mint, blacklist or pause function?</li><li>Is ownership renounced, or explained?</li></ul>
+<p><strong>SPL:</strong></p>
+<ul><li>Is mint authority revoked?</li><li>Is freeze authority revoked?</li><li>Is metadata locked?</li></ul>
+<p>See <a href="/blog/how-to-spot-a-honeypot-token/">how to spot a honeypot token</a> and <a href="/blog/how-degenkit-scanner-scores-tokens/">how the DegenKit scanner scores tokens</a>.</p>
+<figure><video src="/blog/img/erc20-vs-spl-token-demo.mp4" autoplay loop muted playsinline preload="metadata" aria-label="ERC-20 vs SPL in 20 seconds: contract vs program, 18 vs 6 decimals, approvals vs authorities, and one-transaction creation."></video></figure>
+<h2 id="how-do-fees-and-holders-differ">How do fees and holders differ?</h2>
+<ul><li><strong>ERC-20:</strong> each transfer costs gas in the chain&#x27;s coin. Ethereum mainnet is the most expensive; Base and BNB Chain are usually cheaper.</li><li><strong>SPL:</strong> each new holder needs a token account with a small rent deposit, refundable when closed. A rent cut is under way. See <a href="/blog/solana-rent-cut-simd-0437/">the Solana rent cut</a>.</li></ul>
+<h2 id="how-do-approvals-and-signing-differ">How do approvals and signing differ?</h2>
+<p>ERC-20 apps ask for an <strong>approval</strong> first, which can stay active. On Solana, each transaction is signed as a whole, so there are no standing token approvals in the same way. See <a href="/blog/erc20-token-approvals-explained/">ERC-20 token approvals explained</a>.</p>
+<h2 id="which-one-should-you-launch">Which one should you launch?</h2>
+<div class="tbl"><table><thead><tr><th>If you want</th><th>Choose</th></tr></thead><tbody><tr><td>Solana&#x27;s meme and trading crowd</td><td>SPL on Solana</td></tr><tr><td>Ethereum&#x27;s DeFi and liquidity</td><td>ERC-20 on Ethereum</td></tr><tr><td>Low-cost EVM with Coinbase users</td><td>ERC-20 on Base</td></tr><tr><td>PancakeSwap and BNB holders</td><td>BEP-20 on BNB Chain</td></tr><tr><td>Stock-token and Robinhood users</td><td>ERC-20 on Robinhood Chain</td></tr></tbody></table></div>
+<p>See <a href="/blog/which-blockchain-to-launch-token/">which blockchain to launch a token on</a>, <a href="/blog/what-is-an-spl-token/">what is an SPL token</a> and <a href="/blog/what-is-an-erc20-token/">what is an ERC-20 token</a>.</p>
+<figure><img src="/blog/img/erc20-vs-spl-token-2.webp" alt="Which token standard to launch: SPL for Solana traders, ERC-20 for Ethereum, Base or Robinhood Chain, BEP-20 for BNB holders." loading="lazy" decoding="async"><figcaption>Pick where your buyers are.</figcaption></figure>
+<h2 id="how-do-decimals-and-supply-compare-in-practice">How do decimals and supply compare in practice?</h2>
+<p>An ERC-20 token with 18 decimals and a supply of 1 billion stores 1 billion followed by 18 zeros inside the contract. An SPL token with 6 decimals and the same supply stores 1 billion followed by 6 zeros in its mint account. Wallets hide this and show 1,000,000,000 either way. The practical difference is the smallest unit you can send: 0.000000000000000001 for 18 decimals, 0.000001 for 6. For most tokens either is more than enough. What matters more is that supply is fixed: on EVM, no mint function; on Solana, mint authority revoked.</p>
+<h2 id="what-are-the-risks">What are the risks?</h2>
+<ul><li><strong>Different checks.</strong> A clean ERC-20 and a clean SPL token look different. Learn both.</li><li><strong>Bridged copies.</strong> The same name can exist on both chains with different addresses.</li><li><strong>Wrong-network sends</strong> cannot always be recovered.</li></ul>
+<p>You can lose money in crypto. This is not financial advice.</p>
+<h2 id="faq">FAQ</h2>
+<h3 id="what-is-the-main-difference-between-erc-20-and-spl">What is the main difference between ERC-20 and SPL?</h3>
+<p>ERC-20 tokens are separate contracts. SPL tokens share Solana&#x27;s Token Program and are defined by accounts.</p>
+<h3 id="which-is-cheaper-to-create">Which is cheaper to create?</h3>
+<p>It depends on the chain and gas at the time. DegenKit&#x27;s Solana creator is 0.28 SOL; EVM fees are shown before you sign.</p>
+<h3 id="can-the-same-token-exist-as-erc-20-and-spl">Can the same token exist as ERC-20 and SPL?</h3>
+<p>Only as separate tokens, for example through a bridge. They have different addresses.</p>
+<h2 id="sources">Sources</h2>
+<ul><li><a href="https://ethereum.org/en/developers/docs/standards/tokens/erc-20/" target="_blank" rel="noopener noreferrer">Ethereum.org: ERC-20</a></li><li><a href="https://solana.com/docs/tokens" target="_blank" rel="noopener noreferrer">Solana docs: Tokens on Solana</a></li><li><a href="https://degenkit.app/docs/networks/">DegenKit docs: Supported networks</a></li></ul>
+<p>Create either kind with the <a href="/launch/">DegenKit token generator</a>.</p>
+    </div>
+    <div class="share">
+      <b>Share this post</b>
+      <div class="share-btns">
+        <a class="s-x" href="https://x.com/intent/post?text=ERC-20%20vs%20SPL%20Token%3A%20Ethereum%20and%20Solana%20Tokens%20Compared%20%E2%80%94%20via%20%40DegenKitApp&amp;url=https%3A%2F%2Fdegenkit.app%2Fblog%2Ferc20-vs-spl-token%2F" target="_blank" rel="noopener noreferrer">Share on 𝕏</a>
+        <button class="s-copy" type="button" data-copy="https://degenkit.app/blog/erc20-vs-spl-token/">Copy link</button>
+      </div>
+    </div>
+    <aside class="cta">
+      <div><h3>Ready to launch your token?</h3><p>Pick a network, set the details, sign once. No code.</p></div>
+      <a class="btn-launch" href="/launch/">Launch App</a>
+    </aside>
+  </article>
+  <section class="related"><h3>Keep reading</h3><div class="grid"><a class="card" href="/blog/diamond-hands-meaning/">
+  <div class="cover"><img src="/blog/img/diamond-hands-meaning-cover.webp" alt="A giant icy blue crystal hovering over rings of light as a small figure walks toward it, beside the headline Diamond hands meaning." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">Explainer</span><span class="chip">Memecoins</span><span>December 18, 2026</span></div>
+    <h2>Diamond Hands Meaning in Crypto: Diamond vs Paper Hands</h2>
+    <p>Diamond hands meaning in crypto and stocks. Where the phrase comes from, diamond vs paper hands, when holding is smart, when it is stubborn, and lessons for creators.</p>
+  </div>
+</a><a class="card" href="/blog/doppler-token-contracts-explained/">
+  <div class="cover"><img src="/blog/img/doppler-token-contracts-explained-cover.webp" alt="A figure on a curved hill facing a huge glowing blue ring with a code glyph in a starry sky, beside the headline DopplerERC20V1 explained." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">Explainer</span><span class="chip">Base</span><span>December 18, 2026</span></div>
+    <h2>DopplerERC20V1 and DopplerHookInitializer: Rug Pull or Safe?</h2>
+    <p>DopplerERC20V1 and DopplerHookInitializer explained. What the Doppler launch contracts on Base do, why they appear on new tokens, and how to check one for rug risk.</p>
+  </div>
+</a><a class="card" href="/blog/is-memecoin-trading-dead/">
+  <div class="cover"><img src="/blog/img/is-memecoin-trading-dead-cover.webp" alt="A small figure on a dark shore under a black eclipse with a pink corona, beside the headline Is memecoin trading dead." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">Explainer</span><span class="chip">Memecoins</span><span>December 18, 2026</span></div>
+    <h2>Is Memecoin Trading Dead in 2026? What the Data Says</h2>
+    <p>Is memecoin trading dead? Market cap fell about 48% in 2026 and most new tokens stop trading within a day, yet thousands still launch daily. What changed and what works.</p>
+  </div>
+</a></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo"><img src="/assets/icon.png" alt="" class="logo-icon"><span class="logo-text">DegenKit</span></div>
+        <p>Token creation, without the guesswork. Launch on Solana, Ethereum, BNB Chain, Base, Robinhood Chain and Elysium.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h4>Site</h4><a href="/">Home</a><a href="/launch/">Launch App</a><a href="/docs/">Docs</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a></div>
+        <div class="footer-col"><h4>Legal</h4><a href="/terms/">Terms &amp; Conditions</a><a href="/security/">Security</a><a href="/privacy/">Privacy Policy</a></div>
+        <div class="footer-col"><h4>Help</h4><a href="/support/">Support</a></div>
+      </div>
+    </div>
+    <a class="tp-badge" href="https://www.trustpilot.com/evaluate/degenkit.app" target="_blank" rel="noopener" aria-label="Review DegenKit on Trustpilot" style="display:inline-flex;align-items:center;gap:8px;margin:18px 0 6px;padding:9px 14px;border:1px solid #00b67a;border-radius:8px;color:inherit;text-decoration:none;font-size:13.5px;font-weight:600;line-height:1;"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#00b67a"/><path d="M12 4.2l2.3 5.1 5.5.5-4.2 3.7 1.3 5.4L12 16l-4.9 2.9 1.3-5.4L4.2 9.8l5.5-.5z" fill="#fff"/></svg><span>Review us on Trustpilot</span></a>
+    <div class="footer-bottom">
+      <p>© 2026 DegenKit. All rights reserved.</p>
+      <div class="footer-socials"><a class="social-icn" href="https://x.com/DegenKitApp" target="_blank" rel="noopener" aria-label="X / Twitter">𝕏</a></div>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById('themeToggle');
+if(b)b.addEventListener('click',function(){var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('degenkit-theme',n)}catch(e){}});
+document.querySelectorAll('[data-copy]').forEach(function(el){el.addEventListener('click',function(){var u=el.getAttribute('data-copy'),t=el.textContent;
+(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){el.textContent='Copied ✓';setTimeout(function(){el.textContent=t},1600)}).catch(function(){window.prompt('Copy link',u)})})});})();
+</script>
+</body>
+</html>

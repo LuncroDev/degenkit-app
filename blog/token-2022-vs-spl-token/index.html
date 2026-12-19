@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18369032243"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18369032243');
+</script>
+<!-- X Pixel base code -->
+<script>
+!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+twq('config','rfyik');
+</script>
+<!-- End X Pixel base code -->
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Token-2022 vs SPL Token on Solana | DegenKit</title>
+<meta name="description" content="Token-2022 vs the classic SPL Token program on Solana. What extensions add, which DEXs and wallets support each, the trade-offs, and which one fits a simple…">
+<link rel="canonical" href="https://degenkit.app/blog/token-2022-vs-spl-token/">
+<link rel="alternate" type="application/rss+xml" title="DegenKit Blog" href="/blog/rss.xml">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0B0B0E">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-16">
+<meta property="article:modified_time" content="2026-12-16">
+<meta property="og:image:alt" content="A figure on a curved hill facing a huge icy blue glowing ring in a starry sky, beside the headline Token-2022 vs SPL token.">
+<meta property="article:tag" content="Explainer">
+<meta property="article:tag" content="Solana">
+<meta property="og:site_name" content="DegenKit">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Token-2022 vs SPL Token on Solana | DegenKit">
+<meta property="og:description" content="Token-2022 vs the classic SPL Token program on Solana. What extensions add, which DEXs and wallets support each, the trade-offs, and which one fits a simple launch.">
+<meta property="og:url" content="https://degenkit.app/blog/token-2022-vs-spl-token/">
+<meta property="og:image" content="https://degenkit.app/blog/img/token-2022-vs-spl-token-cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@DegenKitApp">
+<meta name="twitter:title" content="Token-2022 vs SPL Token on Solana | DegenKit">
+<meta name="twitter:description" content="Token-2022 vs the classic SPL Token program on Solana. What extensions add, which DEXs and wallets support each, the trade-offs, and which one fits a simple launch.">
+<meta name="twitter:image" content="https://degenkit.app/blog/img/token-2022-vs-spl-token-cover.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/theme-icons.css">
+<link rel="stylesheet" href="/assets/blog.css">
+<script>try{var t=localStorage.getItem('degenkit-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Token-2022 vs SPL Token: Which Solana Token Program to Use?", "description": "Token-2022 vs the classic SPL Token program on Solana. What extensions add, which DEXs and wallets support each, the trade-offs, and which one fits a simple launch.", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://degenkit.app/blog/token-2022-vs-spl-token/"}, "url": "https://degenkit.app/blog/token-2022-vs-spl-token/", "inLanguage": "en", "image": "https://degenkit.app/blog/img/token-2022-vs-spl-token-cover.webp", "keywords": "Explainer, Solana", "author": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/"}, "publisher": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/", "logo": {"@type": "ImageObject", "url": "https://degenkit.app/assets/icon.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DegenKit", "item": "https://degenkit.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://degenkit.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "Token-2022 vs SPL Token: Which Solana Token Program to Use?", "item": "https://degenkit.app/blog/token-2022-vs-spl-token/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Token-2022 an SPL token?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Both are SPL token programs; Token-2022 is the newer one with extensions."}}, {"@type": "Question", "name": "Can I convert a token to Token-2022?", "acceptedAnswer": {"@type": "Answer", "text": "No. A mint stays on its original program. You would need a new token and a migration."}}, {"@type": "Question", "name": "Which one do most meme coins use?", "acceptedAnswer": {"@type": "Answer", "text": "Most use the classic SPL Token program for its universal support."}}]}</script>
+</head>
+<body>
+<header>
+  <div class="header-row">
+    <a class="logo" href="/"><img src="/assets/icon.png" alt="" class="logo-icon"><span class="logo-text">DegenKit</span></a>
+    <nav class="site-nav">
+      <a class="navlink" href="/#features">Features</a>
+      <a class="navlink" href="/#roadmap">Roadmap</a>
+      <a class="navlink" href="/tools/">Tools</a>
+      <a class="navlink" href="/club/">Club</a>
+      <a class="navlink" href="/docs/">Docs</a>
+      <a class="navlink" href="/blog/">Blog</a>
+      <a class="navlink" href="/#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light/dark theme" title="Toggle theme">◐</button>
+      <a class="btn-launch" href="/launch/">Launch App</a>
+    </div>
+  </div>
+</header>
+<main class="bwrap">
+  <article class="post">
+    <div class="p-head">
+      <nav aria-label="Breadcrumb"><a class="back" href="/blog/">← All posts</a></nav>
+      <div class="chips"><span class="chip">Explainer</span><span class="chip">Solana</span></div>
+      <h1>Token-2022 vs SPL Token: Which Solana Token Program to Use?</h1>
+      <p class="lede">Token-2022 vs the classic SPL Token program on Solana. What extensions add, which DEXs and wallets support each, the trade-offs, and which one fits a simple launch.</p>
+      <div class="byline"><img src="/assets/icon.png" alt=""><span><b>DegenKit</b><i>December 16, 2026 · 5 min read</i></span></div>
+    </div>
+    <div class="cover hero"><img src="/blog/img/token-2022-vs-spl-token-cover.webp" alt="A figure on a curved hill facing a huge icy blue glowing ring in a starry sky, beside the headline Token-2022 vs SPL token." loading="lazy" decoding="async"></div>
+    <div class="prose">
+<p>Solana has two token programs. The classic SPL Token program is the original, used by most tokens and supported everywhere. Token-2022, also called Token Extensions, is a newer program that adds optional features such as transfer fees, transfer hooks and non-transferable tokens. For a simple launch, the classic program is the widest-supported choice. Token-2022 fits when you need one of its features.</p>
+<aside class="callout note"><strong>Key facts</strong><ul><li><strong>Classic SPL Token:</strong> program <code>TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA</code>.</li><li><strong>Token-2022:</strong> program <code>TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb</code>.</li><li><strong>Extensions:</strong> transfer fees, transfer hooks, interest-bearing, non-transferable, permanent delegate, metadata pointer and more.</li><li><strong>Choice is permanent:</strong> a mint stays on the program it was created with.</li></ul></aside>
+<h2 id="what-is-the-difference">What is the difference?</h2>
+<div class="tbl"><table><thead><tr><th></th><th>Classic SPL Token</th><th>Token-2022</th></tr></thead><tbody><tr><td>Released</td><td>2020</td><td>2023 (mainnet)</td></tr><tr><td>Features</td><td>Mint, transfer, burn, freeze</td><td>All classic features plus extensions</td></tr><tr><td>Support</td><td>Every wallet and DEX</td><td>Most major ones; some gaps</td></tr><tr><td>On-chain metadata</td><td>Via Metaplex</td><td>Can be built in</td></tr><tr><td>Best for</td><td>Simple tokens, meme coins</td><td>Tokens that need special rules</td></tr></tbody></table></div>
+<figure><img src="/blog/img/token-2022-vs-spl-token-1.webp" alt="Token-2022 vs SPL token: classic program for simple, widely supported tokens; Token-2022 for extensions like transfer fees and hooks." loading="lazy" decoding="async"><figcaption>Same idea, more options.</figcaption></figure>
+<h2 id="what-can-token-2022-extensions-do">What can Token-2022 extensions do?</h2>
+<ul><li><strong>Transfer fee:</strong> take a cut of every transfer. See <a href="/blog/solana-token-2022-transfer-fee/">Solana Token-2022 transfer fee</a>.</li><li><strong>Transfer hook:</strong> run a custom program on each transfer.</li><li><strong>Non-transferable:</strong> soulbound tokens that cannot move.</li><li><strong>Interest-bearing:</strong> display a growing balance.</li><li><strong>Permanent delegate:</strong> an address that can always move or burn tokens.</li><li><strong>Metadata pointer:</strong> store name, symbol and URI on the mint itself.</li></ul>
+<p>Extensions are chosen at creation. Most cannot be added later.</p>
+<figure><video src="/blog/img/token-2022-vs-spl-token-demo.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Token-2022 vs SPL token in 20 seconds: two programs, the extensions, support and which one fits your launch."></video></figure>
+<h2 id="which-dexs-and-wallets-support-token-2022">Which DEXs and wallets support Token-2022?</h2>
+<p>Major wallets such as Phantom and Solflare show Token-2022 tokens. On DEXs, Raydium&#x27;s CPMM pools support Token-2022, while its older AMM v4 pools do not. Some extensions, such as transfer hooks, limit which pools and apps work. Check the DEX docs before you launch. See <a href="/blog/raydium-cpmm-vs-clmm/">Raydium CPMM vs CLMM</a>.</p>
+<h2 id="why-do-buyers-look-at-extensions">Why do buyers look at extensions?</h2>
+<p>Some extensions give the creator ongoing power. A permanent delegate can move anyone&#x27;s tokens; a transfer fee can be raised up to its set maximum; a transfer hook can block transfers. Scanners flag these. If you use Token-2022, explain each extension and its authority in public. See <a href="/blog/mint-authority-vs-freeze-authority/">mint authority vs freeze authority</a>.</p>
+<figure><img src="/blog/img/token-2022-vs-spl-token-2.webp" alt="What buyers check on Token-2022 tokens: permanent delegate, transfer fee authority, transfer hooks and who controls them." loading="lazy" decoding="async"><figcaption>Powers to explain.</figcaption></figure>
+<h2 id="which-should-you-choose">Which should you choose?</h2>
+<ul><li><strong>Simple meme coin or community token:</strong> the classic program. Widest support, fewest questions.</li><li><strong>Built-in fee on transfers:</strong> Token-2022 with the transfer fee extension.</li><li><strong>Compliance or soulbound use cases:</strong> Token-2022.</li><li><strong>Unsure:</strong> start simple. You can always launch a new token later, but you cannot convert one.</li></ul>
+<h2 id="how-do-you-tell-which-program-a-token-uses">How do you tell which program a token uses?</h2>
+<p>Open the mint address on Solscan or the Solana Explorer. The token page shows the owner program: Token Program or Token-2022, and lists any extensions. See <a href="/blog/what-is-a-blockchain-explorer/">what is a blockchain explorer</a>.</p>
+<h2 id="does-token-2022-cost-more-to-create">Does Token-2022 cost more to create?</h2>
+<p>Slightly. Extensions add data to the mint account, and Solana charges rent based on account size, so a mint with several extensions needs a larger rent deposit. Transfers of tokens with extensions such as transfer hooks can also use more compute. For most launches the difference is small compared with liquidity costs. The bigger cost is practical: support. If a DEX, bridge or wallet a buyer uses does not handle your extension, they cannot trade or hold the token easily. Check every tool in your launch plan before choosing Token-2022. See <a href="/blog/solana-fees-and-rent-explained/">Solana fees and rent explained</a>.</p>
+<h2 id="what-are-the-risks">What are the risks?</h2>
+<ul><li><strong>Support gaps</strong> for some extensions.</li><li><strong>Hidden powers</strong> such as a permanent delegate.</li><li><strong>No conversion</strong> between programs after creation.</li></ul>
+<p>You can lose money in crypto. This is not financial advice.</p>
+<h2 id="faq">FAQ</h2>
+<h3 id="is-token-2022-an-spl-token">Is Token-2022 an SPL token?</h3>
+<p>Yes. Both are SPL token programs; Token-2022 is the newer one with extensions.</p>
+<h3 id="can-i-convert-a-token-to-token-2022">Can I convert a token to Token-2022?</h3>
+<p>No. A mint stays on its original program. You would need a new token and a migration.</p>
+<h3 id="which-one-do-most-meme-coins-use">Which one do most meme coins use?</h3>
+<p>Most use the classic SPL Token program for its universal support.</p>
+<h2 id="sources">Sources</h2>
+<ul><li><a href="https://solana.com/docs/tokens/extensions" target="_blank" rel="noopener noreferrer">Solana docs: Token extensions</a></li><li><a href="https://spl.solana.com/token-2022" target="_blank" rel="noopener noreferrer">Solana Program Library: Token-2022</a></li><li><a href="https://docs.raydium.io/raydium" target="_blank" rel="noopener noreferrer">Raydium docs: CPMM</a></li></ul>
+<p>Create a Solana token on the <a href="/launch/">DegenKit token generator</a>.</p>
+    </div>
+    <div class="share">
+      <b>Share this post</b>
+      <div class="share-btns">
+        <a class="s-x" href="https://x.com/intent/post?text=Token-2022%20vs%20SPL%20Token%3A%20Which%20Solana%20Token%20Program%20to%20Use%3F%20%E2%80%94%20via%20%40DegenKitApp&amp;url=https%3A%2F%2Fdegenkit.app%2Fblog%2Ftoken-2022-vs-spl-token%2F" target="_blank" rel="noopener noreferrer">Share on 𝕏</a>
+        <button class="s-copy" type="button" data-copy="https://degenkit.app/blog/token-2022-vs-spl-token/">Copy link</button>
+      </div>
+    </div>
+    <aside class="cta">
+      <div><h3>Ready to launch your token?</h3><p>Pick a network, set the details, sign once. No code.</p></div>
+      <a class="btn-launch" href="/launch/">Launch App</a>
+    </aside>
+  </article>
+  <section class="related"><h3>Keep reading</h3><div class="grid"><a class="card" href="/blog/pump-fun-bonding-curve-explained/">
+  <div class="cover"><img src="/blog/img/pump-fun-bonding-curve-explained-cover.webp" alt="A figure flying toward a glowing green ring inside a bright aurora light burst, beside the headline Pump.fun bonding curve explained." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">Explainer</span><span class="chip">Solana</span><span>December 18, 2026</span></div>
+    <h2>Pump.fun Bonding Curve Explained: Price, Graduation and Fees</h2>
+    <p>The pump.fun bonding curve explained. How price rises with each buy, why graduation happens near 85 SOL rather than a fixed $69K, the 1.25% fee, and what happens after.</p>
+  </div>
+</a><a class="card" href="/blog/pump-fun-creator-rewards/">
+  <div class="cover"><img src="/blog/img/pump-fun-creator-rewards-cover.webp" alt="A glowing green crystal with a coin glyph hovering over rings of light as a figure walks toward it, beside the headline Pump.fun creator rewards." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">Explainer</span><span class="chip">Solana</span><span>December 18, 2026</span></div>
+    <h2>Pump.fun Creator Rewards Explained: Fees, Tiers and Payouts</h2>
+    <p>Pump.fun creator rewards explained. What creators earn on the bonding curve and on PumpSwap, how the fee tiers change with market cap, and what it means for a launch.</p>
+  </div>
+</a><a class="card" href="/blog/elysium-vs-solana/">
+  <div class="cover"><img src="/blog/img/elysium-vs-solana-cover.webp" alt="A cream poster with a headline comparing Elysium and Solana beside orange halftone shapes and two overlapping circles." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">News</span><span class="chip">Solana</span><span class="chip">Explainer</span><span>November 14, 2026</span></div>
+    <h2>Elysium vs Solana: Where to Launch a Meme Coin</h2>
+    <p>Elysium vs Solana for a meme coin launch. Costs, token standards, tax options, liquidity, audience and exit times compared, and how to choose between them.</p>
+  </div>
+</a></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo"><img src="/assets/icon.png" alt="" class="logo-icon"><span class="logo-text">DegenKit</span></div>
+        <p>Token creation, without the guesswork. Launch on Solana, Ethereum, BNB Chain, Base, Robinhood Chain and Elysium.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h4>Site</h4><a href="/">Home</a><a href="/launch/">Launch App</a><a href="/docs/">Docs</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a></div>
+        <div class="footer-col"><h4>Legal</h4><a href="/terms/">Terms &amp; Conditions</a><a href="/security/">Security</a><a href="/privacy/">Privacy Policy</a></div>
+        <div class="footer-col"><h4>Help</h4><a href="/support/">Support</a></div>
+      </div>
+    </div>
+    <a class="tp-badge" href="https://www.trustpilot.com/evaluate/degenkit.app" target="_blank" rel="noopener" aria-label="Review DegenKit on Trustpilot" style="display:inline-flex;align-items:center;gap:8px;margin:18px 0 6px;padding:9px 14px;border:1px solid #00b67a;border-radius:8px;color:inherit;text-decoration:none;font-size:13.5px;font-weight:600;line-height:1;"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#00b67a"/><path d="M12 4.2l2.3 5.1 5.5.5-4.2 3.7 1.3 5.4L12 16l-4.9 2.9 1.3-5.4L4.2 9.8l5.5-.5z" fill="#fff"/></svg><span>Review us on Trustpilot</span></a>
+    <div class="footer-bottom">
+      <p>© 2026 DegenKit. All rights reserved.</p>
+      <div class="footer-socials"><a class="social-icn" href="https://x.com/DegenKitApp" target="_blank" rel="noopener" aria-label="X / Twitter">𝕏</a></div>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById('themeToggle');
+if(b)b.addEventListener('click',function(){var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('degenkit-theme',n)}catch(e){}});
+document.querySelectorAll('[data-copy]').forEach(function(el){el.addEventListener('click',function(){var u=el.getAttribute('data-copy'),t=el.textContent;
+(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){el.textContent='Copied ✓';setTimeout(function(){el.textContent=t},1600)}).catch(function(){window.prompt('Copy link',u)})})});})();
+</script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18369032243"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18369032243');
+</script>
+<!-- X Pixel base code -->
+<script>
+!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+twq('config','rfyik');
+</script>
+<!-- End X Pixel base code -->
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>What Is Token Vesting? Cliffs and Schedules | DegenKit</title>
+<meta name="description" content="What is token vesting? Locking team or investor tokens and releasing them over time. Cliffs, linear schedules, common tools on Solana and EVM chains, and why…">
+<link rel="canonical" href="https://degenkit.app/blog/what-is-token-vesting/">
+<link rel="alternate" type="application/rss+xml" title="DegenKit Blog" href="/blog/rss.xml">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0B0B0E">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-16">
+<meta property="article:modified_time" content="2026-12-16">
+<meta property="og:image:alt" content="A tiny figure on golden dunes facing a giant glowing arch gate at sunrise, beside the headline What is token vesting.">
+<meta property="article:tag" content="Explainer">
+<meta property="article:tag" content="Tokenomics">
+<meta property="og:site_name" content="DegenKit">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What Is Token Vesting? Cliffs and Schedules | DegenKit">
+<meta property="og:description" content="What is token vesting? Locking team or investor tokens and releasing them over time. Cliffs, linear schedules, common tools on Solana and EVM chains, and why buyers care.">
+<meta property="og:url" content="https://degenkit.app/blog/what-is-token-vesting/">
+<meta property="og:image" content="https://degenkit.app/blog/img/what-is-token-vesting-cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@DegenKitApp">
+<meta name="twitter:title" content="What Is Token Vesting? Cliffs and Schedules | DegenKit">
+<meta name="twitter:description" content="What is token vesting? Locking team or investor tokens and releasing them over time. Cliffs, linear schedules, common tools on Solana and EVM chains, and why buyers care.">
+<meta name="twitter:image" content="https://degenkit.app/blog/img/what-is-token-vesting-cover.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/theme-icons.css">
+<link rel="stylesheet" href="/assets/blog.css">
+<script>try{var t=localStorage.getItem('degenkit-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What Is Token Vesting? Cliffs, Schedules and Unlocks Explained", "description": "What is token vesting? Locking team or investor tokens and releasing them over time. Cliffs, linear schedules, common tools on Solana and EVM chains, and why buyers care.", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://degenkit.app/blog/what-is-token-vesting/"}, "url": "https://degenkit.app/blog/what-is-token-vesting/", "inLanguage": "en", "image": "https://degenkit.app/blog/img/what-is-token-vesting-cover.webp", "keywords": "Explainer, Tokenomics", "author": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/"}, "publisher": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/", "logo": {"@type": "ImageObject", "url": "https://degenkit.app/assets/icon.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DegenKit", "item": "https://degenkit.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://degenkit.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "What Is Token Vesting? Cliffs, Schedules and Unlocks Explained", "item": "https://degenkit.app/blog/what-is-token-vesting/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does vesting mean in crypto?", "acceptedAnswer": {"@type": "Answer", "text": "Releasing locked tokens to a recipient gradually over time, instead of all at once."}}, {"@type": "Question", "name": "What is a vesting cliff?", "acceptedAnswer": {"@type": "Answer", "text": "A waiting period at the start of a schedule during which no tokens are released."}}, {"@type": "Question", "name": "Do meme coins use vesting?", "acceptedAnswer": {"@type": "Answer", "text": "Most do not, because they launch with no team allocation. Projects with team or investor tokens usually do."}}]}</script>
+</head>
+<body>
+<header>
+  <div class="header-row">
+    <a class="logo" href="/"><img src="/assets/icon.png" alt="" class="logo-icon"><span class="logo-text">DegenKit</span></a>
+    <nav class="site-nav">
+      <a class="navlink" href="/#features">Features</a>
+      <a class="navlink" href="/#roadmap">Roadmap</a>
+      <a class="navlink" href="/tools/">Tools</a>
+      <a class="navlink" href="/club/">Club</a>
+      <a class="navlink" href="/docs/">Docs</a>
+      <a class="navlink" href="/blog/">Blog</a>
+      <a class="navlink" href="/#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light/dark theme" title="Toggle theme">◐</button>
+      <a class="btn-launch" href="/launch/">Launch App</a>
+    </div>
+  </div>
+</header>
+<main class="bwrap">
+  <article class="post">
+    <div class="p-head">
+      <nav aria-label="Breadcrumb"><a class="back" href="/blog/">← All posts</a></nav>
+      <div class="chips"><span class="chip">Explainer</span><span class="chip">Tokenomics</span></div>
+      <h1>What Is Token Vesting? Cliffs, Schedules and Unlocks Explained</h1>
+      <p class="lede">What is token vesting? Locking team or investor tokens and releasing them over time. Cliffs, linear schedules, common tools on Solana and EVM chains, and why buyers care.</p>
+      <div class="byline"><img src="/assets/icon.png" alt=""><span><b>DegenKit</b><i>December 16, 2026 · 5 min read</i></span></div>
+    </div>
+    <div class="cover hero"><img src="/blog/img/what-is-token-vesting-cover.webp" alt="A tiny figure on golden dunes facing a giant glowing arch gate at sunrise, beside the headline What is token vesting." loading="lazy" decoding="async"></div>
+    <div class="prose">
+<p>Token vesting means locking part of a token&#x27;s supply, usually team, advisor or investor tokens, and releasing it over time instead of all at once. A typical schedule has a cliff, a waiting period with no release, followed by steady monthly or daily unlocks. Vesting shows holders that insiders cannot sell everything on day one.</p>
+<aside class="callout note"><strong>Key facts</strong><ul><li><strong>Cliff:</strong> a waiting period before anything unlocks, often 6 to 12 months.</li><li><strong>Linear vesting:</strong> equal amounts released over a set time.</li><li><strong>Unlock:</strong> the moment a batch becomes transferable.</li><li><strong>Tools:</strong> vesting contracts or streaming apps on Solana and EVM chains.</li></ul></aside>
+<h2 id="how-does-token-vesting-work">How does token vesting work?</h2>
+<ol><li><strong>Tokens go into a vesting contract</strong> or a lock, not a normal wallet.</li><li><strong>The schedule is set</strong>: start date, cliff, total length, release frequency.</li><li><strong>Tokens release</strong> on schedule to the recipient.</li><li><strong>Anyone can verify</strong> the contract and its balance on-chain.</li></ol>
+<figure><img src="/blog/img/what-is-token-vesting-1.webp" alt="How token vesting works: tokens locked in a contract, a cliff, then steady releases that anyone can verify on-chain." loading="lazy" decoding="async"><figcaption>Locked, then released.</figcaption></figure>
+<h2 id="what-does-a-vesting-schedule-look-like">What does a vesting schedule look like?</h2>
+<div class="tbl"><table><thead><tr><th>Group</th><th>Common schedule</th><th>Why</th></tr></thead><tbody><tr><td>Team</td><td>12-month cliff, then 24–36 months linear</td><td>Long-term commitment</td></tr><tr><td>Investors</td><td>6–12-month cliff, then 12–24 months</td><td>Avoid launch dumps</td></tr><tr><td>Advisors</td><td>Short cliff, 12–24 months</td><td>Paid for ongoing help</td></tr><tr><td>Community</td><td>Often unlocked at launch</td><td>Wide distribution</td></tr></tbody></table></div>
+<p>These are common patterns, not rules. Many meme coins skip vesting entirely and launch with no team allocation.</p>
+<h2 id="what-is-a-cliff">What is a cliff?</h2>
+<p>A cliff is the waiting time before the first release. With a 12-month cliff, nothing unlocks for a year. Some schedules then release the first year&#x27;s share at once, others start a linear stream. Buyers watch cliff dates closely because the first unlock can be large. See <a href="/blog/token-unlocks-december-2026/">token unlocks this week</a>.</p>
+<figure><video src="/blog/img/what-is-token-vesting-demo.mp4" autoplay loop muted playsinline preload="metadata" aria-label="What is token vesting in 20 seconds: the lock, the cliff, the linear release and why buyers check it."></video></figure>
+<h2 id="which-tools-handle-vesting">Which tools handle vesting?</h2>
+<ul><li><strong>Solana:</strong> streaming and lock apps such as Streamflow and Jupiter Lock.</li><li><strong>EVM chains:</strong> vesting contracts such as OpenZeppelin&#x27;s VestingWallet, or services like Sablier and Team Finance.</li><li><strong>Simple option:</strong> keep team tokens in a public multisig and publish the plan, though a contract enforces it better.</li></ul>
+<h2 id="does-every-token-need-vesting">Does every token need vesting?</h2>
+<p>No. If you launch with the whole supply in the pool or airdropped, there is nothing to vest. Vesting matters when a team, investors or a treasury hold a large share. In that case, publishing the schedule and the wallets is one of the strongest trust signals you can give. See <a href="/blog/token-supply-and-allocation/">token supply and allocation</a> and <a href="/blog/market-cap-vs-fdv-explained/">market cap vs FDV explained</a>.</p>
+<figure><img src="/blog/img/what-is-token-vesting-2.webp" alt="When to use vesting: team or investor allocations need it, fair launches with no allocation do not." loading="lazy" decoding="async"><figcaption>Only if you hold back supply.</figcaption></figure>
+<h2 id="how-do-buyers-check-vesting">How do buyers check vesting?</h2>
+<ul><li><strong>Find the vesting contract</strong> in the project&#x27;s docs.</li><li><strong>Open it on an explorer</strong> and check balance and schedule. See <a href="/blog/what-is-a-blockchain-explorer/">what is a blockchain explorer</a>.</li><li><strong>Compare</strong> with the published tokenomics.</li><li><strong>Watch unlock dates</strong> on Tokenomist or CryptoRank.</li></ul>
+<h2 id="what-is-the-difference-between-vesting-and-a-liquidity-lock">What is the difference between vesting and a liquidity lock?</h2>
+<p>They are often confused. Vesting locks tokens that belong to people, such as a team or investors, and releases them over time. A liquidity lock locks LP tokens, the receipts for a trading pool, so the pool cannot be pulled for a set time. A project can have one without the other. A meme coin with burned LP tokens has a permanent pool but may have no vesting at all, because it has no team allocation. A project with team tokens should ideally have both: vested team tokens and locked or burned liquidity. See <a href="/blog/lock-liquidity-ethereum-base-bnb/">lock liquidity on Ethereum, Base and BNB Chain</a>.</p>
+<h2 id="what-happens-at-the-end-of-a-vesting-schedule">What happens at the end of a vesting schedule?</h2>
+<p>Once the last tranche releases, recipients hold their tokens freely, like anyone else. Some projects add a second lock or stake rewards to encourage holding, but nothing prevents selling. That is why buyers look at the total size of future unlocks, not only the next one.</p>
+<h2 id="what-are-the-risks">What are the risks?</h2>
+<ul><li><strong>Large unlocks</strong> can add sell pressure.</li><li><strong>Unverified &quot;locks&quot;</strong> may be ordinary wallets.</li><li><strong>Schedule changes</strong> by the team erode trust.</li></ul>
+<p>You can lose money in crypto. This is not financial advice.</p>
+<h2 id="faq">FAQ</h2>
+<h3 id="what-does-vesting-mean-in-crypto">What does vesting mean in crypto?</h3>
+<p>Releasing locked tokens to a recipient gradually over time, instead of all at once.</p>
+<h3 id="what-is-a-vesting-cliff">What is a vesting cliff?</h3>
+<p>A waiting period at the start of a schedule during which no tokens are released.</p>
+<h3 id="do-meme-coins-use-vesting">Do meme coins use vesting?</h3>
+<p>Most do not, because they launch with no team allocation. Projects with team or investor tokens usually do.</p>
+<h2 id="sources">Sources</h2>
+<ul><li><a href="https://docs.openzeppelin.com/contracts/5.x/api/finance#VestingWallet" target="_blank" rel="noopener noreferrer">OpenZeppelin: VestingWallet</a></li><li><a href="https://docs.streamflow.finance/" target="_blank" rel="noopener noreferrer">Streamflow docs</a></li><li><a href="https://tokenomist.ai/" target="_blank" rel="noopener noreferrer">Tokenomist: Unlock calendar</a></li></ul>
+<p>Create a token with a simple, public supply on the <a href="/launch/">DegenKit token generator</a>.</p>
+    </div>
+    <div class="share">
+      <b>Share this post</b>
+      <div class="share-btns">
+        <a class="s-x" href="https://x.com/intent/post?text=What%20Is%20Token%20Vesting%3F%20Cliffs%2C%20Schedules%20and%20Unlocks%20Explained%20%E2%80%94%20via%20%40DegenKitApp&amp;url=https%3A%2F%2Fdegenkit.app%2Fblog%2Fwhat-is-token-vesting%2F" target="_blank" rel="noopener noreferrer">Share on 𝕏</a>
+        <button class="s-copy" type="button" data-copy="https://degenkit.app/blog/what-is-token-vesting/">Copy link</button>
+      </div>
+    </div>
+    <aside class="cta">
+      <div><h3>Ready to launch your token?</h3><p>Pick a network, set the details, sign once. No code.</p></div>
+      <a class="btn-launch" href="/launch/">Launch App</a>
+    </aside>
+  </article>
+  <section class="related"><h3>Keep reading</h3><div class="grid"><a class="card" href="/blog/diamond-hands-meaning/">
+  <div class="cover"><img src="/blog/img/diamond-hands-meaning-cover.webp" alt="A giant icy blue crystal hovering over rings of light as a small figure walks toward it, beside the headline Diamond hands meaning." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">Explainer</span><span class="chip">Memecoins</span><span>December 18, 2026</span></div>
+    <h2>Diamond Hands Meaning in Crypto: Diamond vs Paper Hands</h2>
+    <p>Diamond hands meaning in crypto and stocks. Where the phrase comes from, diamond vs paper hands, when holding is smart, when it is stubborn, and lessons for creators.</p>
+  </div>
+</a><a class="card" href="/blog/doppler-token-contracts-explained/">
+  <div class="cover"><img src="/blog/img/doppler-token-contracts-explained-cover.webp" alt="A figure on a curved hill facing a huge glowing blue ring with a code glyph in a starry sky, beside the headline DopplerERC20V1 explained." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">Explainer</span><span class="chip">Base</span><span>December 18, 2026</span></div>
+    <h2>DopplerERC20V1 and DopplerHookInitializer: Rug Pull or Safe?</h2>
+    <p>DopplerERC20V1 and DopplerHookInitializer explained. What the Doppler launch contracts on Base do, why they appear on new tokens, and how to check one for rug risk.</p>
+  </div>
+</a><a class="card" href="/blog/is-memecoin-trading-dead/">
+  <div class="cover"><img src="/blog/img/is-memecoin-trading-dead-cover.webp" alt="A small figure on a dark shore under a black eclipse with a pink corona, beside the headline Is memecoin trading dead." loading="lazy" decoding="async"></div>
+  <div class="c-body">
+    <div class="c-meta"><span class="chip">Explainer</span><span class="chip">Memecoins</span><span>December 18, 2026</span></div>
+    <h2>Is Memecoin Trading Dead in 2026? What the Data Says</h2>
+    <p>Is memecoin trading dead? Market cap fell about 48% in 2026 and most new tokens stop trading within a day, yet thousands still launch daily. What changed and what works.</p>
+  </div>
+</a></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo"><img src="/assets/icon.png" alt="" class="logo-icon"><span class="logo-text">DegenKit</span></div>
+        <p>Token creation, without the guesswork. Launch on Solana, Ethereum, BNB Chain, Base, Robinhood Chain and Elysium.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h4>Site</h4><a href="/">Home</a><a href="/launch/">Launch App</a><a href="/docs/">Docs</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a></div>
+        <div class="footer-col"><h4>Legal</h4><a href="/terms/">Terms &amp; Conditions</a><a href="/security/">Security</a><a href="/privacy/">Privacy Policy</a></div>
+        <div class="footer-col"><h4>Help</h4><a href="/support/">Support</a></div>
+      </div>
+    </div>
+    <a class="tp-badge" href="https://www.trustpilot.com/evaluate/degenkit.app" target="_blank" rel="noopener" aria-label="Review DegenKit on Trustpilot" style="display:inline-flex;align-items:center;gap:8px;margin:18px 0 6px;padding:9px 14px;border:1px solid #00b67a;border-radius:8px;color:inherit;text-decoration:none;font-size:13.5px;font-weight:600;line-height:1;"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#00b67a"/><path d="M12 4.2l2.3 5.1 5.5.5-4.2 3.7 1.3 5.4L12 16l-4.9 2.9 1.3-5.4L4.2 9.8l5.5-.5z" fill="#fff"/></svg><span>Review us on Trustpilot</span></a>
+    <div class="footer-bottom">
+      <p>© 2026 DegenKit. All rights reserved.</p>
+      <div class="footer-socials"><a class="social-icn" href="https://x.com/DegenKitApp" target="_blank" rel="noopener" aria-label="X / Twitter">𝕏</a></div>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById('themeToggle');
+if(b)b.addEventListener('click',function(){var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);try{localStorage.setItem('degenkit-theme',n)}catch(e){}});
+document.querySelectorAll('[data-copy]').forEach(function(el){el.addEventListener('click',function(){var u=el.getAttribute('data-copy'),t=el.textContent;
+(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){el.textContent='Copied ✓';setTimeout(function(){el.textContent=t},1600)}).catch(function(){window.prompt('Copy link',u)})})});})();
+</script>
+</body>
+</html>
