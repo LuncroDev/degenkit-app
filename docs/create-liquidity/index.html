@@ -47,7 +47,7 @@ twq('config','rfyik');
 <link rel="stylesheet" href="/assets/theme-icons.css">
 <link rel="stylesheet" href="/assets/blog.css">
 <script>try{var t=localStorage.getItem('degenkit-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Create Liquidity","description":"Create a Raydium liquidity pool for your Solana token so people can trade it: choosing the pair, the starting price and the pool fee.","url":"https://degenkit.app/docs/create-liquidity/","inLanguage":"en","author":{"@type":"Organization","name":"DegenKit"},"publisher":{"@id":"https://degenkit.app/#org"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DegenKit","item":"https://degenkit.app/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://degenkit.app/docs/"},{"@type":"ListItem","position":3,"name":"Create Liquidity","item":"https://degenkit.app/docs/create-liquidity/"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Create Liquidity","description":"Create a Raydium liquidity pool for your Solana token so people can trade it: choosing the pair, the starting price and the pool fee.","url":"https://degenkit.app/docs/create-liquidity/","inLanguage":"en","author":{"@type":"Organization","name":"DegenKit","url":"https://degenkit.app/","sameAs":["https://x.com/DegenKitApp","https://github.com/LuncroDev/degenkit-app"]},"publisher":{"@id":"https://degenkit.app/#org"},"dateModified":"2026-12-19"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DegenKit","item":"https://degenkit.app/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://degenkit.app/docs/"},{"@type":"ListItem","position":3,"name":"Create Liquidity","item":"https://degenkit.app/docs/create-liquidity/"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I add liquidity to a Solana token?","acceptedAnswer":{"@type":"Answer","text":"Open Create Liquidity, pick your token and SOL or USDC, enter the two amounts and sign. That opens a Raydium CPMM pool, and the token becomes tradable at the starting price the form shows."}},{"@type":"Question","name":"How much liquidity should I add?","acceptedAnswer":{"@type":"Answer","text":"There is no single right number. A deeper pool means a buy moves the price less. Try your numbers in the liquidity calculator before you commit."}},{"@type":"Question","name":"Should I pair with SOL or USDC?","acceptedAnswer":{"@type":"Answer","text":"SOL is the common choice for new Solana tokens and works on Devnet too. USDC gives a stable quote but is available on mainnet only."}},{"@type":"Question","name":"Is the liquidity locked after I create the pool?","acceptedAnswer":{"@type":"Answer","text":"No. Creating a pool doesn't lock it. If you want buyers to see locked liquidity, read how to lock liquidity on Solana."}},{"@type":"Question","name":"Can I take the liquidity out later?","acceptedAnswer":{"@type":"Answer","text":"Yes. Remove Liquidity withdraws your share of the pool for a 0.02 SOL service fee."}}]}]</script>
 </head>
 <body>
 <header>
@@ -92,11 +92,23 @@ twq('config','rfyik');
 <aside class="callout tip"><strong>Rehearse on Devnet</strong><p>Create a test pool on Devnet first to see how price and amounts behave.</p></aside>
 <h2 id="read-more">📚 Read more</h2>
 <ul><li><a href="/blog/creating-a-token-vs-adding-liquidity/">Creating a token vs adding liquidity</a></li><li><a href="/blog/sol-or-usdc-liquidity-pair/">SOL or USDC: choosing your pair</a></li><li><a href="/blog/market-cap-vs-fdv-explained/">Price, market cap and FDV</a></li><li><a href="/blog/dexscreener-and-coingecko-listing/">Getting listed on DEX Screener and CoinGecko</a></li></ul>
+<h2 id="questions">❓ Questions</h2>
+<h3 id="how-do-i-add-liquidity-to-a-solana-token">How do I add liquidity to a Solana token?</h3>
+<p>Open Create Liquidity, pick your token and SOL or USDC, enter the two amounts and sign. That opens a Raydium CPMM pool, and the token becomes tradable at the starting price the form shows.</p>
+<h3 id="how-much-liquidity-should-i-add">How much liquidity should I add?</h3>
+<p>There is no single right number. A deeper pool means a buy moves the price less. Try your numbers in the <a href="/tools/liquidity-calculator/">liquidity calculator</a> before you commit.</p>
+<h3 id="should-i-pair-with-sol-or-usdc">Should I pair with SOL or USDC?</h3>
+<p>SOL is the common choice for new Solana tokens and works on Devnet too. USDC gives a stable quote but is available on mainnet only.</p>
+<h3 id="is-the-liquidity-locked-after-i-create-the-pool">Is the liquidity locked after I create the pool?</h3>
+<p>No. Creating a pool doesn&#x27;t lock it. If you want buyers to see locked liquidity, read <a href="/blog/lock-liquidity-on-solana-burn-and-earn/">how to lock liquidity on Solana</a>.</p>
+<h3 id="can-i-take-the-liquidity-out-later">Can I take the liquidity out later?</h3>
+<p>Yes. <a href="/docs/remove-liquidity/">Remove Liquidity</a> withdraws your share of the pool for a 0.02 SOL service fee.</p>
 </article>
+<p class="d-by">Maintained by the DegenKit team, who build and run the app · Last reviewed December 19, 2026. <a href="/security/">Security</a> · <a href="https://github.com/LuncroDev/degenkit-app" target="_blank" rel="noopener">Public source code</a></p>
 <div class="d-pn"><a class="prev" href="/docs/swap/"><span>← Previous</span>⇄ Swap</a><a class="next" href="/docs/remove-liquidity/"><span>Next →</span>◎ Remove Liquidity</a></div>
 <div class="d-help">💬 Something unclear or missing? Email <a href="mailto:support@degenkit.app">support@degenkit.app</a> and we'll improve this page.</div>
 </main>
-<aside class="d-toc"><h5>On this page</h5><a href="#steps">Steps</a><a href="#how-the-price-is-set">How the price is set</a><a href="#fees">Fees</a><a href="#read-more">Read more</a></aside>
+<aside class="d-toc"><h5>On this page</h5><a href="#steps">Steps</a><a href="#how-the-price-is-set">How the price is set</a><a href="#fees">Fees</a><a href="#read-more">Read more</a><a href="#questions">Questions</a></aside>
 </div>
 <script>
 (function(){var i=document.getElementById('dSearch');if(!i)return;

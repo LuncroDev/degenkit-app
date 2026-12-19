@@ -1,5 +1,6 @@
 ---
 title: 'Managing a Tax Token: Rates, Pools, Ownership and Renouncing'
+h1: 'Managing a tax token: rates, pool, ownership and when to renounce'
 slug: manage-tax-token-renounce-ownership
 date: '2026-10-30'
 excerpt: After you create a tax token, the owner can change rates, the tax wallet and the marked pools. Learn what each control does, what buyers check, and what renouncing ownership freezes.

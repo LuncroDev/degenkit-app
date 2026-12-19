@@ -47,7 +47,7 @@ twq('config','rfyik');
 <link rel="stylesheet" href="/assets/theme-icons.css">
 <link rel="stylesheet" href="/assets/blog.css">
 <script>try{var t=localStorage.getItem('degenkit-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Burn Token","description":"Permanently remove tokens from circulation by burning them from your own balance.","url":"https://degenkit.app/docs/burn/","inLanguage":"en","author":{"@type":"Organization","name":"DegenKit"},"publisher":{"@id":"https://degenkit.app/#org"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DegenKit","item":"https://degenkit.app/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://degenkit.app/docs/"},{"@type":"ListItem","position":3,"name":"Burn Token","item":"https://degenkit.app/docs/burn/"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Burn Token","description":"Permanently remove tokens from circulation by burning them from your own balance.","url":"https://degenkit.app/docs/burn/","inLanguage":"en","author":{"@type":"Organization","name":"DegenKit","url":"https://degenkit.app/","sameAs":["https://x.com/DegenKitApp","https://github.com/LuncroDev/degenkit-app"]},"publisher":{"@id":"https://degenkit.app/#org"},"dateModified":"2026-12-19"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DegenKit","item":"https://degenkit.app/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://degenkit.app/docs/"},{"@type":"ListItem","position":3,"name":"Burn Token","item":"https://degenkit.app/docs/burn/"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is token burning?","acceptedAnswer":{"@type":"Answer","text":"Permanently destroying tokens so they can never be used or traded again. The total supply goes down by the amount burned."}},{"@type":"Question","name":"How do I burn Solana tokens?","acceptedAnswer":{"@type":"Answer","text":"Open Burn Token, pick the token in your wallet, enter the amount and confirm the transaction. The service fee is 0.02 SOL plus the network fee."}},{"@type":"Question","name":"Can I burn tokens in someone else's wallet?","acceptedAnswer":{"@type":"Answer","text":"No. You can only burn tokens your connected wallet holds."}},{"@type":"Question","name":"Can a burn be reversed?","acceptedAnswer":{"@type":"Answer","text":"No. Burned tokens are gone for good, and with mint authority revoked nobody can create replacements."}},{"@type":"Question","name":"Does burning tokens raise the price?","acceptedAnswer":{"@type":"Answer","text":"Not automatically. It lowers supply, but the price only moves when people trade."}}]}]</script>
 </head>
 <body>
 <header>
@@ -85,15 +85,34 @@ twq('config','rfyik');
 <p>Burning destroys tokens so they can&#x27;t be used again. It reduces circulating supply.</p>
 <h2 id="steps">📝 Steps</h2>
 <ol><li>Open <strong>Burn Token</strong>.</li><li>Select the token and enter an amount (or use the max).</li><li>Review and confirm in your wallet.</li></ol>
+<h2 id="what-burning-does-on-solana">🔥 What burning does on Solana</h2>
+<p>Token burning removes tokens from existence. On Solana the burn instruction lowers both your balance and the token&#x27;s <strong>total supply</strong>, so explorers show the smaller supply straight away. It is different from sending tokens to a dead address, where the tokens still count in the supply.</p>
+<p>People burn Solana tokens to:</p>
+<ul><li><strong>Reduce supply</strong> after a launch or as part of a published plan.</li><li><strong>Remove an unsold or leftover allocation</strong> so it can&#x27;t be sold later.</li><li><strong>Clean up</strong> tokens they no longer want to hold.</li></ul>
+<p>Burning does not change the price by itself. Price depends on what buyers and sellers do in the pool.</p>
+<h2 id="example">🧮 Example</h2>
+<p>You hold 100,000,000 tokens of a 1,000,000,000 supply and burn 50,000,000. Your balance becomes 50,000,000 and the total supply becomes 950,000,000.</p>
 <h2 id="fee">💸 Fee</h2>
 <p><strong>0.02 SOL</strong> plus the network fee.</p>
 <h2 id="good-to-know">💡 Good to know</h2>
 <ul><li>You can only burn tokens in <strong>your own</strong> wallet.</li><li>Burning is <strong>permanent</strong>.</li><li>Burning tokens is different from burning LP tokens. To lock liquidity, read <a href="/blog/lock-liquidity-on-solana-burn-and-earn/">How to lock liquidity on Solana</a>.</li><li>For the full picture, see <a href="/blog/what-burning-tokens-means/">What burning tokens means</a>.</li></ul>
+<h2 id="questions">❓ Questions</h2>
+<h3 id="what-is-token-burning">What is token burning?</h3>
+<p>Permanently destroying tokens so they can never be used or traded again. The total supply goes down by the amount burned.</p>
+<h3 id="how-do-i-burn-solana-tokens">How do I burn Solana tokens?</h3>
+<p>Open Burn Token, pick the token in your wallet, enter the amount and confirm the transaction. The service fee is 0.02 SOL plus the network fee.</p>
+<h3 id="can-i-burn-tokens-in-someone-else-s-wallet">Can I burn tokens in someone else&#x27;s wallet?</h3>
+<p>No. You can only burn tokens your connected wallet holds.</p>
+<h3 id="can-a-burn-be-reversed">Can a burn be reversed?</h3>
+<p>No. Burned tokens are gone for good, and with mint authority revoked nobody can create replacements.</p>
+<h3 id="does-burning-tokens-raise-the-price">Does burning tokens raise the price?</h3>
+<p>Not automatically. It lowers supply, but the price only moves when people trade.</p>
 </article>
+<p class="d-by">Maintained by the DegenKit team, who build and run the app · Last reviewed December 19, 2026. <a href="/security/">Security</a> · <a href="https://github.com/LuncroDev/degenkit-app" target="_blank" rel="noopener">Public source code</a></p>
 <div class="d-pn"><a class="prev" href="/docs/update-metadata/"><span>← Previous</span>✎ Update Metadata</a><a class="next" href="/docs/airdrop/"><span>Next →</span>✈ Airdrop</a></div>
 <div class="d-help">💬 Something unclear or missing? Email <a href="mailto:support@degenkit.app">support@degenkit.app</a> and we'll improve this page.</div>
 </main>
-<aside class="d-toc"><h5>On this page</h5><a href="#steps">Steps</a><a href="#fee">Fee</a><a href="#good-to-know">Good to know</a></aside>
+<aside class="d-toc"><h5>On this page</h5><a href="#steps">Steps</a><a href="#what-burning-does-on-solana">What burning does on Solana</a><a href="#example">Example</a><a href="#fee">Fee</a><a href="#good-to-know">Good to know</a><a href="#questions">Questions</a></aside>
 </div>
 <script>
 (function(){var i=document.getElementById('dSearch');if(!i)return;

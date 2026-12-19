@@ -8,6 +8,7 @@ cover_alt: A glowing gold coin with a rocket symbol on a dark lit grid beside a 
 tags:
 - News
 - Guide
+updated: '2026-12-19'
 ---
 
 To launch a token on Elysium, bridge HYPE from HyperEVM, create the token with a token creator, check it on the Elysium explorer, add a Uniswap pool with HYPE, mark the pool if it is a tax token, and share the contract address. Each step is quick. The order matters.
@@ -107,6 +108,8 @@ No. You create the token and manage taxes on DegenKit, and add liquidity on Unis
 ### Which Uniswap version should I use on Elysium?
 
 V2 for tax tokens. For plain tokens, any version works, and full range is simplest.
+
+Need the network values? The [Elysium RPC and chain ID page](/tools/elysium-rpc/) lists the RPC URL, chain ID and explorer with an add-to-wallet button.
 
 ## Sources
 

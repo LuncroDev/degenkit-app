@@ -20,7 +20,7 @@ twq('config','rfyik');
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Solana Token-2022 Transfer Fee Extension Explained</title>
+<title>Solana Token-2022 Transfer Fee Extension Explained | DegenKit</title>
 <meta name="description" content="The Solana Token-2022 transfer fee extension takes a set fee on every transfer of a token. How it works, who collects the fees, how Raydium handles it and…">
 <link rel="canonical" href="https://degenkit.app/blog/solana-token-2022-transfer-fee/">
 <link rel="alternate" type="application/rss+xml" title="DegenKit Blog" href="/blog/rss.xml">
@@ -37,13 +37,13 @@ twq('config','rfyik');
 <meta property="article:tag" content="Explainer">
 <meta property="og:site_name" content="DegenKit">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Solana Token-2022 Transfer Fee Extension Explained">
+<meta property="og:title" content="Solana Token-2022 Transfer Fee Extension Explained | DegenKit">
 <meta property="og:description" content="The Solana Token-2022 transfer fee extension takes a set fee on every transfer of a token. How it works, who collects the fees, how Raydium handles it and the trade-offs.">
 <meta property="og:url" content="https://degenkit.app/blog/solana-token-2022-transfer-fee/">
 <meta property="og:image" content="https://degenkit.app/blog/img/solana-token-2022-transfer-fee-cover.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@DegenKitApp">
-<meta name="twitter:title" content="Solana Token-2022 Transfer Fee Extension Explained">
+<meta name="twitter:title" content="Solana Token-2022 Transfer Fee Extension Explained | DegenKit">
 <meta name="twitter:description" content="The Solana Token-2022 transfer fee extension takes a set fee on every transfer of a token. How it works, who collects the fees, how Raydium handles it and the trade-offs.">
 <meta name="twitter:image" content="https://degenkit.app/blog/img/solana-token-2022-transfer-fee-cover.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -52,7 +52,7 @@ twq('config','rfyik');
 <link rel="stylesheet" href="/assets/theme-icons.css">
 <link rel="stylesheet" href="/assets/blog.css">
 <script>try{var t=localStorage.getItem('degenkit-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Solana Token-2022 Transfer Fee Extension Explained", "description": "The Solana Token-2022 transfer fee extension takes a set fee on every transfer of a token. How it works, who collects the fees, how Raydium handles it and the trade-offs.", "datePublished": "2026-11-09", "dateModified": "2026-11-09", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://degenkit.app/blog/solana-token-2022-transfer-fee/"}, "url": "https://degenkit.app/blog/solana-token-2022-transfer-fee/", "inLanguage": "en", "image": "https://degenkit.app/blog/img/solana-token-2022-transfer-fee-cover.webp", "keywords": "Solana, Explainer", "author": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/"}, "publisher": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/", "logo": {"@type": "ImageObject", "url": "https://degenkit.app/assets/icon.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DegenKit", "item": "https://degenkit.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://degenkit.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "Solana Token-2022 Transfer Fee Extension Explained", "item": "https://degenkit.app/blog/solana-token-2022-transfer-fee/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the Token-2022 transfer fee extension?", "acceptedAnswer": {"@type": "Answer", "text": "A Solana token extension that charges a fee on every transfer, set at creation, with a rate in basis points and a maximum per transfer."}}, {"@type": "Question", "name": "Who receives Token-2022 transfer fees?", "acceptedAnswer": {"@type": "Answer", "text": "The fee is withheld on recipients' accounts. The withdraw authority can move it to its chosen fee-receiver account."}}, {"@type": "Question", "name": "Can I add a transfer fee to an existing token?", "acceptedAnswer": {"@type": "Answer", "text": "No. The extension must be set when the mint is created."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Solana Token-2022 Transfer Fee Extension Explained", "description": "The Solana Token-2022 transfer fee extension takes a set fee on every transfer of a token. How it works, who collects the fees, how Raydium handles it and the trade-offs.", "datePublished": "2026-11-09", "dateModified": "2026-11-09", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://degenkit.app/blog/solana-token-2022-transfer-fee/"}, "url": "https://degenkit.app/blog/solana-token-2022-transfer-fee/", "inLanguage": "en", "image": "https://degenkit.app/blog/img/solana-token-2022-transfer-fee-cover.webp", "keywords": "Solana, Explainer", "author": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/", "sameAs": ["https://x.com/DegenKitApp", "https://github.com/LuncroDev/degenkit-app"]}, "publisher": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/", "logo": {"@type": "ImageObject", "url": "https://degenkit.app/assets/icon.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DegenKit", "item": "https://degenkit.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://degenkit.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "Solana Token-2022 Transfer Fee Extension Explained", "item": "https://degenkit.app/blog/solana-token-2022-transfer-fee/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Solana Token-2022 Transfer Fee Extension Explained", "description": "Token-2022 transfer fees in 20 seconds: set at creation, charged on every transfer, withheld, then withdrawn by the authority.", "thumbnailUrl": "https://degenkit.app/blog/img/solana-token-2022-transfer-fee-cover.webp", "uploadDate": "2026-11-09T00:00:00+00:00", "contentUrl": "https://degenkit.app/blog/img/solana-token-2022-transfer-fee-demo.mp4", "embedUrl": "https://degenkit.app/blog/solana-token-2022-transfer-fee/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the Token-2022 transfer fee extension?", "acceptedAnswer": {"@type": "Answer", "text": "A Solana token extension that charges a fee on every transfer, set at creation, with a rate in basis points and a maximum per transfer."}}, {"@type": "Question", "name": "Who receives Token-2022 transfer fees?", "acceptedAnswer": {"@type": "Answer", "text": "The fee is withheld on recipients' accounts. The withdraw authority can move it to its chosen fee-receiver account."}}, {"@type": "Question", "name": "Can I add a transfer fee to an existing token?", "acceptedAnswer": {"@type": "Answer", "text": "No. The extension must be set when the mint is created."}}]}</script>
 </head>
 <body>
 <header>
@@ -80,7 +80,7 @@ twq('config','rfyik');
       <div class="chips"><span class="chip">Solana</span><span class="chip">Explainer</span></div>
       <h1>Solana Token-2022 Transfer Fee Extension Explained</h1>
       <p class="lede">The Solana Token-2022 transfer fee extension takes a set fee on every transfer of a token. How it works, who collects the fees, how Raydium handles it and the trade-offs.</p>
-      <div class="byline"><img src="/assets/icon.png" alt=""><span><b>DegenKit</b><i>November 9, 2026 · 5 min read</i></span></div>
+      <div class="byline"><img src="/assets/icon.png" alt=""><span><b>By the DegenKit team</b><i>November 9, 2026 · 5 min read</i></span></div>
     </div>
     <div class="cover hero"><img src="/blog/img/solana-token-2022-transfer-fee-cover.webp" alt="A glowing violet coin with a percent symbol on a dark lit grid beside a headline about Token-2022 transfer fees." loading="lazy" decoding="async"></div>
     <div class="prose">
@@ -119,6 +119,7 @@ twq('config','rfyik');
 <ul><li><a href="https://solana.com/docs/tokens/extensions/transfer-fees" target="_blank" rel="noopener noreferrer">Solana docs: Transfer fees</a></li><li><a href="https://docs.raydium.io/user-flows/choosing-a-pool-type" target="_blank" rel="noopener noreferrer">Raydium docs: Choosing a pool type</a></li></ul>
 <p>For a classic SPL token with authorities revoked, use the <a href="/launch/solana/">DegenKit Solana token creator</a>.</p>
     </div>
+    <aside class="author-box"><img src="/assets/icon.png" alt="" width="44" height="44"><div><b>Written by the DegenKit team</b><p>We build and run DegenKit, a non-custodial token launcher for Solana and five EVM chains. Every guide is checked against the live app, our <a href="https://github.com/LuncroDev/degenkit-app" target="_blank" rel="noopener">public source code</a> and the primary sources linked in the post. Spotted an error? Email <a href="mailto:support@degenkit.app">support@degenkit.app</a>. Read <a href="/security/">how DegenKit handles security</a>.</p></div></aside>
     <div class="share">
       <b>Share this post</b>
       <div class="share-btns">

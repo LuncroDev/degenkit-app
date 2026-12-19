@@ -10,8 +10,8 @@ IMG = SITE + "/assets/mascot-hero.png"
 ROBOTS_META = '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">'
 
 PAGES = {
- "index.html": dict(url="/", title="Token Generator: Create a Crypto Token, No Code | DegenKit",
-   desc="No-code token generator and token creator for Solana, Ethereum, BNB Chain, Base, Robinhood Chain and Elysium. Non-custodial, one signature, tax tokens included."),
+ "index.html": dict(url="/", title="DegenKit Token Launcher: Create a Crypto Token, No Code",
+   desc="DegenKit is a no-code token launcher and token generator for Solana, Ethereum, BNB Chain, Base, Robinhood Chain and Elysium. Token creation in one signature, non-custodial."),
  "launch/index.html": dict(url="/launch/", title="Token Creator: Make a Crypto Token Without Code | DegenKit",
    desc="Pick a network and create your token in minutes: Solana, Ethereum, BNB Chain, Base, Robinhood Chain or Elysium. Non-custodial, no coding, one signature."),
  "launch/solana/index.html": dict(url="/launch/solana/", title="Solana Token Creator: Make an SPL Token, No Code | DegenKit",
@@ -41,9 +41,10 @@ PAGES = {
  "privacy/index.html": dict(url="/privacy/", title="Privacy Policy | DegenKit",
    desc="How DegenKit handles data. The site is non-custodial: private keys and transactions never leave your wallet."),
 }
-ORG = {"@type": "Organization", "@id": SITE + "/#org", "name": "DegenKit", "url": SITE + "/",
+ORG = {"@type": "Organization", "@id": SITE + "/#org", "name": "DegenKit",
+       "alternateName": ["DegenKit App", "degenkit.app", "Degen Kit"], "url": SITE + "/",
        "logo": {"@type": "ImageObject", "url": SITE + "/assets/icon.png", "width": 160, "height": 160},
-       "sameAs": ["https://x.com/DegenKitApp"]}
+       "sameAs": ["https://x.com/DegenKitApp", "https://github.com/LuncroDev/degenkit-app"]}
 
 def esc(s): return html.escape(s, quote=True)
 def ld(obj): return '<script type="application/ld+json">%s</script>' % json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -96,7 +97,7 @@ def jsonld_for(name, p, h):
     if name == "index.html":
         out.append({"@context": "https://schema.org", **ORG})
         out.append({"@context": "https://schema.org", "@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/",
-                    "name": "DegenKit", "inLanguage": "en", "publisher": {"@id": SITE + "/#org"}})
+                    "name": "DegenKit", "alternateName": ["DegenKit App", "degenkit.app"], "inLanguage": "en", "publisher": {"@id": SITE + "/#org"}})
         nets = [("Solana token creator", "/launch/solana/"), ("Ethereum token creator", "/launch/ethereum/"), ("BNB Chain token creator", "/launch/bnb/"),
                 ("Base token creator", "/launch/base/"), ("Robinhood Chain token creator", "/launch/robinhood/"), ("Elysium token creator", "/launch/elysium/")]
         out.append({"@context": "https://schema.org", "@type": "Service", "@id": SITE + "/#service", "name": "DegenKit token creator",

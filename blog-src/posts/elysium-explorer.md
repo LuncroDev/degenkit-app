@@ -9,6 +9,7 @@ tags:
 - News
 - Guide
 - Security
+updated: '2026-12-19'
 ---
 
 The Elysium explorer is a Blockscout instance at elysium.kinetiq.xyz/explorer. Paste a token's contract address into its search to see the token page: total supply, holders, transfers and the contract itself. On a chain this new, it is the most reliable place to check a token. It shows what is on-chain, not what a project says.
@@ -94,6 +95,8 @@ Search the contract address and open the Holders tab.
 ### Why doesn't my token have a logo on the explorer?
 
 Blockscout takes logos from CoinGecko, CoinMarketCap or owner submissions it reviews. New tokens usually start without one.
+
+Need the network values? The [Elysium RPC and chain ID page](/tools/elysium-rpc/) lists the RPC URL, chain ID and explorer with an add-to-wallet button.
 
 ## Sources
 

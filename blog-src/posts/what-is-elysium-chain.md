@@ -8,6 +8,7 @@ cover_alt: A glowing mint coin with a lightning symbol on a dark lit grid beside
 tags:
 - News
 - Explainer
+updated: '2026-12-19'
 ---
 
 Elysium chain is a new EVM layer 2 for the Hyperliquid ecosystem, built by Kinetiq and live since November 9, 2026. It settles to HyperEVM, uses HYPE for gas, and produces blocks every 100 milliseconds, with trading apps such as Uniswap and pump.fun live from day one.
@@ -90,6 +91,8 @@ No. Gas is paid in HYPE. Kinetiq's KNTQ token receives part of the sequencer rev
 ### Does DegenKit support Elysium?
 
 Yes. DegenKit's [Elysium launcher](/launch/elysium/) offers Token Creator, Tax Token and My Tokens, with a 1 HYPE creation fee as of November 2026. See the [Elysium token creator guide](/blog/elysium-token-creator/).
+
+Need the network values? The [Elysium RPC and chain ID page](/tools/elysium-rpc/) lists the RPC URL, chain ID and explorer with an add-to-wallet button.
 
 ## Sources
 

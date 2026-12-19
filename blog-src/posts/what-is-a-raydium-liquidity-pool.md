@@ -8,6 +8,7 @@ cover_alt: A glowing purple coin with two linked drops on a dark lit grid beside
 tags:
 - Solana
 - Explainer
+updated: '2026-12-19'
 ---
 
 A Raydium liquidity pool is a smart contract on Solana that holds two tokens, such as your token and SOL, so that anyone can swap one for the other at a price set by the ratio between them. Yes, a new crypto coin can be started with a Raydium pool: creating the pool is what makes a fresh token tradable.
@@ -97,6 +98,10 @@ A decentralized exchange and liquidity protocol on Solana. Its pools are used di
 ### What is AMM in crypto on Raydium?
 
 An automated market maker: a pool that prices trades by formula instead of matching orders. Raydium's CPMM uses the constant-product formula.
+
+### Can a crypto coin be started with a Raydium liquidity pool?
+
+Yes, but the pool is the second step. First the token has to exist as an SPL token. Opening a Raydium pool with that token and SOL or USDC is what makes it tradable, and the ratio of the two deposits sets the starting price.
 
 ## Sources
 

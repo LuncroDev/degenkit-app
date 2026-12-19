@@ -9,6 +9,7 @@ tags:
 - Guide
 - Networks
 - Fees
+updated: '2026-12-19'
 ---
 
 A token launch is a handful of transactions: create the token, add liquidity, and maybe distribute or lock. Every network charges for those transactions differently. This guide compares how, without quoting fee levels that change by the minute.
@@ -64,6 +65,12 @@ It changes with activity. Solana and the Layer 2s are usually far cheaper per tr
 ### Are DegenKit's fees the same everywhere?
 
 No. Solana fees are listed in SOL. On EVM networks, the creator fee is set in each factory contract and shown before you sign.
+
+### How much does it cost to create a cryptocurrency?
+
+Creating a token on an existing blockchain costs a network fee plus any tool fee: on Solana with DegenKit that is 0.28 SOL plus small network costs, and on EVM chains it is gas plus the service fee shown before you sign. Liquidity is the larger cost, and it is your own money in the pool. Building a new blockchain from scratch is a different and far more expensive project.
+
+To see where trading actually happens before you pick a network, compare [DEX volume by chain](/tools/dex-volume-by-chain/).
 
 ## Wrap up
 

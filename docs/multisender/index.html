@@ -47,7 +47,7 @@ twq('config','rfyik');
 <link rel="stylesheet" href="/assets/theme-icons.css">
 <link rel="stylesheet" href="/assets/blog.css">
 <script>try{var t=localStorage.getItem('degenkit-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Multisender","description":"Send different, custom amounts of a Solana token to many wallets in one go: upload a CSV, review the totals and send in batches.","url":"https://degenkit.app/docs/multisender/","inLanguage":"en","author":{"@type":"Organization","name":"DegenKit"},"publisher":{"@id":"https://degenkit.app/#org"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DegenKit","item":"https://degenkit.app/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://degenkit.app/docs/"},{"@type":"ListItem","position":3,"name":"Multisender","item":"https://degenkit.app/docs/multisender/"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Multisender","description":"Send different, custom amounts of a Solana token to many wallets in one go: upload a CSV, review the totals and send in batches.","url":"https://degenkit.app/docs/multisender/","inLanguage":"en","author":{"@type":"Organization","name":"DegenKit","url":"https://degenkit.app/","sameAs":["https://x.com/DegenKitApp","https://github.com/LuncroDev/degenkit-app"]},"publisher":{"@id":"https://degenkit.app/#org"},"dateModified":"2026-12-19"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DegenKit","item":"https://degenkit.app/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://degenkit.app/docs/"},{"@type":"ListItem","position":3,"name":"Multisender","item":"https://degenkit.app/docs/multisender/"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a token multisender?","acceptedAnswer":{"@type":"Answer","text":"A tool that sends a token to many wallets in batches instead of one transfer at a time. You paste a list of addresses and amounts, review the total and sign each batch."}},{"@type":"Question","name":"How many recipients can one transaction hold?","acceptedAnswer":{"@type":"Answer","text":"Eight. The limit keeps each transaction inside Solana's size limit. Longer lists are split automatically."}},{"@type":"Question","name":"Is the fee per recipient or per batch?","acceptedAnswer":{"@type":"Answer","text":"Per batch. Each batch of up to 8 recipients costs 0.02 SOL in service fees, plus the network fee."}},{"@type":"Question","name":"Can I send different amounts to each wallet?","acceptedAnswer":{"@type":"Answer","text":"Yes. That is what Multisender is for: every line carries its own amount."}},{"@type":"Question","name":"Can a multisend be undone?","acceptedAnswer":{"@type":"Answer","text":"No. Transfers on Solana are final, so check addresses and amounts before you sign."}}]}]</script>
 </head>
 <body>
 <header>
@@ -89,13 +89,33 @@ twq('config','rfyik');
 7vZdQwFhR3sT6nYk2hBp8mE5uLrJ1cXaVq4oGtDsNw9K,250</code></pre>
 <h2 id="fee">💸 Fee</h2>
 <p><strong>0.02 SOL per batch</strong>, not per recipient.</p>
+<h2 id="how-the-list-works">🧾 How the list works</h2>
+<p>A <strong>token multisender</strong> sends one token to many wallets in as few transactions as possible. DegenKit&#x27;s Multisender reads one recipient per line:</p>
+<ul><li><strong>Format:</strong> a Solana wallet address, a comma, then the amount in whole tokens.</li><li><strong>Batches:</strong> up to <strong>8 recipients</strong> go into each transaction. 40 recipients is 5 transactions and 5 signatures.</li><li><strong>New holders:</strong> if a recipient has no token account for your token, the transaction creates it and your wallet pays the rent deposit, about 0.00075 SOL for accounts opened since December 2026.</li></ul>
+<h2 id="example-cost">🧮 Example cost</h2>
+<p>Sending to 40 wallets takes 5 batches: 5 × 0.02 SOL = <strong>0.10 SOL</strong> in service fees, plus network fees and rent for any new token accounts.</p>
+<h2 id="if-something-goes-wrong">🛡️ If something goes wrong</h2>
+<p>Each batch is a separate transaction. If one fails, the earlier batches have already been sent. Remove the paid lines from your list before you retry, so nobody is paid twice. Check each signature on the explorer if you are unsure.</p>
 <h2 id="tips">✅ Tips</h2>
 <ul><li>Check your CSV for typos before sending. Transfers can&#x27;t be undone.</li><li>Make sure your wallet holds at least the total of all amounts.</li></ul>
+<p>Same amount for everyone? <a href="/docs/airdrop/">Airdrop</a> is simpler. To prepare a clean list, read <a href="/blog/airdrop-multisender-csv-guide/">how to prepare your recipient list</a> and <a href="/blog/airdrop-vs-multisender/">Airdrop vs Multisender</a>.</p>
+<h2 id="questions">❓ Questions</h2>
+<h3 id="what-is-a-token-multisender">What is a token multisender?</h3>
+<p>A tool that sends a token to many wallets in batches instead of one transfer at a time. You paste a list of addresses and amounts, review the total and sign each batch.</p>
+<h3 id="how-many-recipients-can-one-transaction-hold">How many recipients can one transaction hold?</h3>
+<p>Eight. The limit keeps each transaction inside Solana&#x27;s size limit. Longer lists are split automatically.</p>
+<h3 id="is-the-fee-per-recipient-or-per-batch">Is the fee per recipient or per batch?</h3>
+<p>Per batch. Each batch of up to 8 recipients costs 0.02 SOL in service fees, plus the network fee.</p>
+<h3 id="can-i-send-different-amounts-to-each-wallet">Can I send different amounts to each wallet?</h3>
+<p>Yes. That is what Multisender is for: every line carries its own amount.</p>
+<h3 id="can-a-multisend-be-undone">Can a multisend be undone?</h3>
+<p>No. Transfers on Solana are final, so check addresses and amounts before you sign.</p>
 </article>
+<p class="d-by">Maintained by the DegenKit team, who build and run the app · Last reviewed December 19, 2026. <a href="/security/">Security</a> · <a href="https://github.com/LuncroDev/degenkit-app" target="_blank" rel="noopener">Public source code</a></p>
 <div class="d-pn"><a class="prev" href="/docs/airdrop/"><span>← Previous</span>✈ Airdrop</a><a class="next" href="/docs/scanner/"><span>Next →</span>◈ Scanner</a></div>
 <div class="d-help">💬 Something unclear or missing? Email <a href="mailto:support@degenkit.app">support@degenkit.app</a> and we'll improve this page.</div>
 </main>
-<aside class="d-toc"><h5>On this page</h5><a href="#steps">Steps</a><a href="#fee">Fee</a><a href="#tips">Tips</a></aside>
+<aside class="d-toc"><h5>On this page</h5><a href="#steps">Steps</a><a href="#fee">Fee</a><a href="#how-the-list-works">How the list works</a><a href="#example-cost">Example cost</a><a href="#if-something-goes-wrong">If something goes wrong</a><a href="#tips">Tips</a><a href="#questions">Questions</a></aside>
 </div>
 <script>
 (function(){var i=document.getElementById('dSearch');if(!i)return;

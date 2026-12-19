@@ -9,6 +9,7 @@ tags:
 - Guide
 - Safety
 - Wallets
+updated: '2026-12-19'
 ---
 
 After a launch, one wallet often holds the whole supply, the LP tokens and the right to manage the token. If it is compromised, the project is too. A few habits make that much less likely.
@@ -63,6 +64,14 @@ Not to create a token, but it is the safest place for a large supply or LP token
 ### What should I do if I signed something suspicious?
 
 Move remaining assets to a fresh wallet you control, revoke approvals from the old one and stop using it.
+
+### What is the most secure wallet setup for a token creator?
+
+Use a hardware wallet for anything you hold long term, a separate hot wallet with only the funds a launch needs, and keep each recovery phrase offline on paper or metal. No single wallet app is secure if its recovery phrase is typed into a website or stored in a screenshot.
+
+### Will a launcher or support team ever need my recovery phrase?
+
+No. A non-custodial tool only asks you to sign transactions in your own wallet. Anyone who asks for the phrase itself is trying to take the wallet.
 
 ## Wrap up
 

@@ -33,7 +33,19 @@ def app_ld(name, url, desc):
     return {"@context": "https://schema.org", "@type": "WebPage", "name": name, "url": SITE + url, "description": desc,
             "isAccessibleForFree": True, "publisher": {"@id": SITE + "/#org"}}
 
+TOOL_LINKS = [("/tools/token-approval-checker/", "Token approval checker"), ("/tools/robinhood-chain-rpc/", "Robinhood Chain RPC"), ("/tools/elysium-rpc/", "Elysium RPC and chain ID"),
+              ("/tools/dex-volume-by-chain/", "DEX volume by chain"), ("/tools/liquidity-calculator/", "Liquidity calculator"), ("/tools/eth-gas-calculator/", "ETH gas calculator"),
+              ("/tools/token-tax-calculator/", "Token tax calculator"), ("/tools/tokenomics-calculator/", "Tokenomics calculator"), ("/tools/meme-coin-name-generator/", "Meme coin name generator"),
+              ("/tools/eth-unit-converter/", "Wei, gwei and ETH converter")]
+
+def more_tools(rel):
+    links = "".join('<li><a href="%s">%s</a></li>' % (u, esc(t)) for u, t in TOOL_LINKS if u != rel)
+    return ('<section class="t-sec t-more"><h2>More free tools</h2><ul class="t-morelist">%s</ul>'
+            '<p class="t-by">Built and maintained by the DegenKit team, who build and run the DegenKit token launcher. <a href="/security/">How we handle security</a> · '
+            '<a href="https://github.com/LuncroDev/degenkit-app" target="_blank" rel="noopener">Public source code</a></p></section>\n') % links
+
 def write(rel, title, desc, body, jsonld):
+    if rel != "/tools/" and "</main>" in body: body = body.replace("</main>", more_tools(rel) + "</main>", 1)
     html = B.page(title, desc, SITE + rel, body, jsonld=jsonld, extra_meta=CSS)
     html = html.replace('<link rel="alternate" type="application/rss+xml" title="DegenKit Blog" href="/blog/rss.xml">\n', "")
     d = ROOT / rel.strip("/")
@@ -70,6 +82,12 @@ def rh_page():
 <div class="t-crumb"><a href="/tools/">Free tools</a> › Robinhood Chain RPC</div>
 <h1 class="t-h1">Robinhood Chain RPC</h1>
 <p class="t-lead">Every endpoint and network value you need to connect to Robinhood Chain, with a live check of the public RPC and one-click buttons to add the network to your wallet.</p>
+<section class="t-card t-sum"><b>In short</b><ul>
+<li><strong>Mainnet:</strong> chain ID <code>4663</code> (hex <code>0x1237</code>), RPC <code>https://rpc.mainnet.chain.robinhood.com</code>, gas paid in ETH.</li>
+<li><strong>Testnet:</strong> chain ID <code>46630</code>, RPC <code>https://rpc.testnet.chain.robinhood.com</code>.</li>
+<li><strong>Explorer:</strong> <code>robinhoodchain.blockscout.com</code>. The public RPC is free and rate-limited, so use a provider for an app.</li>
+<li><strong>Launching a token or meme coin on Robinhood Chain?</strong> Read the <a href="/blog/token-generator-robinhood-chain/">Robinhood Chain token generator guide</a> first.</li>
+</ul></section>
 
 <section class="t-card t-status" aria-live="polite">
   <div class="t-status-row"><span class="t-dot" id="rhDot"></span><strong id="rhState">Checking the public mainnet RPC…</strong></div>

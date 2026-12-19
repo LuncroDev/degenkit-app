@@ -10,6 +10,8 @@ POSTS = ROOT / "blog-src" / "posts"
 OUT = ROOT / "blog"
 SITE = "https://degenkit.app"
 AUTHOR = "DegenKit"
+AUTHOR_LD = {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/", "sameAs": ["https://x.com/DegenKitApp", "https://github.com/LuncroDev/degenkit-app"]}
+AUTHOR_BOX = """<aside class="author-box"><img src="/assets/icon.png" alt="" width="44" height="44"><div><b>Written by the DegenKit team</b><p>We build and run DegenKit, a non-custodial token launcher for Solana and five EVM chains. Every guide is checked against the live app, our <a href="https://github.com/LuncroDev/degenkit-app" target="_blank" rel="noopener">public source code</a> and the primary sources linked in the post. Spotted an error? Email <a href="mailto:support@degenkit.app">support@degenkit.app</a>. Read <a href="/security/">how DegenKit handles security</a>.</p></div></aside>"""
 DEFAULT_COVER = "/assets/mascot-hero.png"
 
 esc = lambda s: html.escape(str(s), quote=True)
@@ -165,9 +167,10 @@ def load_posts():
             a = re.sub(r"[*_`]", "", a).replace("\n", " ").strip()
             if 20 <= len(a) <= 600: faq.append((m.group(1).strip(), a))
         updated = datetime.date.fromisoformat(meta["updated"]) if meta.get("updated") else date
+        vm = re.search(r"!\[([^\]]*)\]\((/blog/img/[^)\s]+\.mp4)", body)
         posts.append(dict(
             title=meta["title"], slug=slug, date=date, excerpt=meta["excerpt"],
-            seo_title=meta.get("seo_title", ""), cover=meta.get("cover", ""), cover_alt=meta.get("cover_alt", meta["title"]),
+            seo_title=meta.get("seo_title", ""), h1=meta.get("h1", ""), video=(vm.group(2), vm.group(1)) if vm else None, cover=meta.get("cover", ""), cover_alt=meta.get("cover_alt", meta["title"]),
             tags=[t.strip() for t in meta.get("tags", "").split(",") if t.strip()],
             body=html_body, minutes=max(1, math.ceil(words / 200)), faq=faq, updated=updated,
         ))
@@ -242,8 +245,9 @@ document.querySelectorAll('[data-copy]').forEach(function(el){el.addEventListene
 PRE_THEME = "<script>try{var t=localStorage.getItem('degenkit-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>"
 
 def seo_title(title, suffix=" | DegenKit", limit=60):
-    """Keep <title> within ~60 chars: drop the suffix first, then cut at the first ': ' / ' — ', then at a word boundary."""
-    if len(title) + len(suffix) <= limit: return title + suffix
+    """Keep <title> short: the brand suffix stays while the whole title fits in 70 chars (so <title> and H1 differ),
+    then drop the suffix, then cut at the first ': ' / ' — ', then at a word boundary."""
+    if len(title) + len(suffix) <= 70: return title + suffix
     if len(title) <= limit: return title
     for sep in (": ", " — ", " - "):
         if sep in title:
@@ -322,6 +326,22 @@ def abs_url(u):
     return u if re.match(r"^https?://", u) else SITE + (u if u.startswith("/") else "/" + u)
 
 # ---------------------------------------------------------------- builders
+HUB = [
+ ("Launch a token", "Create the token and get the first settings right.", ["create-solana-token-without-coding", "how-to-create-a-crypto-token", "create-erc20-token-on-ethereum", "how-to-make-a-meme-coin-on-solana", "token-generator", "token-launch-checklist"]),
+ ("Add and lock liquidity", "Open a pool, pick the pair and lock it.", ["what-is-a-raydium-liquidity-pool", "add-liquidity-solana-token", "sol-or-usdc-liquidity-pair", "lock-liquidity-on-solana-burn-and-earn", "lock-liquidity-ethereum-base-bnb"]),
+ ("Check a token before you buy", "Read the on-chain signals that matter.", ["solana-token-scanner", "how-to-spot-a-honeypot-token", "how-to-spot-rug-pull-risk", "revoke-mint-authority-solana", "read-token-page-etherscan-blockscout"]),
+ ("Distribute tokens", "Airdrops and batch sends without mistakes.", ["airdrop-vs-multisender", "airdrop-multisender-csv-guide", "token-supply-and-allocation"]),
+ ("Manage after launch", "Metadata, taxes, burns, fees and wallet safety.", ["update-solana-token-metadata", "manage-tax-token-renounce-ownership", "what-burning-tokens-means", "degenkit-fees-explained", "wallet-security-for-token-creators"]),
+]
+
+def hub_html(posts):
+    by = {p["slug"]: p for p in posts}
+    cols = ""
+    for name, sub, slugs in HUB:
+        links = "".join('<li><a href="/blog/%s/">%s</a></li>' % (s, esc(by[s]["title"])) for s in slugs if s in by)
+        if links: cols += '<div class="hub-col"><h3>%s</h3><p>%s</p><ul>%s</ul></div>' % (esc(name), esc(sub), links)
+    return '<section class="hub" aria-labelledby="hub-h"><h2 id="hub-h">Start with the task you are on</h2><div class="hub-grid">%s</div></section>' % cols
+
 def build_index(posts):
     if posts:
         f = posts[0]
@@ -341,9 +361,11 @@ def build_index(posts):
     body = f"""<main class="bwrap">
   <section class="b-hero">
     <div class="eyebrow" style="display:inline-flex;">Blog</div>
-    <h1>Notes from the runway</h1>
-    <p>Updates, guides and launch playbooks from DegenKit.</p>
+    <h1>Token launch guides and playbooks</h1>
+    <p>How to create, check, fund, distribute and manage a token, written by the team that builds DegenKit.</p>
   </section>
+  {hub_html(posts)}
+  <h2 class="hub-latest">Latest posts</h2>
   {feat}
   {grid}
 </main>"""
@@ -375,7 +397,7 @@ def build_post(p, posts):
         "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "url": url, "inLanguage": "en",
         "image": og_img or SITE + "/assets/mascot-hero.png",
         "keywords": ", ".join(p["tags"]),
-        "author": {"@type": "Organization", "name": AUTHOR, "url": SITE + "/"},
+        "author": AUTHOR_LD,
         "publisher": {"@type": "Organization", "name": AUTHOR, "url": SITE + "/",
                       "logo": {"@type": "ImageObject", "url": SITE + "/assets/icon.png"}},
     }).replace("</", "<\\/")
@@ -384,6 +406,11 @@ def build_post(p, posts):
             {"@type": "ListItem", "position": 1, "name": "DegenKit", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + "/blog/"},
             {"@type": "ListItem", "position": 3, "name": p["title"], "item": url}]}).replace("</", "<\\/")
+    if p.get("video"):
+        jsonld += '<script type="application/ld+json">%s</script>' % __import__("json").dumps({
+            "@context": "https://schema.org", "@type": "VideoObject", "name": p["title"], "description": p["video"][1] or p["excerpt"],
+            "thumbnailUrl": og_img or SITE + "/assets/mascot-hero.png", "uploadDate": p["date"].isoformat() + "T00:00:00+00:00",
+            "contentUrl": abs_url(p["video"][0]), "embedUrl": url}, ensure_ascii=False).replace("</", "<\\/")
     if len(p["faq"]) >= 2:
         jsonld += '<script type="application/ld+json">%s</script>' % __import__("json").dumps({
             "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -395,14 +422,15 @@ def build_post(p, posts):
     <div class="p-head">
       <nav aria-label="Breadcrumb"><a class="back" href="/blog/">← All posts</a></nav>
       <div class="chips">{tags_html(p)}</div>
-      <h1>{esc(p['title'])}</h1>
+      <h1>{esc(p.get('h1') or p['title'])}</h1>
       <p class="lede">{esc(p['excerpt'])}</p>
-      <div class="byline"><img src="/assets/icon.png" alt=""><span><b>{AUTHOR}</b><i>{fmt_date(p['date'])} · {p['minutes']} min read</i></span></div>
+      <div class="byline"><img src="/assets/icon.png" alt=""><span><b>By the {AUTHOR} team</b><i>{fmt_date(p['date'])}{(' · Updated ' + fmt_date(p['updated'])) if p['updated'] > p['date'] else ''} · {p['minutes']} min read</i></span></div>
     </div>
     {cover_html(p, 'cover hero')}
     <div class="prose">
 {p['body']}
     </div>
+    {AUTHOR_BOX}
     <div class="share">
       <b>Share this post</b>
       <div class="share-btns">

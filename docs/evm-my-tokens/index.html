@@ -47,7 +47,7 @@ twq('config','rfyik');
 <link rel="stylesheet" href="/assets/theme-icons.css">
 <link rel="stylesheet" href="/assets/blog.css">
 <script>try{var t=localStorage.getItem('degenkit-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"My Tokens (EVM)","description":"See and manage the tokens you created with DegenKit on an EVM network.","url":"https://degenkit.app/docs/evm-my-tokens/","inLanguage":"en","author":{"@type":"Organization","name":"DegenKit"},"publisher":{"@id":"https://degenkit.app/#org"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DegenKit","item":"https://degenkit.app/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://degenkit.app/docs/"},{"@type":"ListItem","position":3,"name":"My Tokens (EVM)","item":"https://degenkit.app/docs/evm-my-tokens/"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"My Tokens (EVM)","description":"See and manage the tokens you created with DegenKit on an EVM network.","url":"https://degenkit.app/docs/evm-my-tokens/","inLanguage":"en","author":{"@type":"Organization","name":"DegenKit","url":"https://degenkit.app/","sameAs":["https://x.com/DegenKitApp","https://github.com/LuncroDev/degenkit-app"]},"publisher":{"@id":"https://degenkit.app/#org"},"dateModified":"2026-12-19"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DegenKit","item":"https://degenkit.app/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://degenkit.app/docs/"},{"@type":"ListItem","position":3,"name":"My Tokens (EVM)","item":"https://degenkit.app/docs/evm-my-tokens/"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why don't I see a token I hold but didn't create?","acceptedAnswer":{"@type":"Answer","text":"My Tokens lists tokens your wallet created with DegenKit on the current network. Tokens you bought or received are in your wallet, not in this list."}},{"@type":"Question","name":"Can I change the name, symbol or supply here?","acceptedAnswer":{"@type":"Answer","text":"No. Those are permanent, and the contracts have no mint function."}},{"@type":"Question","name":"What happens when I renounce ownership of a tax token?","acceptedAnswer":{"@type":"Answer","text":"The buy and sell rates, the tax receiver and the marked pool are frozen forever. Nobody, including you, can change them again."}},{"@type":"Question","name":"Do changes to tax settings cost gas?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each change is a transaction on that network, so you pay its gas."}}]}]</script>
 </head>
 <body>
 <header>
@@ -85,13 +85,26 @@ twq('config','rfyik');
 <p><strong>My Tokens</strong> lists the plain and tax tokens you created with DegenKit on the network you&#x27;re connected to. It reads straight from <strong>on-chain records</strong>, not a third-party balance scan.</p>
 <h2 id="what-you-can-do">🛠️ What you can do</h2>
 <ul><li>See the tokens you created and their contract addresses.</li><li>For tax tokens: change the buy and sell rates, set the tax receiver, mark the pool address and renounce ownership.</li></ul>
+<h2 id="how-it-works">⚙️ How it works</h2>
+<p>Each DegenKit creator on an EVM network is a factory contract that keeps a record of the tokens it deployed and who deployed them. My Tokens asks the factory for the tokens created by your connected wallet, so the list is exact and doesn&#x27;t depend on an indexer. Viewing it is free and needs no signature.</p>
+<p>Because the record is per network, a token you made on Base shows only while your wallet is on Base.</p>
 <h2 id="tips">💡 Tips</h2>
 <ul><li>Switch networks to see tokens you created elsewhere.</li><li>Before renouncing ownership, double-check your tax settings. Renouncing freezes them forever.</li></ul>
+<h2 id="questions">❓ Questions</h2>
+<h3 id="why-don-t-i-see-a-token-i-hold-but-didn-t-create">Why don&#x27;t I see a token I hold but didn&#x27;t create?</h3>
+<p>My Tokens lists tokens your wallet created with DegenKit on the current network. Tokens you bought or received are in your wallet, not in this list.</p>
+<h3 id="can-i-change-the-name-symbol-or-supply-here">Can I change the name, symbol or supply here?</h3>
+<p>No. Those are permanent, and the contracts have no mint function.</p>
+<h3 id="what-happens-when-i-renounce-ownership-of-a-tax-token">What happens when I renounce ownership of a tax token?</h3>
+<p>The buy and sell rates, the tax receiver and the marked pool are frozen forever. Nobody, including you, can change them again.</p>
+<h3 id="do-changes-to-tax-settings-cost-gas">Do changes to tax settings cost gas?</h3>
+<p>Yes. Each change is a transaction on that network, so you pay its gas.</p>
 </article>
+<p class="d-by">Maintained by the DegenKit team, who build and run the app · Last reviewed December 19, 2026. <a href="/security/">Security</a> · <a href="https://github.com/LuncroDev/degenkit-app" target="_blank" rel="noopener">Public source code</a></p>
 <div class="d-pn"><a class="prev" href="/docs/tax-token/"><span>← Previous</span>% Tax Token</a><a class="next" href="/docs/fees/"><span>Next →</span>💸 Fees</a></div>
 <div class="d-help">💬 Something unclear or missing? Email <a href="mailto:support@degenkit.app">support@degenkit.app</a> and we'll improve this page.</div>
 </main>
-
+<aside class="d-toc"><h5>On this page</h5><a href="#what-you-can-do">What you can do</a><a href="#how-it-works">How it works</a><a href="#tips">Tips</a><a href="#questions">Questions</a></aside>
 </div>
 <script>
 (function(){var i=document.getElementById('dSearch');if(!i)return;

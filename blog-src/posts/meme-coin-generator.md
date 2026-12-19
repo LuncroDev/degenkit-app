@@ -10,6 +10,7 @@ tags:
 - Solana
 - Guide
 - Tools
+updated: '2026-12-19'
 ---
 
 A meme coin generator turns an idea into a tradable token without code. Generate a name and ticker, create the token with a token generator on Solana or an EVM chain, then open a liquidity pool so people can buy it. On DegenKit, a Solana meme coin costs 0.28 SOL to create, with authorities revoked and metadata locked in the same transaction.
@@ -94,6 +95,18 @@ On DegenKit, 0.28 SOL on Solana plus network fees. Your liquidity is usually the
 ### Can I change my meme coin's name later?
 
 Not on Solana tokens made with DegenKit, because metadata is locked. EVM names and symbols are also permanent.
+
+### Is a meme coin maker the same as a meme coin generator?
+
+Yes. Meme coin maker, meme coin generator and meme coin creator all mean a no-code tool that creates the token for you. See also [token maker](/blog/token-maker/).
+
+### How do I create a meme coin step by step?
+
+Pick a name and ticker, choose a chain, create the token from a form, add a liquidity pool so it can trade, then launch with the contract address published in one official place. The [how to start a memecoin](/blog/how-to-start-a-memecoin/) guide covers each step.
+
+### Can I create a meme coin for free?
+
+Not on mainnet. Every chain charges a network fee, and creator tools add a service fee: DegenKit's Solana creator costs 0.28 SOL. You can rehearse the whole flow for free on Solana Devnet.
 
 ## Sources
 

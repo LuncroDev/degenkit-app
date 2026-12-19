@@ -9,6 +9,7 @@ tags:
 - Guide
 - Solana
 - Metadata
+updated: '2026-12-19'
 ---
 
 When a wallet shows a token's name and logo, it is not reading them from the token itself. A Solana mint account stores supply, decimals and authorities. The name, symbol and image live somewhere else, and that "somewhere else" decides who can change them later.
@@ -79,6 +80,24 @@ Metadata created this way is always locked, so it cannot be edited after minting
 2. Compare the name and symbol with the project's official channels.
 3. Check whether the metadata is mutable and who holds the update authority.
 4. Open the URI and confirm that the JSON loads and points to the expected image.
+
+## Questions people ask
+
+### What is Solana token metadata?
+
+It is the record that gives a token its name, symbol and image. The name, symbol and a link (URI) are stored on-chain in a metadata account, and the image and description live in the file that link points to.
+
+### Can I change a token's name or image after launch?
+
+Only if the metadata is still mutable and you hold the update authority. Tokens created with DegenKit have locked metadata, so the name, symbol and image are permanent.
+
+### Where is a Solana token's image stored?
+
+Off-chain. The on-chain metadata holds a URI, and the JSON file at that address points to the image. If that file goes offline, wallets can no longer show the logo.
+
+### What does immutable metadata mean?
+
+Nobody can edit the token's name, symbol or URI any more. Buyers like it because the identity they checked can't be swapped later.
 
 ## Wrap up
 

@@ -9,6 +9,7 @@ tags:
 - Guide
 - Safety
 - Trading
+updated: '2026-12-19'
 ---
 
 A honeypot token looks like any other. The chart moves, the pool has liquidity and people are buying. The problem appears when you try to sell: the transaction fails, or almost nothing comes back.
@@ -64,6 +65,14 @@ Buying a tiny amount and selling it straight away is a common check. It helps, b
 If you are a creator, it helps to know what your own token rules out. DegenKit's EVM tokens have no blacklist, no pause and no trading switch. On Solana, mint and freeze authority are revoked at creation by default. Tax tokens can still change rates while the owner holds control, which is why buyers look for renounced ownership.
 
 ## Questions people ask
+
+### What is a honeypot in crypto?
+
+A honeypot is a token you can buy but can't sell. The contract or the token's settings block sells, or tax them so heavily that nothing comes back, so buyers are trapped while the creator can still cash out.
+
+### How do I check if a token is a honeypot?
+
+On Solana, check that freeze authority is revoked and look at how concentrated the holders are. On EVM chains, read the contract for blacklists, trading switches and adjustable taxes, and look for real sells from ordinary wallets on the explorer. A small test sell is the most direct check, but it can still lose money.
 
 ### Can a token become a honeypot later?
 

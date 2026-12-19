@@ -93,3 +93,11 @@ html[data-theme="light"] .t-h1{background:linear-gradient(90deg,#C2410C,#E8505B)
 .t-cta b{font-family:'Space Grotesk',sans-serif; font-size:19px; color:var(--ink);}
 .t-cta span{display:block; color:var(--soft); font-size:14px; margin-top:4px;}
 .t-cta a{display:inline-flex; align-items:center; height:46px; padding:0 22px; border-radius:12px; font-family:'Space Grotesk',sans-serif; font-weight:700; color:#1F0B00; background:var(--btn-grad); box-shadow:0 3px 0 var(--o-shadow); text-decoration:none;}
+
+.t-morelist{list-style:none; padding:0; margin:0 0 18px; display:flex; flex-wrap:wrap; gap:8px;}
+.t-morelist a{display:inline-block; padding:7px 14px; border:1px solid var(--line); border-radius:100px; font-size:13.5px; color:var(--ink);}
+.t-morelist a:hover{border-color:var(--orange-bright,#FF7A1A);}
+.t-by{font-size:13.5px; color:var(--muted); margin:0;}
+.t-by a{color:var(--ink); text-decoration:underline;}
+.t-sum b{display:block; margin-bottom:8px; color:var(--ink);}
+.t-sum ul{margin:0; padding-left:18px; color:var(--soft); line-height:1.7; font-size:15px;}

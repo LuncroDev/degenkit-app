@@ -1,5 +1,6 @@
 ---
 title: 'Can You Create a Solana Token for Free? Real Costs'
+h1: 'Can you create a Solana token for free? What it really costs'
 slug: create-solana-token-free
 date: '2026-11-09'
 excerpt: Can you create a Solana token for free? Only on Devnet. On Mainnet you pay network fees and rent at minimum. The real costs of each way to create a token on Solana.
@@ -8,6 +9,7 @@ cover_alt: A glowing gold coin with a price tag symbol on a dark lit grid beside
 tags:
 - Solana
 - Guide
+updated: '2026-12-19'
 ---
 
 You can create a Solana token for free only on Devnet, Solana's test network, where SOL has no value. On Mainnet, every method costs at least a network fee and refundable rent deposits, and most tools add a service fee. "Free" launchpads usually move the cost into trading fees instead.
@@ -86,6 +88,10 @@ On DegenKit, 0.28 SOL plus the network fee and rent, as of November 2026. With t
 ### Is pump.fun free to create a coin?
 
 Creation is low-cost or free, but trades on the bonding curve carry a fee. Check pump.fun's current terms.
+
+### What is the cheapest way to create a Solana token?
+
+The Solana command line is the cheapest route: you pay only the network fee and rent, but you have to install and run the tools yourself. No-code creators add a service fee. DegenKit charges 0.28 SOL, and revoking mint and freeze authority is included in that one transaction, so compare the total rather than the headline price.
 
 ## Sources
 

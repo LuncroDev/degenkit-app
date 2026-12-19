@@ -8,6 +8,7 @@ cover_alt: A cream poster with a headline about Elysium gas fees beside teal hal
 tags:
 - News
 - Explainer
+updated: '2026-12-19'
 ---
 
 Gas fees on Elysium are paid in HYPE and are very small. Elysium uses an Ethereum-style base fee plus an optional priority fee, and a testnet measurement put the base fee floor at 0.1 gwei. At that rate, a plain HYPE transfer costs about 0.0000021 HYPE. For a token launch, the creation fee and your pool liquidity cost far more than gas.
@@ -93,6 +94,8 @@ Elysium adds the cost of posting your transaction to HyperEVM, so a plain transf
 ### How much HYPE do I need to launch a token on Elysium?
 
 1 HYPE for DegenKit's creation fee, a small amount for gas, and the HYPE you want in your pool.
+
+Need the network values? The [Elysium RPC and chain ID page](/tools/elysium-rpc/) lists the RPC URL, chain ID and explorer with an add-to-wallet button.
 
 ## Sources
 

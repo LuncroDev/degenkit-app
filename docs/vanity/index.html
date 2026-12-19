@@ -47,7 +47,7 @@ twq('config','rfyik');
 <link rel="stylesheet" href="/assets/theme-icons.css">
 <link rel="stylesheet" href="/assets/blog.css">
 <script>try{var t=localStorage.getItem('degenkit-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Vanity Address","description":"Generate a Solana address that starts with text you choose, entirely in your browser.","url":"https://degenkit.app/docs/vanity/","inLanguage":"en","author":{"@type":"Organization","name":"DegenKit"},"publisher":{"@id":"https://degenkit.app/#org"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DegenKit","item":"https://degenkit.app/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://degenkit.app/docs/"},{"@type":"ListItem","position":3,"name":"Vanity Address","item":"https://degenkit.app/docs/vanity/"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Vanity Address","description":"Generate a Solana address that starts with text you choose, entirely in your browser.","url":"https://degenkit.app/docs/vanity/","inLanguage":"en","author":{"@type":"Organization","name":"DegenKit","url":"https://degenkit.app/","sameAs":["https://x.com/DegenKitApp","https://github.com/LuncroDev/degenkit-app"]},"publisher":{"@id":"https://degenkit.app/#org"},"dateModified":"2026-12-19"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DegenKit","item":"https://degenkit.app/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://degenkit.app/docs/"},{"@type":"ListItem","position":3,"name":"Vanity Address","item":"https://degenkit.app/docs/vanity/"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is a vanity address as secure as a normal address?","acceptedAnswer":{"@type":"Answer","text":"It is a normal Solana keypair. The risk is in how the key is generated and stored: only use a generator that runs locally, and never share the private key."}},{"@type":"Question","name":"Why can't I use 0, O, I or l?","acceptedAnswer":{"@type":"Answer","text":"Solana addresses use base58, which leaves those four characters out because they are easy to confuse."}},{"@type":"Question","name":"How long does a 4-character address take?","acceptedAnswer":{"@type":"Answer","text":"Each extra character makes the search about 58 times longer. Three characters is usually quick, four can take a long time on a laptop or phone, and longer text may not finish in a browser."}},{"@type":"Question","name":"Does DegenKit keep a copy of my private key?","acceptedAnswer":{"@type":"Answer","text":"No. The keypair is created in your browser and is never sent anywhere, so DegenKit cannot recover it if you lose it."}},{"@type":"Question","name":"Is the vanity generator free?","acceptedAnswer":{"@type":"Answer","text":"Yes. There is no service fee and no transaction to sign."}}]}]</script>
 </head>
 <body>
 <header>
@@ -83,6 +83,8 @@ twq('config','rfyik');
 <p class="d-lead">Generate a Solana address that starts with text you choose, entirely in your browser.</p>
 <article class="prose">
 <p>A <strong>vanity address</strong> is a Solana keypair whose public address starts with letters you pick.</p>
+<h2 id="steps">📝 Steps</h2>
+<ol><li>Open <strong>Vanity Address</strong>.</li><li>Type the text the address should start with. Shorter is much faster.</li><li>Choose whether the match is <strong>case-sensitive</strong>. Ignoring case finds a match sooner.</li><li>Press start. The search runs in your browser tab, and you can stop it at any time.</li><li>When a match appears, copy the <strong>address</strong> and the <strong>private key</strong> and store the key somewhere safe.</li><li>Import the private key into a wallet that supports private key import to use the address.</li></ol>
 <h2 id="privacy">🔐 Privacy</h2>
 <p>The keypair is generated <strong>locally in your browser</strong> and never sent anywhere. DegenKit cannot recover it.</p>
 <aside class="callout warning"><strong>Save the private key immediately</strong><p>If you lose it, it&#x27;s gone. Copy and store the private key safely as soon as you&#x27;re happy with the result.</p></aside>
@@ -90,11 +92,23 @@ twq('config','rfyik');
 <p>Only base58 characters are valid (no <code>0</code>, <code>O</code>, <code>I</code> or <code>l</code>). Each extra character multiplies the search time by roughly 58. Four or more characters can take a long time on a phone or laptop.</p>
 <h2 id="further-reading">Further reading</h2>
 <p>For a full walkthrough with examples, read <a href="/blog/solana-vanity-address/">Solana vanity address: how to make a custom address</a>.</p>
+<h2 id="questions">❓ Questions</h2>
+<h3 id="is-a-vanity-address-as-secure-as-a-normal-address">Is a vanity address as secure as a normal address?</h3>
+<p>It is a normal Solana keypair. The risk is in how the key is generated and stored: only use a generator that runs locally, and never share the private key.</p>
+<h3 id="why-can-t-i-use-0-o-i-or-l">Why can&#x27;t I use 0, O, I or l?</h3>
+<p>Solana addresses use base58, which leaves those four characters out because they are easy to confuse.</p>
+<h3 id="how-long-does-a-4-character-address-take">How long does a 4-character address take?</h3>
+<p>Each extra character makes the search about 58 times longer. Three characters is usually quick, four can take a long time on a laptop or phone, and longer text may not finish in a browser.</p>
+<h3 id="does-degenkit-keep-a-copy-of-my-private-key">Does DegenKit keep a copy of my private key?</h3>
+<p>No. The keypair is created in your browser and is never sent anywhere, so DegenKit cannot recover it if you lose it.</p>
+<h3 id="is-the-vanity-generator-free">Is the vanity generator free?</h3>
+<p>Yes. There is no service fee and no transaction to sign.</p>
 </article>
+<p class="d-by">Maintained by the DegenKit team, who build and run the app · Last reviewed December 19, 2026. <a href="/security/">Security</a> · <a href="https://github.com/LuncroDev/degenkit-app" target="_blank" rel="noopener">Public source code</a></p>
 <div class="d-pn"><a class="prev" href="/docs/scanner/"><span>← Previous</span>◈ Scanner</a><a class="next" href="/docs/swap/"><span>Next →</span>⇄ Swap</a></div>
 <div class="d-help">💬 Something unclear or missing? Email <a href="mailto:support@degenkit.app">support@degenkit.app</a> and we'll improve this page.</div>
 </main>
-<aside class="d-toc"><h5>On this page</h5><a href="#privacy">Privacy</a><a href="#how-long-it-takes">How long it takes</a><a href="#further-reading">Further reading</a></aside>
+<aside class="d-toc"><h5>On this page</h5><a href="#steps">Steps</a><a href="#privacy">Privacy</a><a href="#how-long-it-takes">How long it takes</a><a href="#further-reading">Further reading</a><a href="#questions">Questions</a></aside>
 </div>
 <script>
 (function(){var i=document.getElementById('dSearch');if(!i)return;

@@ -10,6 +10,7 @@ tags:
 - Solana
 - Guide
 - Tools
+updated: '2026-12-19'
 ---
 
 To swap tokens on Solana, connect a wallet, choose what you pay and what you receive (paste the mint address for any token not listed), set slippage, check the price impact and sign. Aggregators such as Jupiter split your trade across many DEXs to find the best price. Most failed or expensive swaps come from the wrong mint address, too little slippage or too much price impact.
@@ -90,6 +91,10 @@ Jupiter's spot router does not add a swap fee. The pools along the route charge 
 ### Why did my swap fail but I still paid a fee?
 
 Solana charges the base fee even when a transaction fails on-chain.
+
+### What is a Solana swap?
+
+A Solana swap trades one token for another in a single transaction. A router such as Jupiter finds the best path through liquidity pools, and you approve the result in your wallet.
 
 ## Sources
 

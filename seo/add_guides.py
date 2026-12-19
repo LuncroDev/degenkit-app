@@ -114,6 +114,6 @@ css = """
 .dk-guide-rel a:hover{border-color:var(--brass)}
 .dk-guide-more a{margin-left:10px;color:var(--ink);text-decoration:underline}
 """
-f = ROOT / "assets/dk-ui.css"; t = f.read_text(encoding="utf-8")
+f = ROOT / "assets-src/dk-ui.css"; t = f.read_text(encoding="utf-8")
 t = re.sub(r"\n/\* dk-guide \*/.*?(?=\Z)", "", t, flags=re.S) if "/* dk-guide */" in t else t
 f.write_text(t + css, encoding="utf-8")

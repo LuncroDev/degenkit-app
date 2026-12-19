@@ -47,7 +47,7 @@ twq('config','rfyik');
 <link rel="stylesheet" href="/assets/theme-icons.css">
 <link rel="stylesheet" href="/assets/blog.css">
 <script>try{var t=localStorage.getItem('degenkit-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Airdrop","description":"Airdrop a Solana token to many wallets at once: paste a list, send the same amount to every address in batches, and track each transfer.","url":"https://degenkit.app/docs/airdrop/","inLanguage":"en","author":{"@type":"Organization","name":"DegenKit"},"publisher":{"@id":"https://degenkit.app/#org"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DegenKit","item":"https://degenkit.app/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://degenkit.app/docs/"},{"@type":"ListItem","position":3,"name":"Airdrop","item":"https://degenkit.app/docs/airdrop/"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Airdrop","description":"Airdrop a Solana token to many wallets at once: paste a list, send the same amount to every address in batches, and track each transfer.","url":"https://degenkit.app/docs/airdrop/","inLanguage":"en","author":{"@type":"Organization","name":"DegenKit","url":"https://degenkit.app/","sameAs":["https://x.com/DegenKitApp","https://github.com/LuncroDev/degenkit-app"]},"publisher":{"@id":"https://degenkit.app/#org"},"dateModified":"2026-12-19"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DegenKit","item":"https://degenkit.app/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://degenkit.app/docs/"},{"@type":"ListItem","position":3,"name":"Airdrop","item":"https://degenkit.app/docs/airdrop/"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many wallets fit in one airdrop transaction?","acceptedAnswer":{"@type":"Answer","text":"Eight. Longer lists are split into batches of 8 recipients, and you sign one transaction per batch."}},{"@type":"Question","name":"Does the recipient need to do anything?","acceptedAnswer":{"@type":"Answer","text":"No. If they don't have a token account for your token yet, the airdrop transaction creates it and your wallet pays the small rent deposit."}},{"@type":"Question","name":"Can I use this to claim a free Solana airdrop?","acceptedAnswer":{"@type":"Answer","text":"No. This tool sends a token you already hold to wallets you choose. It doesn't find or claim airdrops from other projects."}},{"@type":"Question","name":"What is the difference between Airdrop and Multisender?","acceptedAnswer":{"@type":"Answer","text":"Airdrop sends the same amount to every address. Multisender takes an address,amount list, so each wallet can get a different amount. Both cost 0.02 SOL per batch."}},{"@type":"Question","name":"Is the fee charged per recipient?","acceptedAnswer":{"@type":"Answer","text":"No. The 0.02 SOL service fee is per batch of up to 8 recipients, plus Solana's network fee."}}]}]</script>
 </head>
 <body>
 <header>
@@ -89,12 +89,30 @@ twq('config','rfyik');
 <p><strong>0.02 SOL per batch</strong>, not per recipient, plus network fees.</p>
 <h2 id="tips">✅ Tips</h2>
 <ul><li>Test with 2 or 3 addresses first.</li><li>Remove duplicates so nobody receives twice.</li><li>Keep enough SOL for the network fees, including new token accounts for recipients.</li></ul>
+<h2 id="what-a-solana-airdrop-costs">🧮 What a Solana airdrop costs</h2>
+<p>An airdrop has three cost parts:</p>
+<ul><li><strong>Service fee:</strong> 0.02 SOL per batch. One batch holds up to <strong>8 recipients</strong>, so 100 wallets is 13 batches, or 0.26 SOL.</li><li><strong>Network fee:</strong> a tiny Solana fee for each transaction.</li><li><strong>Token account rent:</strong> if a recipient has never held your token, the transaction creates their token account and your wallet pays its rent deposit. For accounts opened since December 2026 that is about 0.00075 SOL each.</li></ul>
+<p>The form shows the service fee before you sign.</p>
+<h2 id="before-you-send">🛡️ Before you send</h2>
+<ul><li><strong>The amount is per wallet,</strong> in whole tokens. 500 wallets at 1,000 tokens each needs 500,000 tokens in your wallet.</li><li><strong>Keep the tab open</strong> until the last batch confirms. Each batch is its own transaction and its own signature.</li><li><strong>If a batch fails,</strong> the batches before it have already landed. Remove the wallets that were paid, fix the problem and send the rest.</li><li><strong>Airdrops are final.</strong> Tokens sent to a wrong address can&#x27;t be pulled back.</li></ul>
 <p>Need different amounts per person? Use <a href="/docs/multisender/">Multisender</a>. Not sure which? Read <a href="/blog/airdrop-vs-multisender/">Airdrop vs Multisender</a>.</p>
+<h2 id="questions">❓ Questions</h2>
+<h3 id="how-many-wallets-fit-in-one-airdrop-transaction">How many wallets fit in one airdrop transaction?</h3>
+<p>Eight. Longer lists are split into batches of 8 recipients, and you sign one transaction per batch.</p>
+<h3 id="does-the-recipient-need-to-do-anything">Does the recipient need to do anything?</h3>
+<p>No. If they don&#x27;t have a token account for your token yet, the airdrop transaction creates it and your wallet pays the small rent deposit.</p>
+<h3 id="can-i-use-this-to-claim-a-free-solana-airdrop">Can I use this to claim a free Solana airdrop?</h3>
+<p>No. This tool sends a token you already hold to wallets you choose. It doesn&#x27;t find or claim airdrops from other projects.</p>
+<h3 id="what-is-the-difference-between-airdrop-and-multisender">What is the difference between Airdrop and Multisender?</h3>
+<p>Airdrop sends the same amount to every address. Multisender takes an <code>address,amount</code> list, so each wallet can get a different amount. Both cost 0.02 SOL per batch.</p>
+<h3 id="is-the-fee-charged-per-recipient">Is the fee charged per recipient?</h3>
+<p>No. The 0.02 SOL service fee is per batch of up to 8 recipients, plus Solana&#x27;s network fee.</p>
 </article>
+<p class="d-by">Maintained by the DegenKit team, who build and run the app · Last reviewed December 19, 2026. <a href="/security/">Security</a> · <a href="https://github.com/LuncroDev/degenkit-app" target="_blank" rel="noopener">Public source code</a></p>
 <div class="d-pn"><a class="prev" href="/docs/burn/"><span>← Previous</span>🔥 Burn Token</a><a class="next" href="/docs/multisender/"><span>Next →</span>⇉ Multisender</a></div>
 <div class="d-help">💬 Something unclear or missing? Email <a href="mailto:support@degenkit.app">support@degenkit.app</a> and we'll improve this page.</div>
 </main>
-<aside class="d-toc"><h5>On this page</h5><a href="#steps">Steps</a><a href="#fee">Fee</a><a href="#tips">Tips</a></aside>
+<aside class="d-toc"><h5>On this page</h5><a href="#steps">Steps</a><a href="#fee">Fee</a><a href="#tips">Tips</a><a href="#what-a-solana-airdrop-costs">What a Solana airdrop costs</a><a href="#before-you-send">Before you send</a><a href="#questions">Questions</a></aside>
 </div>
 <script>
 (function(){var i=document.getElementById('dSearch');if(!i)return;

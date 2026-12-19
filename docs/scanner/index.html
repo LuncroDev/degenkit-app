@@ -47,7 +47,7 @@ twq('config','rfyik');
 <link rel="stylesheet" href="/assets/theme-icons.css">
 <link rel="stylesheet" href="/assets/blog.css">
 <script>try{var t=localStorage.getItem('degenkit-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Scanner","description":"Check any Solana token's authorities and holder concentration with a heuristic risk score.","url":"https://degenkit.app/docs/scanner/","inLanguage":"en","author":{"@type":"Organization","name":"DegenKit"},"publisher":{"@id":"https://degenkit.app/#org"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DegenKit","item":"https://degenkit.app/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://degenkit.app/docs/"},{"@type":"ListItem","position":3,"name":"Scanner","item":"https://degenkit.app/docs/scanner/"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Scanner","description":"Check any Solana token's authorities and holder concentration with a heuristic risk score.","url":"https://degenkit.app/docs/scanner/","inLanguage":"en","author":{"@type":"Organization","name":"DegenKit","url":"https://degenkit.app/","sameAs":["https://x.com/DegenKitApp","https://github.com/LuncroDev/degenkit-app"]},"publisher":{"@id":"https://degenkit.app/#org"},"dateModified":"2026-12-19"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DegenKit","item":"https://degenkit.app/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://degenkit.app/docs/"},{"@type":"ListItem","position":3,"name":"Scanner","item":"https://degenkit.app/docs/scanner/"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the Solana token scanner free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It is read-only, has no service fee and doesn't need a wallet signature."}},{"@type":"Question","name":"Does a low risk score mean a token is safe?","acceptedAnswer":{"@type":"Answer","text":"No. The score covers authorities and holder concentration only. It can't see liquidity locks, team plans or anything off-chain."}},{"@type":"Question","name":"Is this a wallet analyzer?","acceptedAnswer":{"@type":"Answer","text":"No. The Scanner checks a token mint, not a wallet's history. Paste the token's mint address, not a wallet address."}},{"@type":"Question","name":"Can it scan tokens on Ethereum or Base?","acceptedAnswer":{"@type":"Answer","text":"No. The Scanner reads Solana token mints. For EVM tokens, read how to read a token page on Etherscan and Blockscout."}},{"@type":"Question","name":"What should I check after the scan?","acceptedAnswer":{"@type":"Answer","text":"Whether liquidity is locked or burned, how the top holders got their tokens, and whether the contract address matches the project's official links."}}]}]</script>
 </head>
 <body>
 <header>
@@ -92,11 +92,23 @@ twq('config','rfyik');
 <p>Read more in <a href="/blog/how-to-spot-rug-pull-risk/">How to spot rug pull risk</a>, <a href="/blog/how-to-spot-a-honeypot-token/">How to spot a honeypot token</a> and <a href="/blog/how-to-read-a-holder-bubblemap/">How to read a holder bubblemap</a>.</p>
 <h2 id="further-reading">Further reading</h2>
 <p>For a full walkthrough with examples, read <a href="/blog/solana-token-scanner/">Solana token scanner: what every check means</a>.</p>
+<h2 id="questions">❓ Questions</h2>
+<h3 id="is-the-solana-token-scanner-free">Is the Solana token scanner free?</h3>
+<p>Yes. It is read-only, has no service fee and doesn&#x27;t need a wallet signature.</p>
+<h3 id="does-a-low-risk-score-mean-a-token-is-safe">Does a low risk score mean a token is safe?</h3>
+<p>No. The score covers authorities and holder concentration only. It can&#x27;t see liquidity locks, team plans or anything off-chain.</p>
+<h3 id="is-this-a-wallet-analyzer">Is this a wallet analyzer?</h3>
+<p>No. The Scanner checks a token mint, not a wallet&#x27;s history. Paste the token&#x27;s mint address, not a wallet address.</p>
+<h3 id="can-it-scan-tokens-on-ethereum-or-base">Can it scan tokens on Ethereum or Base?</h3>
+<p>No. The Scanner reads Solana token mints. For EVM tokens, read <a href="/blog/read-token-page-etherscan-blockscout/">how to read a token page on Etherscan and Blockscout</a>.</p>
+<h3 id="what-should-i-check-after-the-scan">What should I check after the scan?</h3>
+<p>Whether liquidity is locked or burned, how the top holders got their tokens, and whether the contract address matches the project&#x27;s official links.</p>
 </article>
+<p class="d-by">Maintained by the DegenKit team, who build and run the app · Last reviewed December 19, 2026. <a href="/security/">Security</a> · <a href="https://github.com/LuncroDev/degenkit-app" target="_blank" rel="noopener">Public source code</a></p>
 <div class="d-pn"><a class="prev" href="/docs/multisender/"><span>← Previous</span>⇉ Multisender</a><a class="next" href="/docs/vanity/"><span>Next →</span>✦ Vanity Address</a></div>
 <div class="d-help">💬 Something unclear or missing? Email <a href="mailto:support@degenkit.app">support@degenkit.app</a> and we'll improve this page.</div>
 </main>
-<aside class="d-toc"><h5>On this page</h5><a href="#what-the-score-is-not">What the score is not</a><a href="#how-to-read-it">How to read it</a><a href="#further-reading">Further reading</a></aside>
+<aside class="d-toc"><h5>On this page</h5><a href="#what-the-score-is-not">What the score is not</a><a href="#how-to-read-it">How to read it</a><a href="#further-reading">Further reading</a><a href="#questions">Questions</a></aside>
 </div>
 <script>
 (function(){var i=document.getElementById('dSearch');if(!i)return;

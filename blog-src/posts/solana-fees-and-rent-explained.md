@@ -9,6 +9,7 @@ tags:
 - Guide
 - Solana
 - Fees
+updated: '2026-12-19'
 ---
 
 When you create a token on Solana, your wallet shows one total. Behind it are three different kinds of cost, and they behave differently: one is burned or paid to validators, one is a deposit, and one is a service fee.
@@ -41,7 +42,7 @@ Each needs its rent deposit. DegenKit reads the current minimum from the network
 ![The three parts of the cost of creating a Solana token: network fee, rent deposits for three accounts and DegenKit's service fee.](/blog/img/solana-fees-and-rent-explained-1.webp "The network fee is spent. Rent is a deposit held in the accounts. The service fee is shown before you sign.")
 
 :::note Rent is getting cheaper
-On 3 September 2026 the Solana Foundation [announced](https://solana.com/news/how-to-reclaim-excess-sol-after-rent-reduction) the first phase of a five-phase rent reduction. Older accounts can reclaim the amount above the new minimum. Your wallet always shows the current figure.
+On 3 September 2026 the Solana Foundation [announced](https://solana.com/news/how-to-reclaim-excess-sol-after-rent-reduction) the first phase of a five-phase rent reduction. Three phases are live as of 9 December 2026: the rate has fallen from 6,960 to 2,575 lamports per byte, about 63% lower, and a new token account now needs about 0.00075 SOL. See [Solana rent cut: SIMD-0437](/blog/solana-rent-cut-simd-0437/). Older accounts can reclaim the amount above the new minimum. Your wallet always shows the current figure.
 :::
 
 ## 3. DegenKit's service fee
@@ -71,6 +72,14 @@ Rent belongs to the account. When an account is closed, its balance can go back 
 ### Why did I pay a fee for a failed transaction?
 
 Solana charges the network fee whether or not the transaction succeeds. DegenKit's service fee, though, is part of the same transaction in most wallets, so it isn't charged when creation fails.
+
+### How much does it cost to create a token on Solana?
+
+On DegenKit it is the 0.28 SOL service fee, plus a network fee of a fraction of a cent and the rent deposits for three new accounts. Your wallet shows the exact total before you sign.
+
+### What is rent on Solana?
+
+Rent is the minimum SOL balance an account must hold to stay on-chain. It is a deposit tied to the account's size, not a recurring charge, and it has been falling in steps since September 2026.
 
 ## Wrap up
 

@@ -9,6 +9,7 @@ tags:
 - Guide
 - Ethereum
 - Fees
+updated: '2026-12-19'
 ---
 
 Every transaction on Ethereum pays a network fee, called **gas**. For a token creator, gas is part of the cost of creating the token, adding liquidity, setting approvals and managing a tax token. It is also the part that changes the most.
@@ -74,6 +75,18 @@ You can wait for a quieter time, since the base fee falls when blocks are less f
 ### Why do Layer 2 networks cost less?
 
 Networks such as Robinhood Chain process transactions on their own chain and settle to Ethereum in batches, so each transaction pays much less. Our comparison of [Ethereum and Robinhood Chain](/blog/ethereum-vs-robinhood-chain/) explains the trade-offs.
+
+### What are gas fees in crypto?
+
+Gas fees are what you pay a blockchain to process a transaction. On Ethereum the fee equals the gas your action uses multiplied by the price per unit of gas at that moment, and it is paid in ETH.
+
+### Are gas fees on Base lower than on Ethereum?
+
+Yes. Base is a Layer 2 that also charges gas in ETH, but a transaction usually costs a small fraction of the same action on Ethereum mainnet. That is why many creators launch on Base, BNB Chain or Robinhood Chain first.
+
+### Is there an Ethereum gas fee calculator?
+
+Yes. The free [ETH gas calculator](/tools/eth-gas-calculator/) shows live gas on Ethereum, Base, BNB Chain and more, and estimates what a token deployment costs right now.
 
 ## Wrap up
 

@@ -9,6 +9,7 @@ tags:
 - Guide
 - Networks
 - Ethereum
+updated: '2026-12-19'
 ---
 
 DegenKit offers the same two token creators on Ethereum and on Robinhood Chain: a plain ERC-20 and a tax token. The contracts behave the same. What changes is the network around them: what each transaction costs, how buyers get funds there and where they look up your token.
@@ -70,6 +71,8 @@ No. Even with the same name and symbol, they are separate contracts on separate 
 ### Do I need a Robinhood account?
 
 No. Robinhood Chain is a public network. Any EVM wallet can connect.
+
+To see where trading actually happens before you pick a network, compare [DEX volume by chain](/tools/dex-volume-by-chain/).
 
 ## Wrap up
 

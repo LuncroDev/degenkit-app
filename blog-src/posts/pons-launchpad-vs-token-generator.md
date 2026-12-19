@@ -1,8 +1,9 @@
 ---
 title: 'Pons Launchpad on Robinhood Chain vs a Token Generator'
+h1: 'Pons launchpad vs a token generator on Robinhood Chain'
 slug: pons-launchpad-vs-token-generator
 date: '2026-11-08'
-updated: '2026-11-11'
+updated: '2026-12-19'
 excerpt: Pons launchpad on Robinhood Chain sells new coins on a bonding curve. A token generator gives you the full supply. How the two models differ and which fits you.
 cover: /blog/img/pons-launchpad-vs-token-generator-cover.webp
 cover_alt: A glowing violet coin with two arrows on a dark lit grid beside a headline comparing Pons and a token generator.
@@ -105,6 +106,10 @@ Pons is non-custodial, but coins on any launchpad are high risk. Check the contr
 ### Can I use Pons and DegenKit together?
 
 They are separate tools. You can create a token with DegenKit and add liquidity on Uniswap yourself, or launch a separate coin on Pons.
+
+### What are PonsLauncherToken and PonsLaunchFactory?
+
+They are contract names that show up on the Robinhood Chain explorer. PonsLauncherToken is the token contract behind a coin launched on Pons, and the launch factory is the contract that deploys those tokens and records each launch. Seeing these names means the token came from the Pons launchpad. Read the [PonsLauncherToken review](/blog/ponslaunchertoken-review/) and the [Pons launch locker guide](/blog/pons-launch-locker/) before you buy.
 
 ## Sources
 

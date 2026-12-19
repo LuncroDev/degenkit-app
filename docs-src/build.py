@@ -41,6 +41,13 @@ document.querySelectorAll('.d-sec').forEach(function(s){var v=[].some.call(s.que
 
 def build_page(p, pages):
     body_html, toc = B.render(p["body"])
+    faq = []
+    for m in re.finditer(r"^### ([^\n]+\?)[ \t]*\n+(.+?)(?=\n#{2,3} |\n:::|\Z)", p["body"], re.S | re.M):
+        a = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", m.group(2).strip().split("\n\n")[0])
+        a = re.sub(r"[*_`]", "", a).replace("\n", " ").strip()
+        if 20 <= len(a) <= 600: faq.append((m.group(1).strip(), a))
+    upd = p.get("updated", "")
+    by = '<p class="d-by">Maintained by the DegenKit team, who build and run the app%s. <a href="/security/">Security</a> · <a href="https://github.com/LuncroDev/degenkit-app" target="_blank" rel="noopener">Public source code</a></p>' % ((" · Last reviewed " + B.fmt_date(datetime.date.fromisoformat(upd))) if upd else "")
     idx = pages.index(p); prev = pages[idx - 1] if idx > 0 else None; nxt = pages[idx + 1] if idx + 1 < len(pages) else None
     sec_label = dict(SECTIONS)[p["section"]]
     toc_html = ""
@@ -52,11 +59,11 @@ def build_page(p, pages):
     canon = SITE + url(p)
     ld = json.dumps([
         {"@context": "https://schema.org", "@type": "TechArticle", "headline": p["title"], "description": p["desc"], "url": canon,
-         "inLanguage": "en", "author": {"@type": "Organization", "name": "DegenKit"}, "publisher": {"@id": SITE + "/#org"}},
+         "inLanguage": "en", "author": B.AUTHOR_LD, "publisher": {"@id": SITE + "/#org"}, **({"dateModified": upd} if upd else {})},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "DegenKit", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Docs", "item": SITE + "/docs/"}] + ([{"@type": "ListItem", "position": 3, "name": p["title"], "item": canon}] if p["slug"] != "welcome" else [])}
-    ], ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    ] + ([{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}] if len(faq) >= 2 else []), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     body = f"""<div class="d-wrap">
 <button class="d-toggle" type="button" onclick="document.body.classList.toggle('d-open')">☰ Docs menu</button>
 <nav class="d-nav" aria-label="Docs">
@@ -69,6 +76,7 @@ def build_page(p, pages):
 <article class="prose">
 {body_html}
 </article>
+{by}
 {pn}
 <div class="d-help">💬 Something unclear or missing? Email <a href="mailto:support@degenkit.app">support@degenkit.app</a> and we'll improve this page.</div>
 </main>

@@ -9,6 +9,7 @@ tags:
 - News
 - Robinhood Chain
 - Explainer
+updated: '2026-12-19'
 ---
 
 Elysium and Robinhood Chain both launched in 2026 on Arbitrum technology, but they serve different ecosystems: Elysium settles to Hyperliquid's HyperEVM and uses HYPE for gas, while Robinhood Chain settles to Ethereum and uses ETH. DegenKit's token creator supports both, with the same tools.
@@ -92,6 +93,8 @@ Elysium uses HYPE. Robinhood Chain uses ETH.
 ### Can DegenKit create tokens on Elysium?
 
 Yes. The [Elysium launcher](/launch/elysium/) has Token Creator, Tax Token and My Tokens, like Robinhood Chain.
+
+To see where trading actually happens before you pick a network, compare [DEX volume by chain](/tools/dex-volume-by-chain/).
 
 ## Sources
 

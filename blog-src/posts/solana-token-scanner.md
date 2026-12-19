@@ -10,6 +10,7 @@ tags:
 - Solana
 - Security
 - Tools
+updated: '2026-12-19'
 ---
 
 A Solana token scanner reads a token's mint address and shows the on-chain facts that matter before you buy: whether new tokens can be minted, whether wallets can be frozen, whether the metadata can change, and how much of the supply a few wallets hold. It takes seconds. It cannot see intent, team plans or whether liquidity is locked, so treat it as a first check.
@@ -96,6 +97,10 @@ Mint and freeze authority. If either is active, the creator keeps a power that c
 ### Can a scanner detect a rug pull?
 
 It can flag common warning signs. It cannot predict what the team will do or check whether liquidity is locked.
+
+### Is a token scanner the same as a Solana wallet analyzer?
+
+No. A token scanner, sometimes called a Solana checker or rug pull checker, inspects one token mint: its authorities, metadata and holders. A wallet analyzer looks at what a wallet address holds and has traded. Paste a mint address into a scanner, not a wallet address.
 
 ## Sources
 

@@ -10,6 +10,7 @@ tags:
 - Guide
 - Networks
 - Token Launch
+updated: '2026-12-19'
 ---
 
 Choosing a network is one of the first decisions in a token launch, and one of the hardest to change later. A token created on one chain does not automatically exist on another. Your holders, wallets, explorers and trading venues all follow that first choice.
@@ -84,6 +85,8 @@ If two networks tie, pick the one your community can verify most easily in its u
 ## Can I move a token to another network later?
 
 Not directly. Moving value between chains requires a bridge or a new token, and each option adds its own contracts, risks and explanations for holders. Treat the first network as a long-term decision, and choose it before you publish an address anywhere.
+
+To see where trading actually happens before you pick a network, compare [DEX volume by chain](/tools/dex-volume-by-chain/).
 
 ## Wrap up
 

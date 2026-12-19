@@ -47,7 +47,7 @@ twq('config','rfyik');
 <link rel="stylesheet" href="/assets/theme-icons.css">
 <link rel="stylesheet" href="/assets/blog.css">
 <script>try{var t=localStorage.getItem('degenkit-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"My Tokens","description":"See every token in your wallet and its mint and freeze authority status at a glance.","url":"https://degenkit.app/docs/my-tokens/","inLanguage":"en","author":{"@type":"Organization","name":"DegenKit"},"publisher":{"@id":"https://degenkit.app/#org"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DegenKit","item":"https://degenkit.app/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://degenkit.app/docs/"},{"@type":"ListItem","position":3,"name":"My Tokens","item":"https://degenkit.app/docs/my-tokens/"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"My Tokens","description":"See every token in your wallet and its mint and freeze authority status at a glance.","url":"https://degenkit.app/docs/my-tokens/","inLanguage":"en","author":{"@type":"Organization","name":"DegenKit","url":"https://degenkit.app/","sameAs":["https://x.com/DegenKitApp","https://github.com/LuncroDev/degenkit-app"]},"publisher":{"@id":"https://degenkit.app/#org"},"dateModified":"2026-12-19"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DegenKit","item":"https://degenkit.app/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://degenkit.app/docs/"},{"@type":"ListItem","position":3,"name":"My Tokens","item":"https://degenkit.app/docs/my-tokens/"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why is my token not showing?","acceptedAnswer":{"@type":"Answer","text":"Check that the right wallet is connected and that the network selector matches where the token lives. A token whose balance you sent away and whose account was closed no longer appears."}},{"@type":"Question","name":"What does an active mint authority mean?","acceptedAnswer":{"@type":"Answer","text":"Someone can still create more of the token. If you are the creator, you can revoke it from here. See Authorities."}},{"@type":"Question","name":"What does an active freeze authority mean?","acceptedAnswer":{"@type":"Answer","text":"Someone can freeze holders' token accounts. Buyers and scanners treat it as a risk, so most creators revoke it."}},{"@type":"Question","name":"Does My Tokens cost anything?","acceptedAnswer":{"@type":"Answer","text":"No. Looking is free. You only pay when you run a tool from it."}}]}]</script>
 </head>
 <body>
 <header>
@@ -88,11 +88,24 @@ twq('config','rfyik');
 <h2 id="what-you-can-do-from-here">🛠️ What you can do from here</h2>
 <ul><li>Revoke an active authority. See <a href="/docs/authorities/">Authorities</a>.</li><li>Burn some of your balance. See <a href="/docs/burn/">Burn Token</a>.</li><li>Update metadata if it isn&#x27;t locked. See <a href="/docs/update-metadata/">Update Metadata</a>.</li></ul>
 <aside class="callout tip"><p>Use this page after any launch to double-check that the authorities are really revoked.</p></aside>
+<h2 id="how-it-works">⚙️ How it works</h2>
+<p>My Tokens reads the token accounts of your connected wallet from the Solana network and looks up each token&#x27;s mint. Viewing the list is free and needs no signature. A transaction is only created when you choose an action such as revoking an authority or burning.</p>
+<p>The list follows the network selector, so a token created on Devnet shows on Devnet and a mainnet token shows on Mainnet.</p>
+<h2 id="questions">❓ Questions</h2>
+<h3 id="why-is-my-token-not-showing">Why is my token not showing?</h3>
+<p>Check that the right wallet is connected and that the network selector matches where the token lives. A token whose balance you sent away and whose account was closed no longer appears.</p>
+<h3 id="what-does-an-active-mint-authority-mean">What does an active mint authority mean?</h3>
+<p>Someone can still create more of the token. If you are the creator, you can revoke it from here. See <a href="/docs/authorities/">Authorities</a>.</p>
+<h3 id="what-does-an-active-freeze-authority-mean">What does an active freeze authority mean?</h3>
+<p>Someone can freeze holders&#x27; token accounts. Buyers and scanners treat it as a risk, so most creators revoke it.</p>
+<h3 id="does-my-tokens-cost-anything">Does My Tokens cost anything?</h3>
+<p>No. Looking is free. You only pay when you run a tool from it.</p>
 </article>
+<p class="d-by">Maintained by the DegenKit team, who build and run the app · Last reviewed December 19, 2026. <a href="/security/">Security</a> · <a href="https://github.com/LuncroDev/degenkit-app" target="_blank" rel="noopener">Public source code</a></p>
 <div class="d-pn"><a class="prev" href="/docs/token-creator/"><span>← Previous</span>◆ Token Creator (Solana)</a><a class="next" href="/docs/authorities/"><span>Next →</span>⚷ Authorities</a></div>
 <div class="d-help">💬 Something unclear or missing? Email <a href="mailto:support@degenkit.app">support@degenkit.app</a> and we'll improve this page.</div>
 </main>
-
+<aside class="d-toc"><h5>On this page</h5><a href="#what-you-see">What you see</a><a href="#what-you-can-do-from-here">What you can do from here</a><a href="#how-it-works">How it works</a><a href="#questions">Questions</a></aside>
 </div>
 <script>
 (function(){var i=document.getElementById('dSearch');if(!i)return;

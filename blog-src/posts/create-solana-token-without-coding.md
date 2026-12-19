@@ -1,5 +1,6 @@
 ---
 title: 'Solana Token Creator: Create an SPL Token Without Code'
+h1: 'Solana token creator: make SPL tokens and memecoins with no code'
 slug: create-solana-token-without-coding
 date: '2026-11-09'
 excerpt: A Solana token creator turns a short form into a real SPL token. How DegenKit's Solana token creator works, what it costs, which settings are permanent and what to check.
@@ -9,6 +10,7 @@ tags:
 - Solana
 - Guide
 - Tools
+updated: '2026-12-19'
 ---
 
 A Solana token creator is a tool that makes an SPL token from a form: you enter a name, symbol, decimals, supply and image, sign one transaction, and the mint, metadata and full supply are created in your wallet. DegenKit's Solana token creator does this for a 0.28 SOL service fee plus network costs, with no code.
@@ -105,6 +107,10 @@ Only on Devnet, with test SOL that has no value. On Mainnet you always pay at le
 ### Can I change my token after creating it?
 
 Not the metadata or decimals on DegenKit, and not the supply once mint authority is revoked.
+
+### Is a SOL token creator the same as a Solana token creator?
+
+Yes. SOL token creator, SPL token creator and Solana token creator all describe a tool that creates an SPL token on Solana from a form, with no code. The same tool makes utility tokens and memecoins; only the name, supply and plan differ.
 
 ## Sources
 
