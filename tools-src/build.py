@@ -41,7 +41,7 @@ TOOL_LINKS = [("/tools/token-approval-checker/", "Token approval checker"), ("/t
 def more_tools(rel):
     links = "".join('<li><a href="%s">%s</a></li>' % (u, esc(t)) for u, t in TOOL_LINKS if u != rel)
     return ('<section class="t-sec t-more"><h2>More free tools</h2><ul class="t-morelist">%s</ul>'
-            '<p class="t-by">Built and maintained by the DegenKit team, who build and run the DegenKit token launcher. <a href="/security/">How we handle security</a> · '
+            '<p class="t-by">Built and maintained by Luncro, creator of the DegenKit token launcher. <a href="/security/">How we handle security</a> · '
             '<a href="https://github.com/LuncroDev/degenkit-app" target="_blank" rel="noopener">Public source code</a></p></section>\n') % links
 
 def write(rel, title, desc, body, jsonld):

@@ -10,8 +10,9 @@ POSTS = ROOT / "blog-src" / "posts"
 OUT = ROOT / "blog"
 SITE = "https://degenkit.app"
 AUTHOR = "DegenKit"
-AUTHOR_LD = {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/", "sameAs": ["https://x.com/DegenKitApp", "https://github.com/LuncroDev/degenkit-app"]}
-AUTHOR_BOX = """<aside class="author-box"><img src="/assets/icon.png" alt="" width="44" height="44"><div><b>Written by the DegenKit team</b><p>We build and run DegenKit, a non-custodial token launcher for Solana and five EVM chains. Every guide is checked against the live app, our <a href="https://github.com/LuncroDev/degenkit-app" target="_blank" rel="noopener">public source code</a> and the primary sources linked in the post. Spotted an error? Email <a href="mailto:support@degenkit.app">support@degenkit.app</a>. Read <a href="/security/">how DegenKit handles security</a>.</p></div></aside>"""
+AUTHOR_NAME = "Luncro"
+AUTHOR_LD = {"@type": "Person", "name": "Luncro", "url": "https://github.com/LuncroDev", "jobTitle": "Creator of DegenKit", "worksFor": {"@type": "Organization", "name": "DegenKit", "url": "https://degenkit.app/"}}
+AUTHOR_BOX = """<aside class="author-box"><img src="/assets/icon.png" alt="" width="44" height="44"><div><b>Written by Luncro</b><p>Luncro is the creator of DegenKit, a non-custodial token launcher for Solana and five EVM chains. Every guide is checked against the live app, the <a href="https://github.com/LuncroDev/degenkit-app" target="_blank" rel="noopener">public source code</a> and the primary sources linked in the post. Spotted an error? Email <a href="mailto:support@degenkit.app">support@degenkit.app</a>. Read <a href="/security/">how DegenKit handles security</a>.</p></div></aside>"""
 DEFAULT_COVER = "/assets/mascot-hero.png"
 
 esc = lambda s: html.escape(str(s), quote=True)
@@ -362,7 +363,7 @@ def build_index(posts):
   <section class="b-hero">
     <div class="eyebrow" style="display:inline-flex;">Blog</div>
     <h1>Token launch guides and playbooks</h1>
-    <p>How to create, check, fund, distribute and manage a token, written by the team that builds DegenKit.</p>
+    <p>How to create, check, fund, distribute and manage a token, written by Luncro, the creator of DegenKit.</p>
   </section>
   {hub_html(posts)}
   <h2 class="hub-latest">Latest posts</h2>
@@ -424,7 +425,7 @@ def build_post(p, posts):
       <div class="chips">{tags_html(p)}</div>
       <h1>{esc(p.get('h1') or p['title'])}</h1>
       <p class="lede">{esc(p['excerpt'])}</p>
-      <div class="byline"><img src="/assets/icon.png" alt=""><span><b>By the {AUTHOR} team</b><i>{fmt_date(p['date'])}{(' · Updated ' + fmt_date(p['updated'])) if p['updated'] > p['date'] else ''} · {p['minutes']} min read</i></span></div>
+      <div class="byline"><img src="/assets/icon.png" alt=""><span><b>By {AUTHOR_NAME}</b><i>{fmt_date(p['date'])}{(' · Updated ' + fmt_date(p['updated'])) if p['updated'] > p['date'] else ''} · {p['minutes']} min read</i></span></div>
     </div>
     {cover_html(p, 'cover hero')}
     <div class="prose">

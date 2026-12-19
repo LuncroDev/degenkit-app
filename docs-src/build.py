@@ -47,7 +47,7 @@ def build_page(p, pages):
         a = re.sub(r"[*_`]", "", a).replace("\n", " ").strip()
         if 20 <= len(a) <= 600: faq.append((m.group(1).strip(), a))
     upd = p.get("updated", "")
-    by = '<p class="d-by">Maintained by the DegenKit team, who build and run the app%s. <a href="/security/">Security</a> · <a href="https://github.com/LuncroDev/degenkit-app" target="_blank" rel="noopener">Public source code</a></p>' % ((" · Last reviewed " + B.fmt_date(datetime.date.fromisoformat(upd))) if upd else "")
+    by = '<p class="d-by">Maintained by Luncro, creator of DegenKit%s. <a href="/security/">Security</a> · <a href="https://github.com/LuncroDev/degenkit-app" target="_blank" rel="noopener">Public source code</a></p>' % ((" · Last reviewed " + B.fmt_date(datetime.date.fromisoformat(upd))) if upd else "")
     idx = pages.index(p); prev = pages[idx - 1] if idx > 0 else None; nxt = pages[idx + 1] if idx + 1 < len(pages) else None
     sec_label = dict(SECTIONS)[p["section"]]
     toc_html = ""
